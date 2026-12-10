@@ -1,0 +1,5 @@
+scheme,bank_id,threshold_source,threshold_type,macro_tpr,macro_fpr,macro_precision,macro_f1,tp_total,fp_total,fn_total,tn_total
+A_center,M0',"20% held-out train/good calibration (n=249, seed=42)",t_max,0.9437607573149741,0.04320317193319716,0.9786906963672047,0.9599488475464201,260,5,19,137
+A_center,M0',"20% held-out train/good calibration (n=249, seed=42)",t_p95,0.9771460843373493,0.0821042092194321,0.9660836068617783,0.9713619356578491,271,10,8,132
+C_four_window_agg2,Bc(4)',"20% held-out train/good calibration (n=249, seed=42)",t_max,0.8371073580034423,0.026666666666666665,0.9904761904761905,0.8863815968402126,218,2,61,140
+C_four_window_agg2,Bc(4)',"20% held-out train/good calibration (n=249, seed=42)",t_p95,0.9896460843373494,0.12960951579959148,0.9414166242840729,0.9646386783236732,275,15,4,127

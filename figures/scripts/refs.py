@@ -1,0 +1,22 @@
+"""The 19 reference entries, corrected per the task's metadata fixes."""
+REFS = [
+    "[1] Bergmann P, Fauser M, Sattlegger D, et al. MVTec AD — A comprehensive real-world dataset for unsupervised anomaly detection[C]//2019 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). Piscataway: IEEE, 2019: 9584-9592. DOI: 10.1109/CVPR.2019.00982.",
+    "[2] Roth K, Pemula L, Zepeda J, et al. Towards total recall in industrial anomaly detection[C]//2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). Piscataway: IEEE, 2022: 14298-14308. DOI: 10.1109/CVPR52688.2022.01392.",
+    "[3] Defard T, Setkov A, Loesch A, et al. PaDiM: A patch distribution modeling framework for anomaly detection and localization[C]//Pattern Recognition. ICPR International Workshops and Challenges. Cham: Springer, 2021: 475-489. DOI: 10.1007/978-3-030-68799-1_35.",
+    "[4] Batzner K, Heckler L, König R. EfficientAD: Accurate visual anomaly detection at millisecond-level latencies[C]//2024 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV). Piscataway: IEEE, 2024: 127-137. DOI: 10.1109/WACV57701.2024.00020.",
+    "[5] Damm S, Laszkiewicz M, Lederer J, et al. AnomalyDINO: Boosting patch-based few-shot anomaly detection with DINOv2[C]//2025 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV). Piscataway: IEEE, 2025: 1319-1329. DOI: 10.1109/WACV61041.2025.00136.",
+    "[6] Santos J, Tran T, Rippel O. Optimizing PatchCore for few/many-shot anomaly detection[EB/OL]. (2023-07-20)[2026-11-26]. https://arxiv.org/abs/2307.10792.",
+    "[7] 税建达, 陈龙, 卞佰成, 等. 基于改进PatchCore的无监督异常检测算法[J]. 上海理工大学学报, 2025, 47(5): 533-541. DOI: 10.13255/j.cnki.jusst.20240718001.",
+    "[8] 李冰, 干根政, 刘松言, 等. 基于改进PatchCore的内存散热片表面缺陷检测算法[J]. 电子测量技术, 2025, 48(23): 163-171. DOI: 10.19651/j.cnki.emt.2518329.",
+    "[9] Isidoro M. Real-time visual anomaly detection for industrial bottle cap inspection[D/OL]. Modena, Italy: University of Modena and Reggio Emilia, (2026-10-21)[2026-11-26]. https://hdl.handle.net/20.500.14251/9161.",
+    "[10] Rolih B, Ameln D, Vaidya A, et al. Divide and conquer: High-resolution industrial anomaly detection via memory efficient tiled ensemble[C]//2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW). Piscataway: IEEE, 2024: 3866-3875. DOI: 10.1109/CVPRW63382.2024.00391.",
+    "[11] Jiang X, Liu J, Wang J, et al. SoftPatch: Unsupervised anomaly detection with noisy data[C]//Advances in Neural Information Processing Systems (NeurIPS). Red Hook: Curran Associates, 2022, 35: 15433-15445. DOI: 10.52202/068431-1123.",
+    "[12] Jeong J, Zou Y, Kim T, et al. WinCLIP: Zero-/few-shot anomaly classification and segmentation[C]//2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). Piscataway: IEEE, 2023: 19606-19616. DOI: 10.1109/CVPR52729.2023.01878.",
+    "[13] Li X, Huang Z, Xue F, et al. MuSc: Zero-shot industrial anomaly classification and segmentation with mutual scoring of the unlabeled images[C/OL]//International Conference on Learning Representations (ICLR). 2024[2026-11-28]. https://openreview.net/forum?id=AHgc5SMdtd.",
+    "[14] Guo J, Lu S, Zhang W, et al. Dinomaly: The less is more philosophy in multi-class unsupervised anomaly detection[C]//2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). Piscataway: IEEE, 2025: 20405-20415. DOI: 10.1109/CVPR52734.2025.01900.",
+    "[15] Luo W, Cao Y, Yao H, et al. Exploring intrinsic normal prototypes within a single image for universal anomaly detection[C]//2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). Piscataway: IEEE, 2025: 9974-9983. DOI: 10.1109/CVPR52734.2025.00932.",
+    "[16] Fawcett T. An introduction to ROC analysis[J]. Pattern Recognition Letters, 2006, 27(8): 861-874. DOI: 10.1016/j.patrec.2005.10.010.",
+    "[17] Pedregosa F, Varoquaux G, Gramfort A, et al. Scikit-learn: Machine learning in Python[J]. Journal of Machine Learning Research, 2011, 12: 2825-2830.",
+    "[18] Bergmann P, Batzner K, Fauser M, et al. The MVTec anomaly detection dataset: A comprehensive real-world dataset for unsupervised anomaly detection[J]. International Journal of Computer Vision, 2021, 129(4): 1038-1059. DOI: 10.1007/s11263-020-01400-4.",
+    "[19] Heckler-Kram L, Neudeck J H, Scheler U, et al. The MVTec AD 2 dataset: Advanced scenarios for unsupervised anomaly detection[J]. International Journal of Computer Vision, 2026, 134(4): 175. DOI: 10.1007/s11263-026-02743-0.",
+]

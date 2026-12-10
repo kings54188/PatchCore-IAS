@@ -1,0 +1,46 @@
+{
+  "schema": "exp16-e5-category-calibration-v1",
+  "generated_at": "2026-12-08T11:58:15+08:00",
+  "category": "zipper",
+  "calibration_source": "train_good_holdout20_seed42",
+  "split_seed": 42,
+  "calibration_normal_count": 48,
+  "backend": "onnx",
+  "elapsed_seconds": 94.06574249999903,
+  "center224": {
+    "bank_type": "m0prime_center224",
+    "bank_vectors": 18816,
+    "bank_sha256": "e00d48f4de4f9c389e8724607fa0039090a08dd1f794464b2d150d767083ada8",
+    "n": 48,
+    "t_p95": 1.0905259609222413,
+    "t_max": 1.15899658203125,
+    "min": 0.6457796096801758,
+    "median": 0.7635350227355957,
+    "mean": 0.8129633863766988,
+    "std": 0.13239775545500068
+  },
+  "four_window_agg2": {
+    "bank_type": "bc4_four_window",
+    "bank_vectors": 18816,
+    "bank_sha256": "4c698c8cc4e215ea5b81f879383f52488689d4b97fad8011a0da9eba8a2073d6",
+    "n": 48,
+    "t_p95": 0.8952814511489122,
+    "t_max": 1.0401439401321113,
+    "min": 0.6289810175076127,
+    "median": 0.7140634952811524,
+    "mean": 0.7366466865205439,
+    "std": 0.0887968996677672
+  },
+  "four_window_agg0_diagnostic": {
+    "bank_type": "bc4_four_window",
+    "bank_vectors": 18816,
+    "bank_sha256": "4c698c8cc4e215ea5b81f879383f52488689d4b97fad8011a0da9eba8a2073d6",
+    "n": 48,
+    "t_p95": 1.098857831954956,
+    "t_max": 1.3134384155273438,
+    "min": 0.7157087326049805,
+    "median": 0.8940143585205078,
+    "mean": 0.9133313993612925,
+    "std": 0.12250399093701878
+  }
+}

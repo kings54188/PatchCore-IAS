@@ -1,0 +1,140 @@
+{
+  "schema": "exp16-e5-category-calibration-v1",
+  "generated_at": "2026-12-08T11:42:15+08:00",
+  "category": "bottle",
+  "calibration_source": "train_good_holdout20_seed42",
+  "split_seed": 42,
+  "calibration_normal_count": 42,
+  "backend": "onnx",
+  "elapsed_seconds": 70.99471446300049,
+  "center224": {
+    "bank_type": "m0prime_center224",
+    "bank_vectors": 16366,
+    "bank_sha256": "134c2b57432129cb98939a8ea8f7ecba9b983cd2e359ff7527d9c94fa347ec0a",
+    "n": 42,
+    "t_p95": 1.73320779800415,
+    "t_max": 2.0060062408447266,
+    "min": 0.9674644470214844,
+    "median": 1.3344573974609375,
+    "mean": 1.3794477326529366,
+    "std": 0.21974015251898993
+  },
+  "four_window_agg2": {
+    "bank_type": "bc4_four_window",
+    "bank_vectors": 16366,
+    "bank_sha256": "0d26408c82fc3a0490f4d736019c24d0d4f74591b882dfe26b5b12b74a5578f0",
+    "n": 42,
+    "t_p95": 1.4632165011717007,
+    "t_max": 1.8495801975950599,
+    "min": 0.8335183884482831,
+    "median": 1.159756829496473,
+    "mean": 1.1843898575309486,
+    "std": 0.18686170881625805
+  },
+  "four_window_agg0_diagnostic": {
+    "bank_type": "bc4_four_window",
+    "bank_vectors": 16366,
+    "bank_sha256": "0d26408c82fc3a0490f4d736019c24d0d4f74591b882dfe26b5b12b74a5578f0",
+    "n": 42,
+    "t_p95": 1.9187752723693843,
+    "t_max": 2.4557018280029297,
+    "min": 1.0770015716552734,
+    "median": 1.4680671691894531,
+    "mean": 1.501838207244873,
+    "std": 0.2568390427036636
+  },
+  "manual_quantile_check": {
+    "center224": {
+      "category": "bottle",
+      "mode": "center224",
+      "n": 42,
+      "formula": "linear interpolation (numpy default): pos = 0.95 * (n - 1)",
+      "pos": 38.949999999999996,
+      "lo_index_0based": 38,
+      "hi_index_0based": 39,
+      "frac": 0.9499999999999957,
+      "lo_image": "train/good/039.png",
+      "lo_score": 1.6768207550048828,
+      "hi_image": "train/good/028.png",
+      "hi_score": 1.736175537109375,
+      "max_image": "train/good/175.png",
+      "max_score": 2.0060062408447266,
+      "manual_t_p95": 1.73320779800415,
+      "numpy_t_p95": 1.73320779800415,
+      "abs_diff": 0.0,
+      "top5_scores": [
+        {
+          "rank_0based": 37,
+          "image": "train/good/114.png",
+          "score": 1.6734418869018555
+        },
+        {
+          "rank_0based": 38,
+          "image": "train/good/039.png",
+          "score": 1.6768207550048828
+        },
+        {
+          "rank_0based": 39,
+          "image": "train/good/028.png",
+          "score": 1.736175537109375
+        },
+        {
+          "rank_0based": 40,
+          "image": "train/good/056.png",
+          "score": 1.8106422424316406
+        },
+        {
+          "rank_0based": 41,
+          "image": "train/good/175.png",
+          "score": 2.0060062408447266
+        }
+      ]
+    },
+    "four_window_agg2": {
+      "category": "bottle",
+      "mode": "four_window_agg2",
+      "n": 42,
+      "formula": "linear interpolation (numpy default): pos = 0.95 * (n - 1)",
+      "pos": 38.949999999999996,
+      "lo_index_0based": 38,
+      "hi_index_0based": 39,
+      "frac": 0.9499999999999957,
+      "lo_image": "train/good/023.png",
+      "lo_score": 1.4577270806767046,
+      "hi_image": "train/good/175.png",
+      "hi_score": 1.4635054180398583,
+      "max_image": "train/good/188.png",
+      "max_score": 1.8495801975950599,
+      "manual_t_p95": 1.4632165011717007,
+      "numpy_t_p95": 1.4632165011717007,
+      "abs_diff": 0.0,
+      "top5_scores": [
+        {
+          "rank_0based": 37,
+          "image": "train/good/039.png",
+          "score": 1.4524484695866704
+        },
+        {
+          "rank_0based": 38,
+          "image": "train/good/023.png",
+          "score": 1.4577270806767046
+        },
+        {
+          "rank_0based": 39,
+          "image": "train/good/175.png",
+          "score": 1.4635054180398583
+        },
+        {
+          "rank_0based": 40,
+          "image": "train/good/028.png",
+          "score": 1.5181449470110238
+        },
+        {
+          "rank_0based": 41,
+          "image": "train/good/188.png",
+          "score": 1.8495801975950599
+        }
+      ]
+    }
+  }
+}

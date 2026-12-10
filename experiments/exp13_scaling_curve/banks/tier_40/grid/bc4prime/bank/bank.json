@@ -1,0 +1,107 @@
+{
+  "bank_file_sha256": "d288b45f4704bf237e8ff8be57b252fae7d4160b2c5ebf4322063d83e59365d0",
+  "bank_raw_sha256": "3f066a872e02df3f00226efa6dbe06cb9b186569cfe229fdc15532771d0de1a9",
+  "dtype": "float32",
+  "identity": {
+    "bank_type": "bc4_four_window",
+    "bn_mode": "v1_legacy_43_129_0",
+    "category": "grid",
+    "config": {
+      "augmentation": false,
+      "backbone": "wide_resnet50_2",
+      "bn_mode": "v1_legacy_43_129_0",
+      "coreset_ratio": 0.03127946972627914,
+      "crop": 224,
+      "embedding_dimension": 1024,
+      "extraction_backend": "onnx_cpu_fp32",
+      "k": 1,
+      "layers": [
+        "layer2",
+        "layer3"
+      ],
+      "number_of_starting_points": 10,
+      "patchsize": 3,
+      "projection_dim": 128,
+      "resize": 256,
+      "sampler": "approx_greedy_coreset",
+      "seed": 0,
+      "target_vectors": 10299,
+      "tiles": [
+        [
+          0,
+          0
+        ],
+        [
+          32,
+          0
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          32,
+          32
+        ]
+      ],
+      "use_backbone_rng_offset": true,
+      "weights": "IMAGENET1K_V1"
+    },
+    "coreset_ratio": 0.03127946972627914,
+    "experiment": "E12_exp13_scaling_curve",
+    "manifest_sha256": "9872f05c1080da92fa8247bbe42de4ccb7fc701d510a42fecce49d6f8bd2f954",
+    "onnx_model_sha256": "3e5d6dcff01b7f0d8213fc51be32ab5770bb2d9cd562793d49fc8710bf27b85e",
+    "patchcore_commit": "fcaa92f124fb1ad74a7acf56726decd4b27cbcad",
+    "seed": 0,
+    "split_lists_path": "experiments/exp13_scaling_curve/split_lists_nested.json",
+    "split_lists_sha256": "81679d6a31b35d4ee8c66ae8b963715d537d472ec2da7059f8e92f1597dfe419",
+    "target_vectors": 10299,
+    "tier_file_list_sha256": "b8093932787c5311731739c1143e3f3082d7558cafb91e1c77d3ec545d40d774",
+    "tier_id": "tier_40",
+    "tier_pct": 40,
+    "tiles": [
+      [
+        0,
+        0
+      ],
+      [
+        32,
+        0
+      ],
+      [
+        0,
+        32
+      ],
+      [
+        32,
+        32
+      ]
+    ],
+    "train_images_count": 105,
+    "train_split_fraction": 0.4,
+    "train_split_policy": "nested_40pct_seed42",
+    "train_split_seed": 42,
+    "use_backbone_rng_offset": true,
+    "weights_sha256": "95faca4d11227dddf8633dbb5ff6c8a9003c1aa5b8945c73834b8007b10950b8"
+  },
+  "schema": "m0-bank-v1",
+  "shape": [
+    10299,
+    1024
+  ],
+  "statistics": {
+    "build_seconds": 54.78872315100307,
+    "candidate_patches": 329280,
+    "coreset_ratio": 0.03127946972627914,
+    "coreset_seconds": 53.875593349002884,
+    "coreset_vectors": 10299,
+    "dimension": 1024,
+    "per_tile_patch_grid": [
+      28,
+      28
+    ],
+    "tiles_per_image": 4,
+    "train_images": 105,
+    "train_split_policy": "nested_40pct_seed42"
+  }
+}

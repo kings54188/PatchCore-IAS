@@ -1,0 +1,22 @@
+{
+  "files": {
+    "LICENSE": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b",
+    "NOTICE": "d4290ed64c2edd0fce1d84e3f9dfb2881240fe534def76b8cd29ed6af683e287",
+    "bin/load_and_evaluate_patchcore.py": "083b39a0bde2f484a0655d9f34b9a0760b81e638c1b97daa6033bcf7848839fe",
+    "bin/run_patchcore.py": "93de98a15bf782dfa52d4133eed0a1bf82dbefcd42649bce5d9767a36cf59ce1",
+    "src/patchcore/VERSION": "e9dd8507f4bf0c6f42458e41aea833ad0bd3f6127272335eee9bf4d58541ed67",
+    "src/patchcore/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/patchcore/backbones.py": "d02b4317f8a9e4cca17d6c0c4f4760d00bf9020cbd25d33f88f27198384d4472",
+    "src/patchcore/common.py": "e18e05d976f029ecad1fe786c270fdb8d6f2f1bf69d466f22f90704154e7fe7d",
+    "src/patchcore/datasets/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/patchcore/datasets/mvtec.py": "ccc9afd84d8145ca1f3241fc2156988029742664f40f24dd04725c488fb3bf76",
+    "src/patchcore/metrics.py": "5c0c1942643b2eda63fbbaacffaeeedb4fded35a628094fa9fa4a672805db7f5",
+    "src/patchcore/networks/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/patchcore/patchcore.py": "70cb638cd78692159e4a210424b37763558e8af8969109ef3d83765c351f3027",
+    "src/patchcore/py.typed": "0db0837008abbfbebd1d2d626f364b5eaf153dacd87fb24290a4b38f772db9d3",
+    "src/patchcore/sampler.py": "39612cd2b486865ece304348f740f4bc700a1c2e8684fbab3c2ed016c7801f2d",
+    "src/patchcore/utils.py": "c0d0f2c78f228e5c73bc33a9985ab46bfc7e853bc5cc1e2302d209625d665af7"
+  },
+  "patch": "patches/patchcore-cli-knn.patch",
+  "upstream_commit": "fcaa92f124fb1ad74a7acf56726decd4b27cbcad"
+}

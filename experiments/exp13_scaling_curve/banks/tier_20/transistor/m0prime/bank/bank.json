@@ -1,0 +1,71 @@
+{
+  "bank_file_sha256": "2fb3f343eeddb390f79523de3420e77d9757b961ec80117df533a550c71b5f61",
+  "bank_raw_sha256": "0e25c1ba2142eb5662aca5dc80c79bdb9f97ef26ddda0585a94c2660a61761a6",
+  "dtype": "float32",
+  "identity": {
+    "bank_type": "m0prime_center224",
+    "bn_mode": "v1_legacy_43_129_0",
+    "category": "transistor",
+    "config": {
+      "augmentation": false,
+      "backbone": "wide_resnet50_2",
+      "bn_mode": "v1_legacy_43_129_0",
+      "coreset_ratio": 0.12529636854741896,
+      "crop": 224,
+      "embedding_dimension": 1024,
+      "extraction_backend": "onnx_cpu_fp32",
+      "k": 1,
+      "layers": [
+        "layer2",
+        "layer3"
+      ],
+      "number_of_starting_points": 10,
+      "patchsize": 3,
+      "projection_dim": 128,
+      "resize": 256,
+      "sampler": "approx_greedy_coreset",
+      "seed": 0,
+      "target_vectors": 4125,
+      "use_backbone_rng_offset": true,
+      "weights": "IMAGENET1K_V1"
+    },
+    "coreset_ratio": 0.12529636854741896,
+    "experiment": "E12_exp13_scaling_curve",
+    "manifest_sha256": "9872f05c1080da92fa8247bbe42de4ccb7fc701d510a42fecce49d6f8bd2f954",
+    "onnx_model_sha256": "3e5d6dcff01b7f0d8213fc51be32ab5770bb2d9cd562793d49fc8710bf27b85e",
+    "patchcore_commit": "fcaa92f124fb1ad74a7acf56726decd4b27cbcad",
+    "seed": 0,
+    "split_lists_path": "experiments/exp13_scaling_curve/split_lists_nested.json",
+    "split_lists_sha256": "81679d6a31b35d4ee8c66ae8b963715d537d472ec2da7059f8e92f1597dfe419",
+    "target_vectors": 4125,
+    "tier_file_list_sha256": "dc6cbdb56a3042082c007d1aef7c913813ef67496458ee9ebd34c256c0a56ed5",
+    "tier_id": "tier_20",
+    "tier_pct": 20,
+    "train_images_count": 42,
+    "train_split_fraction": 0.2,
+    "train_split_policy": "nested_20pct_seed42",
+    "train_split_seed": 42,
+    "use_backbone_rng_offset": true,
+    "weights_sha256": "95faca4d11227dddf8633dbb5ff6c8a9003c1aa5b8945c73834b8007b10950b8"
+  },
+  "schema": "m0-bank-v1",
+  "shape": [
+    4125,
+    1024
+  ],
+  "statistics": {
+    "build_seconds": 2.369977235000988,
+    "candidate_patches": 32928,
+    "coreset_ratio": 0.12529636854741896,
+    "coreset_seconds": 1.6782324169980711,
+    "coreset_vectors": 4125,
+    "dimension": 1024,
+    "per_tile_patch_grid": [
+      28,
+      28
+    ],
+    "tiles_per_image": 1,
+    "train_images": 42,
+    "train_split_policy": "nested_20pct_seed42"
+  }
+}

@@ -1,0 +1,830 @@
+{
+  "schema": "exp18-s5-e7-stage-redefinition-v1",
+  "generated_at": "2026-12-08T16:41:41+08:00",
+  "raw_identity_checks": {
+    "holdout421_segmented": {
+      "center224": {
+        "n_rows": 1263,
+        "max_abs_err_ms": {
+          "preprocess_eq_io_plus_resize": 0.0,
+          "backbone_eq_ort_plus_patch": 0.0,
+          "scoring_eq_faiss_plus_smooth": 0.0,
+          "model_core_eq_bb_plus_sc_plus_agg": 0.0,
+          "predict_stage_eq_rsz_plus_core": 0.0,
+          "segment_sum_eq_pre_bb_sc_agg_dec": 0.0,
+          "fn_e2e_eq_segment_sum_plus_residual": 0.0,
+          "fn_e2e_eq_io_plus_predict_plus_dec_plus_res": 0.0
+        },
+        "overall_max_err_ms": 0.0
+      },
+      "four_window_agg2": {
+        "n_rows": 1263,
+        "max_abs_err_ms": {
+          "preprocess_eq_io_plus_resize": 0.0,
+          "backbone_eq_ort_plus_patch": 0.0,
+          "scoring_eq_faiss_plus_smooth": 0.0,
+          "model_core_eq_bb_plus_sc_plus_agg": 0.0,
+          "predict_stage_eq_rsz_plus_core": 0.0,
+          "segment_sum_eq_pre_bb_sc_agg_dec": 0.0,
+          "fn_e2e_eq_segment_sum_plus_residual": 0.0,
+          "fn_e2e_eq_io_plus_predict_plus_dec_plus_res": 0.0
+        },
+        "overall_max_err_ms": 0.0
+      }
+    },
+    "dev182_segmented": {
+      "center224": {
+        "n_rows": 546,
+        "max_abs_err_ms": {
+          "preprocess_eq_io_plus_resize": 0.0,
+          "backbone_eq_ort_plus_patch": 0.0,
+          "scoring_eq_faiss_plus_smooth": 0.0,
+          "model_core_eq_bb_plus_sc_plus_agg": 0.0,
+          "predict_stage_eq_rsz_plus_core": 0.0,
+          "segment_sum_eq_pre_bb_sc_agg_dec": 0.0,
+          "fn_e2e_eq_segment_sum_plus_residual": 0.0,
+          "fn_e2e_eq_io_plus_predict_plus_dec_plus_res": 0.0
+        },
+        "overall_max_err_ms": 0.0
+      },
+      "four_window_agg2": {
+        "n_rows": 546,
+        "max_abs_err_ms": {
+          "preprocess_eq_io_plus_resize": 0.0,
+          "backbone_eq_ort_plus_patch": 0.0,
+          "scoring_eq_faiss_plus_smooth": 0.0,
+          "model_core_eq_bb_plus_sc_plus_agg": 0.0,
+          "predict_stage_eq_rsz_plus_core": 0.0,
+          "segment_sum_eq_pre_bb_sc_agg_dec": 0.0,
+          "fn_e2e_eq_segment_sum_plus_residual": 0.0,
+          "fn_e2e_eq_io_plus_predict_plus_dec_plus_res": 0.0
+        },
+        "overall_max_err_ms": 0.0
+      }
+    },
+    "http_vs_segmented_score_max_abs_diff": 0.0,
+    "http_minus_srv_identity_max_abs_err_ms": 0.0
+  },
+  "paired_sub150_checks": {
+    "center224": {
+      "n_paired_rows": 450,
+      "n_unique_images": 150,
+      "exact_mean_max_identity_err_ms": 1.1368683772161603e-13,
+      "display_2dec_fn_e2e_rounding_err_ms": 0.0,
+      "display_2dec_http_e2e_rounding_err_ms": 0.0,
+      "repeat_median_nonadditivity_fn_e2e_ms": 2.4390494933520017,
+      "repeat_median_nonadditivity_http_e2e_ms": -0.45058093335080684,
+      "micro_benchmark_ref": {
+        "n_samples": 5,
+        "decode_image_mean_ms": 17.344,
+        "render_heatmap_mean_ms": 0.603,
+        "persist_4png_sqlite_mean_ms": 263.096,
+        "micro_sum_ms": 281.043,
+        "implied_http_json_and_sampling_residual_ms": 2.3721612955328624
+      }
+    },
+    "four_window_agg2": {
+      "n_paired_rows": 450,
+      "n_unique_images": 150,
+      "exact_mean_max_identity_err_ms": 6.821210263296962e-13,
+      "display_2dec_fn_e2e_rounding_err_ms": 0.0,
+      "display_2dec_http_e2e_rounding_err_ms": 0.01,
+      "repeat_median_nonadditivity_fn_e2e_ms": 0.04097647322123521,
+      "repeat_median_nonadditivity_http_e2e_ms": 1.096182373415104,
+      "micro_benchmark_ref": {
+        "n_samples": 5,
+        "decode_image_mean_ms": 16.62,
+        "render_heatmap_mean_ms": 0.784,
+        "persist_4png_sqlite_mean_ms": 273.038,
+        "micro_sum_ms": 290.442,
+        "implied_http_json_and_sampling_residual_ms": 2.8050201910796773
+      }
+    }
+  },
+  "paired_sub150_rows": [
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "center224",
+      "hierarchy": "fn_component",
+      "stage_id": "S_io",
+      "stage_name": "磁盘读图解码 io_decode_ms",
+      "paired_mean_ms": 19.837486259999523,
+      "repeat_median_ref_ms": 17.008199813330975,
+      "pct_of_fn_e2e": 5.262487088312208,
+      "pct_of_http_e2e": null,
+      "exact_identity_formula": "fn_e2e 组成项 (1/4)"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "center224",
+      "hierarchy": "pred_component",
+      "stage_id": "S_rsz",
+      "stage_name": "缩放裁剪归一化 resize_norm_ms",
+      "paired_mean_ms": 3.8305598422185643,
+      "repeat_median_ref_ms": 3.830372873323237,
+      "pct_of_fn_e2e": 1.0161706703399087,
+      "pct_of_http_e2e": 0.5522053183595557,
+      "exact_identity_formula": "predict_stage 组成项 (1/4)"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "center224",
+      "hierarchy": "pred_sub",
+      "stage_id": "S_ort",
+      "stage_name": "  └─ ORT 前向 ort_forward_ms",
+      "paired_mean_ms": 38.90031972444376,
+      "repeat_median_ref_ms": 39.09928205999222,
+      "pct_of_fn_e2e": 10.31947433248566,
+      "pct_of_http_e2e": 5.607786935207814,
+      "exact_identity_formula": "backbone 子项 (1/2)"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "center224",
+      "hierarchy": "pred_sub",
+      "stage_id": "S_pe",
+      "stage_name": "  └─ Patch 对齐与嵌入 patch_embed_ms",
+      "paired_mean_ms": 47.10363668666863,
+      "repeat_median_ref_ms": 45.98889833333336,
+      "pct_of_fn_e2e": 12.495649732394517,
+      "pct_of_http_e2e": 6.790359572450865,
+      "exact_identity_formula": "backbone 子项 (2/2)"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "center224",
+      "hierarchy": "pred_component",
+      "stage_id": "S_bb",
+      "stage_name": "骨干特征提取 backbone_ms",
+      "paired_mean_ms": 86.00395641111238,
+      "repeat_median_ref_ms": 85.1665356800034,
+      "pct_of_fn_e2e": 22.81512406488017,
+      "pct_of_http_e2e": 12.398146507658677,
+      "exact_identity_formula": "= ort_forward + patch_embed; predict_stage 组成项 (2/4)"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "center224",
+      "hierarchy": "pred_sub",
+      "stage_id": "S_faiss",
+      "stage_name": "  └─ FAISS 最近邻 faiss_nn_ms",
+      "paired_mean_ms": 263.3098127866611,
+      "repeat_median_ref_ms": 264.67297506665693,
+      "pct_of_fn_e2e": 69.85081032216137,
+      "pct_of_http_e2e": 37.958179740338046,
+      "exact_identity_formula": "scoring 子项 (1/2)"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "center224",
+      "hierarchy": "pred_sub",
+      "stage_id": "S_smooth",
+      "stage_name": "  └─ 上采样平滑与校验 seg_smooth_ms",
+      "paired_mean_ms": 1.739686073330328,
+      "repeat_median_ref_ms": 1.7098669533243083,
+      "pct_of_fn_e2e": 0.461503810443856,
+      "pct_of_http_e2e": 0.25078942544666444,
+      "exact_identity_formula": "scoring 子项 (2/2)"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "center224",
+      "hierarchy": "pred_component",
+      "stage_id": "S_sc",
+      "stage_name": "库检索与打分 scoring_ms",
+      "paired_mean_ms": 265.04949885999144,
+      "repeat_median_ref_ms": 266.4872857933293,
+      "pct_of_fn_e2e": 70.31231413260522,
+      "pct_of_http_e2e": 38.20896916578471,
+      "exact_identity_formula": "= faiss_nn + seg_smooth; predict_stage 组成项 (3/4)"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "center224",
+      "hierarchy": "pred_component",
+      "stage_id": "S_agg",
+      "stage_name": "四窗口聚合 aggregation_ms",
+      "paired_mean_ms": 0.0,
+      "repeat_median_ref_ms": 0.0,
+      "pct_of_fn_e2e": 0.0,
+      "pct_of_http_e2e": 0.0,
+      "exact_identity_formula": "predict_stage 组成项 (4/4; center224 恒为 0)"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "center224",
+      "hierarchy": "subtotal",
+      "stage_id": "T_pred",
+      "stage_name": "预测段合计 predict_stage_ms",
+      "paired_mean_ms": 354.8840151133224,
+      "repeat_median_ref_ms": 355.64606805998517,
+      "pct_of_fn_e2e": 94.14360886782531,
+      "pct_of_http_e2e": 51.15932099180294,
+      "exact_identity_formula": "= resize_norm + backbone + scoring + aggregation"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "center224",
+      "hierarchy": "fn_component",
+      "stage_id": "S_dec",
+      "stage_name": "阈值判定与封装 decision_ms",
+      "paired_mean_ms": 0.003356788883037451,
+      "repeat_median_ref_ms": 0.003377739991871446,
+      "pct_of_fn_e2e": 0.0008904887405414122,
+      "pct_of_http_e2e": null,
+      "exact_identity_formula": "fn_e2e 组成项 (3/4)"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "center224",
+      "hierarchy": "subtotal",
+      "stage_id": "T_segsum",
+      "stage_name": "五段显式求和 segment_sum_ms",
+      "paired_mean_ms": 374.72485816220495,
+      "repeat_median_ref_ms": 375.35228497333117,
+      "pct_of_fn_e2e": 99.40698644487806,
+      "pct_of_http_e2e": null,
+      "exact_identity_formula": "= io_decode + predict_stage + decision = pre + bb + sc + agg + dec"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "center224",
+      "hierarchy": "fn_component",
+      "stage_id": "S_res",
+      "stage_name": "段间残差 residual_ms（张量释放/调度）",
+      "paired_mean_ms": 2.2354255800175653,
+      "repeat_median_ref_ms": 2.301459433345675,
+      "pct_of_fn_e2e": 0.5930135551219557,
+      "pct_of_http_e2e": null,
+      "exact_identity_formula": "= fn_e2e - segment_sum; fn_e2e 组成项 (4/4)"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "center224",
+      "hierarchy": "total_fn",
+      "stage_id": "T_fn_e2e",
+      "stage_name": "函数级端到端总耗时 fn_e2e_ms",
+      "paired_mean_ms": 376.9602837422225,
+      "repeat_median_ref_ms": 377.3981545400057,
+      "pct_of_fn_e2e": 100.0,
+      "pct_of_http_e2e": null,
+      "exact_identity_formula": "= io_decode + predict_stage + decision + residual = segment_sum + residual"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "center224",
+      "hierarchy": "http_bridge",
+      "stage_id": "H_uplift",
+      "stage_name": "HTTP 服务端推理上浮 server_inference_uplift_ms",
+      "paired_mean_ms": 55.38480577336335,
+      "repeat_median_ref_ms": 54.9115438934056,
+      "pct_of_fn_e2e": null,
+      "pct_of_http_e2e": 7.984155205534893,
+      "exact_identity_formula": "= server_inference - predict_stage（热稳态降频 + uvicorn 线程池 + 内部残差）"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "center224",
+      "hierarchy": "subtotal",
+      "stage_id": "T_srv_inf",
+      "stage_name": "API 服务端预测耗时 server_inference_ms",
+      "paired_mean_ms": 410.26882088668566,
+      "repeat_median_ref_ms": 410.55761195339073,
+      "pct_of_fn_e2e": null,
+      "pct_of_http_e2e": 59.143476197337826,
+      "exact_identity_formula": "= predict_stage + server_inference_uplift（即 API 返回 inference_seconds）"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "center224",
+      "hierarchy": "http_bridge",
+      "stage_id": "H_noninf",
+      "stage_name": "HTTP 非推理开销 http_minus_server_inf_ms",
+      "paired_mean_ms": 283.41516129553287,
+      "repeat_median_ref_ms": 283.3557299732881,
+      "pct_of_fn_e2e": null,
+      "pct_of_http_e2e": 40.85652380266215,
+      "exact_identity_formula": "= http_e2e - server_inference（含解码+热图+4 PNG/SQLite写盘+HTTP/JSON）"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "center224",
+      "hierarchy": "http_sub_ref",
+      "stage_id": "H_mb_dec",
+      "stage_name": "  ├─ [微基准参考 n=5] decode_image_ms",
+      "paired_mean_ms": 17.344,
+      "repeat_median_ref_ms": null,
+      "pct_of_fn_e2e": null,
+      "pct_of_http_e2e": null,
+      "exact_identity_formula": "独立微基准参考（非 sub150 逐图加法项）"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "center224",
+      "hierarchy": "http_sub_ref",
+      "stage_id": "H_mb_heat",
+      "stage_name": "  ├─ [微基准参考 n=5] render_heatmap_ms",
+      "paired_mean_ms": 0.603,
+      "repeat_median_ref_ms": null,
+      "pct_of_fn_e2e": null,
+      "pct_of_http_e2e": null,
+      "exact_identity_formula": "独立微基准参考（非 sub150 逐图加法项）"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "center224",
+      "hierarchy": "http_sub_ref",
+      "stage_id": "H_mb_pers",
+      "stage_name": "  ├─ [微基准参考 n=5] persist_4png_sqlite_ms",
+      "paired_mean_ms": 263.096,
+      "repeat_median_ref_ms": null,
+      "pct_of_fn_e2e": null,
+      "pct_of_http_e2e": null,
+      "exact_identity_formula": "独立微基准参考（非 sub150 逐图加法项）"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "center224",
+      "hierarchy": "http_sub_ref",
+      "stage_id": "H_mb_res",
+      "stage_name": "  └─ [推算残差] HTTP/JSON 及抽样差",
+      "paired_mean_ms": 2.3721612955328624,
+      "repeat_median_ref_ms": null,
+      "pct_of_fn_e2e": null,
+      "pct_of_http_e2e": null,
+      "exact_identity_formula": "= http_minus_server_inf - micro_sum"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "center224",
+      "hierarchy": "http_bridge",
+      "stage_id": "H_minus_pred",
+      "stage_name": "HTTP 相对预测段总差 http_minus_predict_stage_ms",
+      "paired_mean_ms": 338.7999670688962,
+      "repeat_median_ref_ms": null,
+      "pct_of_fn_e2e": null,
+      "pct_of_http_e2e": 48.84067900819705,
+      "exact_identity_formula": "= server_inference_uplift + http_minus_server_inf"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "center224",
+      "hierarchy": "total_http",
+      "stage_id": "T_http_e2e",
+      "stage_name": "HTTP 端到端总耗时 http_e2e_ms",
+      "paired_mean_ms": 693.6839821822186,
+      "repeat_median_ref_ms": 693.4627609933281,
+      "pct_of_fn_e2e": null,
+      "pct_of_http_e2e": 100.0,
+      "exact_identity_formula": "= predict_stage + server_inference_uplift + http_minus_server_inf = server_inference + http_minus_server_inf"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "four_window_agg2",
+      "hierarchy": "fn_component",
+      "stage_id": "S_io",
+      "stage_name": "磁盘读图解码 io_decode_ms",
+      "paired_mean_ms": 16.896400715538928,
+      "repeat_median_ref_ms": 16.903396073347114,
+      "pct_of_fn_e2e": 1.1592440669665196,
+      "pct_of_http_e2e": null,
+      "exact_identity_formula": "fn_e2e 组成项 (1/4)"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "four_window_agg2",
+      "hierarchy": "pred_component",
+      "stage_id": "S_rsz",
+      "stage_name": "缩放裁剪归一化 resize_norm_ms",
+      "paired_mean_ms": 4.666195279974596,
+      "repeat_median_ref_ms": 4.665875126585585,
+      "pct_of_fn_e2e": 0.3201426910195764,
+      "pct_of_http_e2e": 0.23731534272509408,
+      "exact_identity_formula": "predict_stage 组成项 (1/4)"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "four_window_agg2",
+      "hierarchy": "pred_sub",
+      "stage_id": "S_ort",
+      "stage_name": "  └─ ORT 前向 ort_forward_ms",
+      "paired_mean_ms": 156.6019142711093,
+      "repeat_median_ref_ms": 156.96061669334236,
+      "pct_of_fn_e2e": 10.744290636255345,
+      "pct_of_http_e2e": 7.964526713261868,
+      "exact_identity_formula": "backbone 子项 (1/2)"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "four_window_agg2",
+      "hierarchy": "pred_sub",
+      "stage_id": "S_pe",
+      "stage_name": "  └─ Patch 对齐与嵌入 patch_embed_ms",
+      "paired_mean_ms": 188.55835936888877,
+      "repeat_median_ref_ms": 188.8679910733299,
+      "pct_of_fn_e2e": 12.936788316952104,
+      "pct_of_http_e2e": 9.58978117982943,
+      "exact_identity_formula": "backbone 子项 (2/2)"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "four_window_agg2",
+      "hierarchy": "pred_component",
+      "stage_id": "S_bb",
+      "stage_name": "骨干特征提取 backbone_ms",
+      "paired_mean_ms": 345.16027363999814,
+      "repeat_median_ref_ms": 343.9979957133134,
+      "pct_of_fn_e2e": 23.68107895320745,
+      "pct_of_http_e2e": 17.5543078930913,
+      "exact_identity_formula": "= ort_forward + patch_embed; predict_stage 组成项 (2/4)"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "four_window_agg2",
+      "hierarchy": "pred_sub",
+      "stage_id": "S_faiss",
+      "stage_name": "  └─ FAISS 最近邻 faiss_nn_ms",
+      "paired_mean_ms": 1073.1073170000107,
+      "repeat_median_ref_ms": 1073.86973669332,
+      "pct_of_fn_e2e": 73.62475070247197,
+      "pct_of_http_e2e": 54.57654800852016,
+      "exact_identity_formula": "scoring 子项 (1/2)"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "four_window_agg2",
+      "hierarchy": "pred_sub",
+      "stage_id": "S_smooth",
+      "stage_name": "  └─ 上采样平滑与校验 seg_smooth_ms",
+      "paired_mean_ms": 7.177345584425186,
+      "repeat_median_ref_ms": 7.1733106399642566,
+      "pct_of_fn_e2e": 0.49243004030209875,
+      "pct_of_http_e2e": 0.36502849217094424,
+      "exact_identity_formula": "scoring 子项 (2/2)"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "four_window_agg2",
+      "hierarchy": "pred_component",
+      "stage_id": "S_sc",
+      "stage_name": "库检索与打分 scoring_ms",
+      "paired_mean_ms": 1080.2846625844359,
+      "repeat_median_ref_ms": 1081.1081126533009,
+      "pct_of_fn_e2e": 74.11718074277407,
+      "pct_of_http_e2e": 54.94157650069111,
+      "exact_identity_formula": "= faiss_nn + seg_smooth; predict_stage 组成项 (3/4)"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "four_window_agg2",
+      "hierarchy": "pred_component",
+      "stage_id": "S_agg",
+      "stage_name": "四窗口聚合 aggregation_ms",
+      "paired_mean_ms": 0.8676187866674607,
+      "repeat_median_ref_ms": 0.8668322199825221,
+      "pct_of_fn_e2e": 0.05952640137777793,
+      "pct_of_http_e2e": 0.04412572499834163,
+      "exact_identity_formula": "predict_stage 组成项 (4/4; center224 恒为 0)"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "four_window_agg2",
+      "hierarchy": "subtotal",
+      "stage_id": "T_pred",
+      "stage_name": "预测段合计 predict_stage_ms",
+      "paired_mean_ms": 1430.978750291076,
+      "repeat_median_ref_ms": 1429.9250422600287,
+      "pct_of_fn_e2e": 98.17792878837888,
+      "pct_of_http_e2e": 72.77732546150585,
+      "exact_identity_formula": "= resize_norm + backbone + scoring + aggregation"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "four_window_agg2",
+      "hierarchy": "fn_component",
+      "stage_id": "S_dec",
+      "stage_name": "阈值判定与封装 decision_ms",
+      "paired_mean_ms": 0.002963071101476089,
+      "repeat_median_ref_ms": 0.0029784666730847675,
+      "pct_of_fn_e2e": 0.00020329315409921292,
+      "pct_of_http_e2e": null,
+      "exact_identity_formula": "fn_e2e 组成项 (3/4)"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "four_window_agg2",
+      "hierarchy": "subtotal",
+      "stage_id": "T_segsum",
+      "stage_name": "五段显式求和 segment_sum_ms",
+      "paired_mean_ms": 1447.8781140777164,
+      "repeat_median_ref_ms": 1446.7911154266417,
+      "pct_of_fn_e2e": 99.33737614849949,
+      "pct_of_http_e2e": null,
+      "exact_identity_formula": "= io_decode + predict_stage + decision = pre + bb + sc + agg + dec"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "four_window_agg2",
+      "hierarchy": "fn_component",
+      "stage_id": "S_res",
+      "stage_name": "段间残差 residual_ms（张量释放/调度）",
+      "paired_mean_ms": 9.657981815618465,
+      "repeat_median_ref_ms": 9.981328400050794,
+      "pct_of_fn_e2e": 0.662623851500502,
+      "pct_of_http_e2e": null,
+      "exact_identity_formula": "= fn_e2e - segment_sum; fn_e2e 组成项 (4/4)"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "four_window_agg2",
+      "hierarchy": "total_fn",
+      "stage_id": "T_fn_e2e",
+      "stage_name": "函数级端到端总耗时 fn_e2e_ms",
+      "paired_mean_ms": 1457.536095893335,
+      "repeat_median_ref_ms": 1456.853721673321,
+      "pct_of_fn_e2e": 100.0,
+      "pct_of_http_e2e": null,
+      "exact_identity_formula": "= io_decode + predict_stage + decision + residual = segment_sum + residual"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "four_window_agg2",
+      "hierarchy": "http_bridge",
+      "stage_id": "H_uplift",
+      "stage_name": "HTTP 服务端推理上浮 server_inference_uplift_ms",
+      "paired_mean_ms": 242.01679369116542,
+      "repeat_median_ref_ms": 240.99159159999243,
+      "pct_of_fn_e2e": null,
+      "pct_of_http_e2e": 12.308592952920735,
+      "exact_identity_formula": "= server_inference - predict_stage（热稳态降频 + uvicorn 线程池 + 内部残差）"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "four_window_agg2",
+      "hierarchy": "subtotal",
+      "stage_id": "T_srv_inf",
+      "stage_name": "API 服务端预测耗时 server_inference_ms",
+      "paired_mean_ms": 1672.995543982241,
+      "repeat_median_ref_ms": 1672.0827014800063,
+      "pct_of_fn_e2e": null,
+      "pct_of_http_e2e": 85.08591841442656,
+      "exact_identity_formula": "= predict_stage + server_inference_uplift（即 API 返回 inference_seconds）"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "four_window_agg2",
+      "hierarchy": "http_bridge",
+      "stage_id": "H_noninf",
+      "stage_name": "HTTP 非推理开销 http_minus_server_inf_ms",
+      "paired_mean_ms": 293.2470201910797,
+      "repeat_median_ref_ms": 293.2532239599338,
+      "pct_of_fn_e2e": null,
+      "pct_of_http_e2e": 14.914081585573406,
+      "exact_identity_formula": "= http_e2e - server_inference（含解码+热图+4 PNG/SQLite写盘+HTTP/JSON）"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "four_window_agg2",
+      "hierarchy": "http_sub_ref",
+      "stage_id": "H_mb_dec",
+      "stage_name": "  ├─ [微基准参考 n=5] decode_image_ms",
+      "paired_mean_ms": 16.62,
+      "repeat_median_ref_ms": null,
+      "pct_of_fn_e2e": null,
+      "pct_of_http_e2e": null,
+      "exact_identity_formula": "独立微基准参考（非 sub150 逐图加法项）"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "four_window_agg2",
+      "hierarchy": "http_sub_ref",
+      "stage_id": "H_mb_heat",
+      "stage_name": "  ├─ [微基准参考 n=5] render_heatmap_ms",
+      "paired_mean_ms": 0.784,
+      "repeat_median_ref_ms": null,
+      "pct_of_fn_e2e": null,
+      "pct_of_http_e2e": null,
+      "exact_identity_formula": "独立微基准参考（非 sub150 逐图加法项）"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "four_window_agg2",
+      "hierarchy": "http_sub_ref",
+      "stage_id": "H_mb_pers",
+      "stage_name": "  ├─ [微基准参考 n=5] persist_4png_sqlite_ms",
+      "paired_mean_ms": 273.038,
+      "repeat_median_ref_ms": null,
+      "pct_of_fn_e2e": null,
+      "pct_of_http_e2e": null,
+      "exact_identity_formula": "独立微基准参考（非 sub150 逐图加法项）"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "four_window_agg2",
+      "hierarchy": "http_sub_ref",
+      "stage_id": "H_mb_res",
+      "stage_name": "  └─ [推算残差] HTTP/JSON 及抽样差",
+      "paired_mean_ms": 2.8050201910796773,
+      "repeat_median_ref_ms": null,
+      "pct_of_fn_e2e": null,
+      "pct_of_http_e2e": null,
+      "exact_identity_formula": "= http_minus_server_inf - micro_sum"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "four_window_agg2",
+      "hierarchy": "http_bridge",
+      "stage_id": "H_minus_pred",
+      "stage_name": "HTTP 相对预测段总差 http_minus_predict_stage_ms",
+      "paired_mean_ms": 535.2638138822451,
+      "repeat_median_ref_ms": null,
+      "pct_of_fn_e2e": null,
+      "pct_of_http_e2e": 27.222674538494143,
+      "exact_identity_formula": "= server_inference_uplift + http_minus_server_inf"
+    },
+    {
+      "dataset": "holdout421_paired_sub150",
+      "protocol": "four_window_agg2",
+      "hierarchy": "total_http",
+      "stage_id": "T_http_e2e",
+      "stage_name": "HTTP 端到端总耗时 http_e2e_ms",
+      "paired_mean_ms": 1966.2425641733214,
+      "repeat_median_ref_ms": 1965.2660401933701,
+      "pct_of_fn_e2e": null,
+      "pct_of_http_e2e": 100.0,
+      "exact_identity_formula": "= predict_stage + server_inference_uplift + http_minus_server_inf = server_inference + http_minus_server_inf"
+    }
+  ],
+  "holdout421_full_rows": [
+    {
+      "dataset": "holdout421_full",
+      "protocol": "center224",
+      "stage": "io_decode_ms",
+      "arithmetic_mean_ms": 20.132977701503656,
+      "repeat_median_ref_ms": 17.21403130878547,
+      "pct_of_fn_e2e": 5.290397196240747
+    },
+    {
+      "dataset": "holdout421_full",
+      "protocol": "center224",
+      "stage": "resize_norm_ms",
+      "arithmetic_mean_ms": 3.857559258111598,
+      "repeat_median_ref_ms": 3.8599083824143308,
+      "pct_of_fn_e2e": 1.0136613165732526
+    },
+    {
+      "dataset": "holdout421_full",
+      "protocol": "center224",
+      "stage": "backbone_ms",
+      "arithmetic_mean_ms": 85.88429999050025,
+      "repeat_median_ref_ms": 85.25289772922086,
+      "pct_of_fn_e2e": 22.568050618608055
+    },
+    {
+      "dataset": "holdout421_full",
+      "protocol": "center224",
+      "stage": "scoring_ms",
+      "arithmetic_mean_ms": 268.40775407283877,
+      "repeat_median_ref_ms": 269.50232200474636,
+      "pct_of_fn_e2e": 70.53023405922558
+    },
+    {
+      "dataset": "holdout421_full",
+      "protocol": "center224",
+      "stage": "aggregation_ms",
+      "arithmetic_mean_ms": 0.0,
+      "repeat_median_ref_ms": 0.0,
+      "pct_of_fn_e2e": 0.0
+    },
+    {
+      "dataset": "holdout421_full",
+      "protocol": "center224",
+      "stage": "predict_stage_ms",
+      "arithmetic_mean_ms": 358.1496133214506,
+      "repeat_median_ref_ms": 359.6502849287345,
+      "pct_of_fn_e2e": 94.11194599440688
+    },
+    {
+      "dataset": "holdout421_full",
+      "protocol": "center224",
+      "stage": "decision_ms",
+      "arithmetic_mean_ms": 0.0033573214556075325,
+      "repeat_median_ref_ms": 0.0033470237504539075,
+      "pct_of_fn_e2e": 0.0008822124714467076
+    },
+    {
+      "dataset": "holdout421_full",
+      "protocol": "center224",
+      "stage": "segment_sum_ms",
+      "arithmetic_mean_ms": 378.2859483444098,
+      "repeat_median_ref_ms": 378.623949909739,
+      "pct_of_fn_e2e": 99.40322540311905
+    },
+    {
+      "dataset": "holdout421_full",
+      "protocol": "center224",
+      "stage": "residual_ms",
+      "arithmetic_mean_ms": 2.271067597791205,
+      "repeat_median_ref_ms": 2.350244662716736,
+      "pct_of_fn_e2e": 0.59677459688094
+    },
+    {
+      "dataset": "holdout421_full",
+      "protocol": "center224",
+      "stage": "fn_e2e_ms",
+      "arithmetic_mean_ms": 380.557015942201,
+      "repeat_median_ref_ms": 380.67846778622686,
+      "pct_of_fn_e2e": 100.0
+    },
+    {
+      "dataset": "holdout421_full",
+      "protocol": "four_window_agg2",
+      "stage": "io_decode_ms",
+      "arithmetic_mean_ms": 17.102811217729744,
+      "repeat_median_ref_ms": 17.106922477441135,
+      "pct_of_fn_e2e": 1.1598430778992788
+    },
+    {
+      "dataset": "holdout421_full",
+      "protocol": "four_window_agg2",
+      "stage": "resize_norm_ms",
+      "arithmetic_mean_ms": 4.692564395071283,
+      "repeat_median_ref_ms": 4.686191966712913,
+      "pct_of_fn_e2e": 0.31823062664562984
+    },
+    {
+      "dataset": "holdout421_full",
+      "protocol": "four_window_agg2",
+      "stage": "backbone_ms",
+      "arithmetic_mean_ms": 345.76712311243614,
+      "repeat_median_ref_ms": 344.6489839121204,
+      "pct_of_fn_e2e": 23.44851961479704
+    },
+    {
+      "dataset": "holdout421_full",
+      "protocol": "four_window_agg2",
+      "stage": "scoring_ms",
+      "arithmetic_mean_ms": 1096.3717365479015,
+      "repeat_median_ref_ms": 1096.80834936816,
+      "pct_of_fn_e2e": 74.35147083429551
+    },
+    {
+      "dataset": "holdout421_full",
+      "protocol": "four_window_agg2",
+      "stage": "aggregation_ms",
+      "arithmetic_mean_ms": 0.8667485922412305,
+      "repeat_median_ref_ms": 0.8666284275552196,
+      "pct_of_fn_e2e": 0.05877936335681425
+    },
+    {
+      "dataset": "holdout421_full",
+      "protocol": "four_window_agg2",
+      "stage": "predict_stage_ms",
+      "arithmetic_mean_ms": 1447.6981726476506,
+      "repeat_median_ref_ms": 1446.3619363871762,
+      "pct_of_fn_e2e": 98.17700043909502
+    },
+    {
+      "dataset": "holdout421_full",
+      "protocol": "four_window_agg2",
+      "stage": "decision_ms",
+      "arithmetic_mean_ms": 0.003010805221816822,
+      "repeat_median_ref_ms": 0.0030270308740959657,
+      "pct_of_fn_e2e": 0.0002041805613691844
+    },
+    {
+      "dataset": "holdout421_full",
+      "protocol": "four_window_agg2",
+      "stage": "segment_sum_ms",
+      "arithmetic_mean_ms": 1464.8039946706022,
+      "repeat_median_ref_ms": 1463.4440463729202,
+      "pct_of_fn_e2e": 99.33704769755568
+    },
+    {
+      "dataset": "holdout421_full",
+      "protocol": "four_window_agg2",
+      "stage": "residual_ms",
+      "arithmetic_mean_ms": 9.77576043786992,
+      "repeat_median_ref_ms": 10.165101277904975,
+      "pct_of_fn_e2e": 0.6629523024443532
+    },
+    {
+      "dataset": "holdout421_full",
+      "protocol": "four_window_agg2",
+      "stage": "fn_e2e_ms",
+      "arithmetic_mean_ms": 1474.5797551084718,
+      "repeat_median_ref_ms": 1473.6091476508252,
+      "pct_of_fn_e2e": 100.0
+    }
+  ],
+  "key_ratio_summary": {
+    "primary_http_e2e_ratio_3rep_med": 2.832482495449905,
+    "primary_http_e2e_ratio_sub150_mean": 2.8344932486228633,
+    "primary_predict_stage_ratio_holdout421_3rep_med": 4.021578730776693,
+    "fn_e2e_ratio_holdout421_3rep_med": 3.87824542442082,
+    "model_core_ratio_holdout421_3rep_med": 4.052078979287477,
+    "dev182_predict_ratio_3rep_med": 3.9806388139082824,
+    "dev182_fn_e2e_ratio_3rep_med": 3.84774875312687,
+    "http_server_inference_ratio_sub150_3rep_med": 4.069871280451902
+  }
+}

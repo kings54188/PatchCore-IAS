@@ -1,0 +1,132 @@
+{
+  "pdf_total_pages": 64,
+  "body_start_pdf_page": 6,
+  "abstract_cn_word_count": 407,
+  "abstract_cn_cjk_punct_words": 428,
+  "abstract_cn_raw_chars": 490,
+  "abstract_cn_noise_tokens": [],
+  "abstract_en_words": 182,
+  "abstract_en_noise_tokens": [],
+  "sec_2_3_1_bold_all_ok": true,
+  "sec_2_3_1_bold_detail": {
+    "1. D1（224×224 输入裁剪域）：": true,
+    "2. Center（原图共同中心域）：": true,
+    "3. Full（完整原图域）：": true
+  },
+  "table_4_1_pages": [
+    22
+  ],
+  "table_4_1_note_pages": [
+    22
+  ],
+  "table_4_1_same_page": true,
+  "pdf_orphan_notes": [],
+  "pdf_mojibake": [],
+  "table_lt_omml_remaining": [],
+  "rss_280_remaining": 0,
+  "rss_282_unified_count": 3,
+  "appendix_count": 0,
+  "citations_1_to_19_strict_ascending": true,
+  "non_superscript_citations": [],
+  "figures_count": 23,
+  "tables_count": 12,
+  "ch5_table_count": 8,
+  "broken_fig_refs": [],
+  "broken_tbl_refs": [],
+  "forbidden_codenames_found": {},
+  "toc_mismatches": [],
+  "v81_to_v82_diff_audit": {
+    "changed_media_count": 11,
+    "changed_media": [
+      "word/media/image10.png",
+      "word/media/image14.png",
+      "word/media/image21.png",
+      "word/media/image22.png",
+      "word/media/image24.png",
+      "word/media/image25.png",
+      "word/media/image26.png",
+      "word/media/image27.png",
+      "word/media/image3.png",
+      "word/media/image4.png",
+      "word/media/image9.png"
+    ],
+    "changed_text_nodes": [
+      [
+        62,
+        "p",
+        "5.5 冻结系统独立保留集验收与评分聚合改进48 -> 5.5 冻结系统独立保留集验收与评分聚合改进47"
+      ],
+      [
+        63,
+        "p",
+        "5.6 综合讨论52 -> 5.6 综合讨论51"
+      ],
+      [
+        64,
+        "p",
+        "第 6 章 结论与展望54 -> 第 6 章 结论与展望53"
+      ],
+      [
+        65,
+        "p",
+        "6.1 研究结论54 -> 6.1 研究结论53"
+      ],
+      [
+        66,
+        "p",
+        "6.2 研究局限55 -> 6.2 研究局限54"
+      ],
+      [
+        67,
+        "p",
+        "6.3 研究展望55 -> 6.3 研究展望54"
+      ],
+      [
+        68,
+        "p",
+        "参考文献57 -> 参考文献56"
+      ],
+      [
+        69,
+        "p",
+        "致谢60 -> 致谢59"
+      ],
+      [
+        214,
+        "figure_note",
+        "注：深藏青实心柱为 PatchCore，砖赭红斜纹柱为 AnomalyDINO，灰绿反斜纹柱为 "
+      ],
+      [
+        226,
+        "figure_note",
+        "注：深藏青实心圆为 PatchCore，砖赭红空心方为 AnomalyDINO；横轴为 1 张与"
+      ],
+      [
+        244,
+        "figure_note",
+        "注：左轴（深藏青实线）为 3 个独立随机种子的 D1 汇总像素 AP 均值 ± 样本标准差，右轴"
+      ],
+      [
+        265,
+        "figure_note",
+        "注：(a) 五类代表样本单窗 10 轮均值耗时（4 线程）；(b) 升级后本地 Web 服务在标"
+      ],
+      [
+        271,
+        "figure_note",
+        "注：测试环境为 8 逻辑核 CPU、14.9 GiB 内存，每方案 5 轮独立隔离、100 次含"
+      ],
+      [
+        280,
+        "figure_note",
+        "注：基于冻结 M0 特征库于 dev_182 开发验证集（metal_nut 36 张、cabl"
+      ],
+      [
+        342,
+        "figure_note",
+        "注：基于 421 张独立保留测试集实测（五类宏平均图像 AUROC 由 0.9918 升至 0."
+      ]
+    ],
+    "stale_visual_words_found": {}
+  }
+}

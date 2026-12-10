@@ -1,0 +1,301 @@
+{
+  "schema": "exp24-e13-fullbank-timing-meta-v1",
+  "method": "AnomalyDINO",
+  "runtime": "pytorch",
+  "bank_category": "metal_nut",
+  "bank_or_config": "dinov2_vits14_full80pct_176imgs_rot8_metal_nut",
+  "bank_shape": [
+    1441792,
+    384
+  ],
+  "bank_sha256": "b049acd31de460842eb7c5445e7d3bde2d13528773ee3cf431a3eeae1cec7ee9",
+  "dataset": "dev_182",
+  "total_images_per_round": 182,
+  "repeats_target": 3,
+  "repeats_completed": 3,
+  "warmup_per_cat": 2,
+  "total_rows": 546,
+  "started_at": "2026-12-10T10:19:42+08:00",
+  "finished_at": "2026-12-10T11:51:39+08:00",
+  "wall_seconds": 5516.884,
+  "init_load_and_index_seconds": 5.023,
+  "loadavg_start": [
+    0.26416015625,
+    0.1484375,
+    0.103515625
+  ],
+  "loadavg_end": [
+    1.2060546875,
+    1.26513671875,
+    1.1767578125
+  ],
+  "power_start": {
+    "timestamp": "2026-12-10T10:19:42+08:00",
+    "stage": "e13fb:anomalydino:metal_nut:start",
+    "ac_supply": "ACAD",
+    "ac_online": 1,
+    "battery_supply": "BAT1",
+    "battery_capacity_pct": 54,
+    "battery_status": "Charging",
+    "cpu_model": "11th Gen Intel(R) Core(TM) i5-1155G7 @ 2.50GHz",
+    "scaling_governor": "powersave",
+    "energy_performance_preference": "performance",
+    "cur_freq_mhz_min": 400.0,
+    "cur_freq_mhz_mean": 2837.6,
+    "cur_freq_mhz_max": 4301.0,
+    "loadavg": [
+      0.264,
+      0.148,
+      0.104
+    ]
+  },
+  "power_end": {
+    "timestamp": "2026-12-10T11:51:39+08:00",
+    "stage": "e13fb:anomalydino:metal_nut:end",
+    "ac_supply": "ACAD",
+    "ac_online": 1,
+    "battery_supply": "BAT1",
+    "battery_capacity_pct": 100,
+    "battery_status": "Charging",
+    "cpu_model": "11th Gen Intel(R) Core(TM) i5-1155G7 @ 2.50GHz",
+    "scaling_governor": "powersave",
+    "energy_performance_preference": "performance",
+    "cur_freq_mhz_min": 400.0,
+    "cur_freq_mhz_mean": 1773.1,
+    "cur_freq_mhz_max": 4500.0,
+    "loadavg": [
+      1.206,
+      1.265,
+      1.177
+    ]
+  },
+  "threads": {
+    "torch_num_threads": 4,
+    "faiss_omp_max_threads": 1,
+    "ort_intra_op_num_threads": null,
+    "ort_inter_op_num_threads": null
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "images_completed": 182,
+      "started_at": "2026-12-10T10:20:08+08:00",
+      "finished_at": "2026-12-10T10:50:59+08:00",
+      "wall_seconds": 1851.871,
+      "loadavg_start": [
+        0.64697265625,
+        0.2490234375,
+        0.138671875
+      ],
+      "loadavg_end": [
+        1.02783203125,
+        1.087890625,
+        1.0
+      ],
+      "power_start": {
+        "timestamp": "2026-12-10T10:20:08+08:00",
+        "stage": "e13fb:metal_nut:r1:start",
+        "ac_supply": "ACAD",
+        "ac_online": 1,
+        "battery_supply": "BAT1",
+        "battery_capacity_pct": 54,
+        "battery_status": "Charging",
+        "cpu_model": "11th Gen Intel(R) Core(TM) i5-1155G7 @ 2.50GHz",
+        "scaling_governor": "powersave",
+        "energy_performance_preference": "performance",
+        "cur_freq_mhz_min": 400.0,
+        "cur_freq_mhz_mean": 1682.0,
+        "cur_freq_mhz_max": 4105.6,
+        "loadavg": [
+          0.647,
+          0.249,
+          0.139
+        ]
+      },
+      "power_end": {
+        "timestamp": "2026-12-10T10:51:00+08:00",
+        "stage": "e13fb:metal_nut:r1:end",
+        "ac_supply": "ACAD",
+        "ac_online": 1,
+        "battery_supply": "BAT1",
+        "battery_capacity_pct": 84,
+        "battery_status": "Charging",
+        "cpu_model": "11th Gen Intel(R) Core(TM) i5-1155G7 @ 2.50GHz",
+        "scaling_governor": "powersave",
+        "energy_performance_preference": "performance",
+        "cur_freq_mhz_min": 400.0,
+        "cur_freq_mhz_mean": 890.2,
+        "cur_freq_mhz_max": 4321.3,
+        "loadavg": [
+          1.028,
+          1.088,
+          1.0
+        ]
+      }
+    },
+    {
+      "round": 2,
+      "images_completed": 182,
+      "started_at": "2026-12-10T10:51:00+08:00",
+      "finished_at": "2026-12-10T11:21:19+08:00",
+      "wall_seconds": 1819.561,
+      "loadavg_start": [
+        1.02783203125,
+        1.087890625,
+        1.0
+      ],
+      "loadavg_end": [
+        1.1708984375,
+        1.2255859375,
+        1.1455078125
+      ],
+      "power_start": {
+        "timestamp": "2026-12-10T10:51:00+08:00",
+        "stage": "e13fb:metal_nut:r2:start",
+        "ac_supply": "ACAD",
+        "ac_online": 1,
+        "battery_supply": "BAT1",
+        "battery_capacity_pct": 84,
+        "battery_status": "Charging",
+        "cpu_model": "11th Gen Intel(R) Core(TM) i5-1155G7 @ 2.50GHz",
+        "scaling_governor": "powersave",
+        "energy_performance_preference": "performance",
+        "cur_freq_mhz_min": 400.0,
+        "cur_freq_mhz_mean": 2670.0,
+        "cur_freq_mhz_max": 4324.3,
+        "loadavg": [
+          1.028,
+          1.088,
+          1.0
+        ]
+      },
+      "power_end": {
+        "timestamp": "2026-12-10T11:21:19+08:00",
+        "stage": "e13fb:metal_nut:r2:end",
+        "ac_supply": "ACAD",
+        "ac_online": 1,
+        "battery_supply": "BAT1",
+        "battery_capacity_pct": 95,
+        "battery_status": "Charging",
+        "cpu_model": "11th Gen Intel(R) Core(TM) i5-1155G7 @ 2.50GHz",
+        "scaling_governor": "powersave",
+        "energy_performance_preference": "performance",
+        "cur_freq_mhz_min": 400.0,
+        "cur_freq_mhz_mean": 1035.8,
+        "cur_freq_mhz_max": 4430.2,
+        "loadavg": [
+          1.171,
+          1.226,
+          1.146
+        ]
+      }
+    },
+    {
+      "round": 3,
+      "images_completed": 182,
+      "started_at": "2026-12-10T11:21:19+08:00",
+      "finished_at": "2026-12-10T11:51:39+08:00",
+      "wall_seconds": 1820.068,
+      "loadavg_start": [
+        1.1708984375,
+        1.2255859375,
+        1.1455078125
+      ],
+      "loadavg_end": [
+        1.2060546875,
+        1.26513671875,
+        1.1767578125
+      ],
+      "power_start": {
+        "timestamp": "2026-12-10T11:21:19+08:00",
+        "stage": "e13fb:metal_nut:r3:start",
+        "ac_supply": "ACAD",
+        "ac_online": 1,
+        "battery_supply": "BAT1",
+        "battery_capacity_pct": 95,
+        "battery_status": "Charging",
+        "cpu_model": "11th Gen Intel(R) Core(TM) i5-1155G7 @ 2.50GHz",
+        "scaling_governor": "powersave",
+        "energy_performance_preference": "performance",
+        "cur_freq_mhz_min": 400.0,
+        "cur_freq_mhz_mean": 1878.3,
+        "cur_freq_mhz_max": 4388.2,
+        "loadavg": [
+          1.171,
+          1.226,
+          1.146
+        ]
+      },
+      "power_end": {
+        "timestamp": "2026-12-10T11:51:39+08:00",
+        "stage": "e13fb:metal_nut:r3:end",
+        "ac_supply": "ACAD",
+        "ac_online": 1,
+        "battery_supply": "BAT1",
+        "battery_capacity_pct": 100,
+        "battery_status": "Charging",
+        "cpu_model": "11th Gen Intel(R) Core(TM) i5-1155G7 @ 2.50GHz",
+        "scaling_governor": "powersave",
+        "energy_performance_preference": "performance",
+        "cur_freq_mhz_min": 400.0,
+        "cur_freq_mhz_mean": 967.6,
+        "cur_freq_mhz_max": 4434.3,
+        "loadavg": [
+          1.206,
+          1.265,
+          1.177
+        ]
+      }
+    }
+  ],
+  "peak_memory_process": {
+    "vmrss_mib": 4730.0859375,
+    "vmhwm_mib": 4730.0859375,
+    "ru_maxrss_mib": 4729.30078125
+  },
+  "memory_timeline": [
+    {
+      "stage": "process_start",
+      "vmrss_mib": 343.76953125,
+      "vmhwm_mib": 343.76953125,
+      "ru_maxrss_mib": 343.4296875
+    },
+    {
+      "stage": "model_loaded",
+      "vmrss_mib": 454.3125,
+      "vmhwm_mib": 518.78125,
+      "ru_maxrss_mib": 518.78125
+    },
+    {
+      "stage": "metal_nut:after_init",
+      "vmrss_mib": 4678.640625,
+      "vmhwm_mib": 4678.640625,
+      "ru_maxrss_mib": 4678.23046875
+    },
+    {
+      "stage": "metal_nut:after_warmup",
+      "vmrss_mib": 4715.3046875,
+      "vmhwm_mib": 4715.3046875,
+      "ru_maxrss_mib": 4714.55078125
+    },
+    {
+      "stage": "metal_nut:after_round_1",
+      "vmrss_mib": 4729.6484375,
+      "vmhwm_mib": 4729.6484375,
+      "ru_maxrss_mib": 4728.92578125
+    },
+    {
+      "stage": "metal_nut:after_round_2",
+      "vmrss_mib": 4729.8671875,
+      "vmhwm_mib": 4729.8671875,
+      "ru_maxrss_mib": 4729.17578125
+    },
+    {
+      "stage": "metal_nut:after_round_3",
+      "vmrss_mib": 4730.07421875,
+      "vmhwm_mib": 4730.07421875,
+      "ru_maxrss_mib": 4729.30078125
+    }
+  ],
+  "raw_csv": "experiments/exp24_e13_fullbank/raw_anomalydino_metal_nut_pytorch.csv"
+}

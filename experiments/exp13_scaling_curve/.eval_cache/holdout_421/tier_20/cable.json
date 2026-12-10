@@ -1,0 +1,51 @@
+{
+  "complete": true,
+  "split": "holdout_421",
+  "tier_id": "tier_20",
+  "category": "cable",
+  "n_images": 105,
+  "n_normal": 41,
+  "n_anomaly": 64,
+  "evaluated_at": "2026-12-08T22:47:42+08:00",
+  "score_and_metrics_seconds": 40.60382669499813,
+  "bank_sha256": {
+    "m0prime": "c3840456ab2b35bf542ca78ac4e952c93f65d8cd0be1ec990b6d593464d04d49",
+    "bc4prime": "9236ac757f68f9caa0d94316aa30e93376fe4648dbe2fe7315450a111a57d7e3"
+  },
+  "bank_vectors": {
+    "m0prime": 4316,
+    "bc4prime": 4316
+  },
+  "center224": {
+    "image_auroc": 0.9805640243902438,
+    "image_ap": 0.9876443090188347,
+    "normal_max": 5.416893005371094,
+    "min_anomaly": 4.361660003662109,
+    "margin": -1.0552330017089844,
+    "fpr_at_tpr1_float": 0.2926829268292683,
+    "fpr_at_tpr1_count": {
+      "fp": 12,
+      "n_norm": 41
+    },
+    "full256_aupro_30": 0.943335190368612,
+    "center224_aupro_30": 0.9260857650770126,
+    "full256_pixel_ap": 0.6828855329847203,
+    "center224_pixel_ap": 0.6828855329847201
+  },
+  "four_window_agg2": {
+    "image_auroc": 0.9836128048780488,
+    "image_ap": 0.9903366550756324,
+    "normal_max": 4.328279508277774,
+    "min_anomaly": 3.966843780130148,
+    "margin": -0.3614357281476259,
+    "fpr_at_tpr1_float": 0.24390243902439024,
+    "fpr_at_tpr1_count": {
+      "fp": 10,
+      "n_norm": 41
+    },
+    "full256_aupro_30": 0.9466118264449488,
+    "center224_aupro_30": 0.9306379412320828,
+    "full256_pixel_ap": 0.6820343204171126,
+    "center224_pixel_ap": 0.68252576281478
+  }
+}

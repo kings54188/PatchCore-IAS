@@ -1,0 +1,51 @@
+{
+  "complete": true,
+  "split": "holdout_421",
+  "tier_id": "tier_60",
+  "category": "transistor",
+  "n_images": 70,
+  "n_normal": 42,
+  "n_anomaly": 28,
+  "evaluated_at": "2026-12-08T22:58:22+08:00",
+  "score_and_metrics_seconds": 62.7832963059991,
+  "bank_sha256": {
+    "m0prime": "4fc76b78ff7ff69e9352ebbdd738551862a329d5c535e543333a4b51ec966c22",
+    "bc4prime": "e73a2e8f4d14a8c167bc7d40082281f47b36eeda045e3e1c040ceeebc5cdcc26"
+  },
+  "bank_vectors": {
+    "m0prime": 12475,
+    "bc4prime": 12475
+  },
+  "center224": {
+    "image_auroc": 1.0,
+    "image_ap": 1.0,
+    "normal_max": 3.0688295364379883,
+    "min_anomaly": 3.1204490661621094,
+    "margin": 0.051619529724121094,
+    "fpr_at_tpr1_float": 0.0,
+    "fpr_at_tpr1_count": {
+      "fp": 0,
+      "n_norm": 42
+    },
+    "full256_aupro_30": 0.8984343721833343,
+    "center224_aupro_30": 0.9164486670668454,
+    "full256_pixel_ap": 0.6542560327539801,
+    "center224_pixel_ap": 0.6609892216811826
+  },
+  "four_window_agg2": {
+    "image_auroc": 0.9965986394557823,
+    "image_ap": 0.9951559934318555,
+    "normal_max": 2.7913001514971256,
+    "min_anomaly": 2.5035248063504696,
+    "margin": -0.28777534514665604,
+    "fpr_at_tpr1_float": 0.047619047619047616,
+    "fpr_at_tpr1_count": {
+      "fp": 2,
+      "n_norm": 42
+    },
+    "full256_aupro_30": 0.8626927230210507,
+    "center224_aupro_30": 0.839181894134994,
+    "full256_pixel_ap": 0.5847135500425692,
+    "center224_pixel_ap": 0.5944055175513713
+  }
+}

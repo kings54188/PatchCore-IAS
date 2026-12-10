@@ -1,0 +1,142 @@
+{
+  "schema": "exp12-e7-segmented-meta-v1",
+  "dataset": "holdout421",
+  "split_path": "splits/holdout_421.json",
+  "repeats": 3,
+  "warmup_per_cat": 2,
+  "limit_per_cat": 0,
+  "counts_per_category": {
+    "metal_nut": 79,
+    "screw": 112,
+    "cable": 105,
+    "transistor": 70,
+    "grid": 55
+  },
+  "total_images": 421,
+  "total_rows": 2526,
+  "started_at": "2026-12-08T08:04:26+08:00",
+  "finished_at": "2026-12-08T08:44:10+08:00",
+  "wall_seconds": 2383.353,
+  "loadavg_start": [
+    0.734375,
+    0.3115234375,
+    0.16162109375
+  ],
+  "loadavg_end": [
+    3.01708984375,
+    2.76708984375,
+    2.42041015625
+  ],
+  "system_info": {
+    "hostname": "ack",
+    "os": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+    "python_version": "3.12.15",
+    "cpu_model": "unknown",
+    "physical_cores": null,
+    "logical_cores": 8,
+    "mem_total_kib": 15625716,
+    "mem_total_gib": 14.902,
+    "torch_version": "2.11.0+cpu",
+    "onnxruntime_version": "1.32.0",
+    "faiss_version": "1.13.2",
+    "ort_intra_op_num_threads": 4,
+    "ort_inter_op_num_threads": 1,
+    "torch_num_threads_active": 4,
+    "faiss_nn_workers_configured": 1,
+    "faiss_omp_active_threads": 1,
+    "execution_mode": "single_process_serial"
+  },
+  "bank_sha256_verified": {
+    "center224": {
+      "metal_nut": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7",
+      "screw": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+      "cable": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8",
+      "transistor": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988",
+      "grid": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a"
+    },
+    "four_window_agg2": {
+      "metal_nut": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+      "screw": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+      "cable": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+      "transistor": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+      "grid": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376"
+    }
+  },
+  "parity_checks": {
+    "center224": {
+      "metal_nut": {
+        "image": "test/bent/000.png",
+        "ref_score": 6.418695449829102,
+        "seg_score": 6.418695449829102,
+        "score_abs_diff": 0.0,
+        "map_max_abs_diff": 0.0
+      },
+      "screw": {
+        "image": "test/good/000.png",
+        "ref_score": 1.212310791015625,
+        "seg_score": 1.212310791015625,
+        "score_abs_diff": 0.0,
+        "map_max_abs_diff": 0.0
+      },
+      "cable": {
+        "image": "test/bent_wire/000.png",
+        "ref_score": 7.8196563720703125,
+        "seg_score": 7.8196563720703125,
+        "score_abs_diff": 0.0,
+        "map_max_abs_diff": 0.0
+      },
+      "transistor": {
+        "image": "test/bent_lead/000.png",
+        "ref_score": 4.936611175537109,
+        "seg_score": 4.936611175537109,
+        "score_abs_diff": 0.0,
+        "map_max_abs_diff": 0.0
+      },
+      "grid": {
+        "image": "test/bent/000.png",
+        "ref_score": 3.6772899627685547,
+        "seg_score": 3.6772899627685547,
+        "score_abs_diff": 0.0,
+        "map_max_abs_diff": 0.0
+      }
+    },
+    "four_window_agg2": {
+      "metal_nut": {
+        "image": "test/bent/000.png",
+        "ref_score": 5.282832494005561,
+        "seg_score": 5.282832494005561,
+        "score_abs_diff": 0.0,
+        "map_max_abs_diff": 0.0
+      },
+      "screw": {
+        "image": "test/good/000.png",
+        "ref_score": 1.1108683552592993,
+        "seg_score": 1.1108683552592993,
+        "score_abs_diff": 0.0,
+        "map_max_abs_diff": 0.0
+      },
+      "cable": {
+        "image": "test/bent_wire/000.png",
+        "ref_score": 7.4372204802930355,
+        "seg_score": 7.4372204802930355,
+        "score_abs_diff": 0.0,
+        "map_max_abs_diff": 0.0
+      },
+      "transistor": {
+        "image": "test/bent_lead/000.png",
+        "ref_score": 3.8562086168676615,
+        "seg_score": 3.8562086168676615,
+        "score_abs_diff": 0.0,
+        "map_max_abs_diff": 0.0
+      },
+      "grid": {
+        "image": "test/bent/000.png",
+        "ref_score": 2.769203103147447,
+        "seg_score": 2.769203103147447,
+        "score_abs_diff": 0.0,
+        "map_max_abs_diff": 0.0
+      }
+    }
+  },
+  "output_csv": "experiments/exp12_e7_perf/holdout421_segmented_raw.csv"
+}

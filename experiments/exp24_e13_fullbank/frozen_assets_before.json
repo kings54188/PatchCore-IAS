@@ -1,0 +1,183 @@
+{
+  "schema": "exp21-e13-frozen-assets-snapshot-v1",
+  "recorded_at": "2026-12-09T19:52:40+08:00",
+  "ac_online": {
+    "ACAD": "1",
+    "ucsi-source-psy-USBC000:001": "1"
+  },
+  "env": {
+    "hostname": "ack",
+    "python_version": "3.12.15",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+    "cpu_model": "11th Gen Intel(R) Core(TM) i5-1155G7 @ 2.50GHz",
+    "cpu_count_logical": 8,
+    "mem_total_gib": 14.902,
+    "onnxruntime_version": "1.32.0",
+    "torch_version": "2.11.0+cpu",
+    "torchvision_version": "0.26.0+cpu",
+    "faiss_version": "1.13.2",
+    "numpy_version": "2.5.4",
+    "scipy_version": "1.18.1",
+    "pillow_version": "11.3.0",
+    "git_head": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a"
+  },
+  "total_frozen_files": 47,
+  "total_app_guard_files": 7,
+  "total_split_files": 3,
+  "total_datasets": 5,
+  "group_counts": {
+    "single_files": 2,
+    "m0prime_delivered": 15,
+    "bc4_delivered": 15,
+    "m0_archived": 15
+  },
+  "groups": {
+    "single_files": {
+      "app/system/reference_thresholds.json": "2b4947b1f59ccebf1f45524316e37c13d747358ee84bcf4c1ac39a2ee18fd4ab",
+      "results/final/banks_config.json": "754677b8f5fd5dfaad987a93ec8063da0754155349316cbea7c0b25eba991cf2"
+    },
+    "m0prime_delivered": {
+      "app/artifacts/m0prime-centre/cable/bank/bank.json": "245c42aa85e847498493c9ae77a4e6a78410bbb6378ba6369d3abf84f3e39c91",
+      "app/artifacts/m0prime-centre/cable/bank/bank.npy": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8",
+      "app/artifacts/m0prime-centre/cable/run_identity.json": "45f9d9b294202212a0c0553c29cc675146b82354633c4bc0f79e4591a3c7ab94",
+      "app/artifacts/m0prime-centre/grid/bank/bank.json": "665c6303251c5f1fb5068182270aaa7a4692dd7a5a3c2bbfb556f7fd24b82376",
+      "app/artifacts/m0prime-centre/grid/bank/bank.npy": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a",
+      "app/artifacts/m0prime-centre/grid/run_identity.json": "ce5139ea6d522c5de3f25908d6580df76974e80d889ef605125371c1d6fa40c4",
+      "app/artifacts/m0prime-centre/metal_nut/bank/bank.json": "ad36adebc18e3c4a00f4ef01ead6feb3b287712ff82df7d50b064c317d1cf2dd",
+      "app/artifacts/m0prime-centre/metal_nut/bank/bank.npy": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7",
+      "app/artifacts/m0prime-centre/metal_nut/run_identity.json": "e16de52a8d757ef652a8f718c22b11821c5db617efd5f393aede3e299b6ebbaf",
+      "app/artifacts/m0prime-centre/screw/bank/bank.json": "db793f4cc7e08b629f2d3ca7a9d79fa3dc580d65b5d8c8ecb323dc1a31894c26",
+      "app/artifacts/m0prime-centre/screw/bank/bank.npy": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+      "app/artifacts/m0prime-centre/screw/run_identity.json": "7eb0bba5cfed1f1f20389f31efe32aed3a94cba9a486c8299caec075b1f9c010",
+      "app/artifacts/m0prime-centre/transistor/bank/bank.json": "d6735c496642f6ce0868ae04953340ceb5e205f2ef52cb600dd8df763d0ed1b4",
+      "app/artifacts/m0prime-centre/transistor/bank/bank.npy": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988",
+      "app/artifacts/m0prime-centre/transistor/run_identity.json": "fadd2add315ebc7654398d0c357de5c031b44d75b80ed6c25a4645ebd7b9fb85"
+    },
+    "bc4_delivered": {
+      "app/artifacts/bc4-fourwindow/cable/bank/bank.json": "71e706280218fff43cdb52559edc025cc66c3ec45a47f17b4625da2a80b2d887",
+      "app/artifacts/bc4-fourwindow/cable/bank/bank.npy": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+      "app/artifacts/bc4-fourwindow/cable/run_identity.json": "aa8071c8538e3bab424ec55f2a63505075330fa49f76cf745059eac0993f0367",
+      "app/artifacts/bc4-fourwindow/grid/bank/bank.json": "ced8c2e3662c6877c0effd51d35602eea16a00af970531f2c139fab3dc84f56b",
+      "app/artifacts/bc4-fourwindow/grid/bank/bank.npy": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376",
+      "app/artifacts/bc4-fourwindow/grid/run_identity.json": "1cffae6d3e81b76cb984073b59c81a53995a097a941b32a7d7a660bdff11d0e7",
+      "app/artifacts/bc4-fourwindow/metal_nut/bank/bank.json": "ae28054fdd5e8fcecf90d98e9b88cc04b90f371f366d746ada9ff8b6e94ca5a7",
+      "app/artifacts/bc4-fourwindow/metal_nut/bank/bank.npy": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+      "app/artifacts/bc4-fourwindow/metal_nut/run_identity.json": "eaea028b20f4b5521d127da6ca9ecd58feee76e77ecbb56985fbc24edc58b663",
+      "app/artifacts/bc4-fourwindow/screw/bank/bank.json": "f304f5c40e25e27b436e85aa74a28b1350063327f5b23088050d941aa3867af2",
+      "app/artifacts/bc4-fourwindow/screw/bank/bank.npy": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+      "app/artifacts/bc4-fourwindow/screw/run_identity.json": "736d21bc5bd7a974ef84a741dcc18f2b93995989b1d03e452c2ead5786983456",
+      "app/artifacts/bc4-fourwindow/transistor/bank/bank.json": "84743149b8e6a702b02978efdf10459f31640b1b48d2d57bb0fedf963d9e97ce",
+      "app/artifacts/bc4-fourwindow/transistor/bank/bank.npy": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+      "app/artifacts/bc4-fourwindow/transistor/run_identity.json": "28dea2a3ede350ef5bfe9243dc1e56ab77c613f3beb9117b4eea868e1f17ee3e"
+    },
+    "m0_archived": {
+      "app/artifacts/m0-metal-nut-20261109-1045/metal_nut/bank/bank.json": "0eebcfa3d61b7e402895a938b7c58acdc297e8a1aee310b9125fa44388ab6931",
+      "app/artifacts/m0-metal-nut-20261109-1045/metal_nut/bank/bank.npy": "acf411cc91e36a9b804a805db2ba5bc4d715fd4f4ad8003ffd933b43ac0ae51f",
+      "app/artifacts/m0-metal-nut-20261109-1045/metal_nut/run_identity.json": "49581b61e42a02fe99875412c1f37d80510ba2ddf8cf5c709ee5512497827ff6",
+      "app/artifacts/stage-d-20261109/returned/results/cable/bank/bank.json": "37a49123af577fdfe9030f41418663c9b1ec1e4a7663aee3e3c8e884e2483292",
+      "app/artifacts/stage-d-20261109/returned/results/cable/bank/bank.npy": "4cdd2859c0e6dfed1851d436eeb40e12e6ef9ce83989b8573216ba7067faea65",
+      "app/artifacts/stage-d-20261109/returned/results/cable/run_identity.json": "4c9a5cf01494f749f73b346da053a8f2b889bedb4e649450c958c67869dce89a",
+      "app/artifacts/stage-d-20261109/returned/results/grid/bank/bank.json": "b26cc7ca0f757ffdc0a601bad331dfaa45aaf30ee542d21813d5a71df6a0c6c4",
+      "app/artifacts/stage-d-20261109/returned/results/grid/bank/bank.npy": "e89ee387c7f9d4401a0510abb60c42fe11df7db48492ce0e36a280813c7c7605",
+      "app/artifacts/stage-d-20261109/returned/results/grid/run_identity.json": "0ff674e6a9260a1ed480a9c315b73802a0b52ca13b18806786d3c6bad94b3372",
+      "app/artifacts/stage-d-20261109/returned/results/screw/bank/bank.json": "66b612fc6d5cd61ece130ef3fac01fd842e7da51a08aabfb0cd8ddd7d30b12d4",
+      "app/artifacts/stage-d-20261109/returned/results/screw/bank/bank.npy": "db9159a84bf0c93308b4c9d92ec5d6f46365531f78c09029756ac525c83061e6",
+      "app/artifacts/stage-d-20261109/returned/results/screw/run_identity.json": "6f4e945f6cb4cde6070f4f27d4ad4b008e6408c5c67ae8f70433bdd4737fd98c",
+      "app/artifacts/stage-d-20261109/returned/results/transistor/bank/bank.json": "16f02bce57e2f1a4014525a3d32639f153c7dc0e519fef71cdfa1540d2b3e090",
+      "app/artifacts/stage-d-20261109/returned/results/transistor/bank/bank.npy": "39931ae3c0331b129da8ae95ac70574abfa34b505316cde5b6fd5b498059b8c9",
+      "app/artifacts/stage-d-20261109/returned/results/transistor/run_identity.json": "29cb093711b072f0ce18b3f6ade773f27aa002ce943b7542a2852bf434c530cc"
+    }
+  },
+  "files": {
+    "app/system/reference_thresholds.json": "2b4947b1f59ccebf1f45524316e37c13d747358ee84bcf4c1ac39a2ee18fd4ab",
+    "results/final/banks_config.json": "754677b8f5fd5dfaad987a93ec8063da0754155349316cbea7c0b25eba991cf2",
+    "app/artifacts/m0prime-centre/cable/bank/bank.json": "245c42aa85e847498493c9ae77a4e6a78410bbb6378ba6369d3abf84f3e39c91",
+    "app/artifacts/m0prime-centre/cable/bank/bank.npy": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8",
+    "app/artifacts/m0prime-centre/cable/run_identity.json": "45f9d9b294202212a0c0553c29cc675146b82354633c4bc0f79e4591a3c7ab94",
+    "app/artifacts/m0prime-centre/grid/bank/bank.json": "665c6303251c5f1fb5068182270aaa7a4692dd7a5a3c2bbfb556f7fd24b82376",
+    "app/artifacts/m0prime-centre/grid/bank/bank.npy": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a",
+    "app/artifacts/m0prime-centre/grid/run_identity.json": "ce5139ea6d522c5de3f25908d6580df76974e80d889ef605125371c1d6fa40c4",
+    "app/artifacts/m0prime-centre/metal_nut/bank/bank.json": "ad36adebc18e3c4a00f4ef01ead6feb3b287712ff82df7d50b064c317d1cf2dd",
+    "app/artifacts/m0prime-centre/metal_nut/bank/bank.npy": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7",
+    "app/artifacts/m0prime-centre/metal_nut/run_identity.json": "e16de52a8d757ef652a8f718c22b11821c5db617efd5f393aede3e299b6ebbaf",
+    "app/artifacts/m0prime-centre/screw/bank/bank.json": "db793f4cc7e08b629f2d3ca7a9d79fa3dc580d65b5d8c8ecb323dc1a31894c26",
+    "app/artifacts/m0prime-centre/screw/bank/bank.npy": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+    "app/artifacts/m0prime-centre/screw/run_identity.json": "7eb0bba5cfed1f1f20389f31efe32aed3a94cba9a486c8299caec075b1f9c010",
+    "app/artifacts/m0prime-centre/transistor/bank/bank.json": "d6735c496642f6ce0868ae04953340ceb5e205f2ef52cb600dd8df763d0ed1b4",
+    "app/artifacts/m0prime-centre/transistor/bank/bank.npy": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988",
+    "app/artifacts/m0prime-centre/transistor/run_identity.json": "fadd2add315ebc7654398d0c357de5c031b44d75b80ed6c25a4645ebd7b9fb85",
+    "app/artifacts/bc4-fourwindow/cable/bank/bank.json": "71e706280218fff43cdb52559edc025cc66c3ec45a47f17b4625da2a80b2d887",
+    "app/artifacts/bc4-fourwindow/cable/bank/bank.npy": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+    "app/artifacts/bc4-fourwindow/cable/run_identity.json": "aa8071c8538e3bab424ec55f2a63505075330fa49f76cf745059eac0993f0367",
+    "app/artifacts/bc4-fourwindow/grid/bank/bank.json": "ced8c2e3662c6877c0effd51d35602eea16a00af970531f2c139fab3dc84f56b",
+    "app/artifacts/bc4-fourwindow/grid/bank/bank.npy": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376",
+    "app/artifacts/bc4-fourwindow/grid/run_identity.json": "1cffae6d3e81b76cb984073b59c81a53995a097a941b32a7d7a660bdff11d0e7",
+    "app/artifacts/bc4-fourwindow/metal_nut/bank/bank.json": "ae28054fdd5e8fcecf90d98e9b88cc04b90f371f366d746ada9ff8b6e94ca5a7",
+    "app/artifacts/bc4-fourwindow/metal_nut/bank/bank.npy": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+    "app/artifacts/bc4-fourwindow/metal_nut/run_identity.json": "eaea028b20f4b5521d127da6ca9ecd58feee76e77ecbb56985fbc24edc58b663",
+    "app/artifacts/bc4-fourwindow/screw/bank/bank.json": "f304f5c40e25e27b436e85aa74a28b1350063327f5b23088050d941aa3867af2",
+    "app/artifacts/bc4-fourwindow/screw/bank/bank.npy": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+    "app/artifacts/bc4-fourwindow/screw/run_identity.json": "736d21bc5bd7a974ef84a741dcc18f2b93995989b1d03e452c2ead5786983456",
+    "app/artifacts/bc4-fourwindow/transistor/bank/bank.json": "84743149b8e6a702b02978efdf10459f31640b1b48d2d57bb0fedf963d9e97ce",
+    "app/artifacts/bc4-fourwindow/transistor/bank/bank.npy": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+    "app/artifacts/bc4-fourwindow/transistor/run_identity.json": "28dea2a3ede350ef5bfe9243dc1e56ab77c613f3beb9117b4eea868e1f17ee3e",
+    "app/artifacts/m0-metal-nut-20261109-1045/metal_nut/bank/bank.json": "0eebcfa3d61b7e402895a938b7c58acdc297e8a1aee310b9125fa44388ab6931",
+    "app/artifacts/m0-metal-nut-20261109-1045/metal_nut/bank/bank.npy": "acf411cc91e36a9b804a805db2ba5bc4d715fd4f4ad8003ffd933b43ac0ae51f",
+    "app/artifacts/m0-metal-nut-20261109-1045/metal_nut/run_identity.json": "49581b61e42a02fe99875412c1f37d80510ba2ddf8cf5c709ee5512497827ff6",
+    "app/artifacts/stage-d-20261109/returned/results/cable/bank/bank.json": "37a49123af577fdfe9030f41418663c9b1ec1e4a7663aee3e3c8e884e2483292",
+    "app/artifacts/stage-d-20261109/returned/results/cable/bank/bank.npy": "4cdd2859c0e6dfed1851d436eeb40e12e6ef9ce83989b8573216ba7067faea65",
+    "app/artifacts/stage-d-20261109/returned/results/cable/run_identity.json": "4c9a5cf01494f749f73b346da053a8f2b889bedb4e649450c958c67869dce89a",
+    "app/artifacts/stage-d-20261109/returned/results/grid/bank/bank.json": "b26cc7ca0f757ffdc0a601bad331dfaa45aaf30ee542d21813d5a71df6a0c6c4",
+    "app/artifacts/stage-d-20261109/returned/results/grid/bank/bank.npy": "e89ee387c7f9d4401a0510abb60c42fe11df7db48492ce0e36a280813c7c7605",
+    "app/artifacts/stage-d-20261109/returned/results/grid/run_identity.json": "0ff674e6a9260a1ed480a9c315b73802a0b52ca13b18806786d3c6bad94b3372",
+    "app/artifacts/stage-d-20261109/returned/results/screw/bank/bank.json": "66b612fc6d5cd61ece130ef3fac01fd842e7da51a08aabfb0cd8ddd7d30b12d4",
+    "app/artifacts/stage-d-20261109/returned/results/screw/bank/bank.npy": "db9159a84bf0c93308b4c9d92ec5d6f46365531f78c09029756ac525c83061e6",
+    "app/artifacts/stage-d-20261109/returned/results/screw/run_identity.json": "6f4e945f6cb4cde6070f4f27d4ad4b008e6408c5c67ae8f70433bdd4737fd98c",
+    "app/artifacts/stage-d-20261109/returned/results/transistor/bank/bank.json": "16f02bce57e2f1a4014525a3d32639f153c7dc0e519fef71cdfa1540d2b3e090",
+    "app/artifacts/stage-d-20261109/returned/results/transistor/bank/bank.npy": "39931ae3c0331b129da8ae95ac70574abfa34b505316cde5b6fd5b498059b8c9",
+    "app/artifacts/stage-d-20261109/returned/results/transistor/run_identity.json": "29cb093711b072f0ce18b3f6ade773f27aa002ce943b7542a2852bf434c530cc"
+  },
+  "app_guard_files": {
+    "app/src/adrepro/system_inference.py": "12e4086e80685710ff87e028d4806520d2ec26b94a206b74fb59dd5d16b53cd7",
+    "app/system/app.py": "100566731b62134b45e166555204308615b45b401e6501a011e67d169cba815f",
+    "app/system/models/wide_resnet50_2_legacy_bn_l2l3.onnx": "3e5d6dcff01b7f0d8213fc51be32ab5770bb2d9cd562793d49fc8710bf27b85e",
+    "app/tests/test_v2_closed_loop.py": "70b0bd20f39a97ee47024f15c3b6dbbb3f051be10b238a6f2bda424561c046f6",
+    "app/system/static/index.html": "36056a8a7b767e0e8d038edf852e975c2815c12b69914765a42934f122406d36",
+    "app/system/static/app.js": "18f89b9ce67834e18820ddf1bb9e3f2215b922e39bedc00ff5c8f99703e36702",
+    "app/system/static/style.css": "bc12cb16cb41b240834dddc873425e0ce05543ad7337655fbf014676cc117ed6"
+  },
+  "split_files": {
+    "splits/dev_182.json": "b2ab6895de89519b12399907d68a00b92f6cec23f3c6767d5127344f1bd6a847",
+    "splits/holdout_421.json": "6acd0098d7b10939cb897b48402afa40629b062a5074998ea6ffb8ddddaff045",
+    "splits/train_val_only_manifest.csv": "9872f05c1080da92fa8247bbe42de4ccb7fc701d510a42fecce49d6f8bd2f954"
+  },
+  "existing_5_datasets": {
+    "metal_nut": {
+      "file_count": 430,
+      "total_bytes": 165862477,
+      "tree_meta_sha256": "6137f5e4c57ba7b95c6eab811e62b321cb73ef9fca33ebb436f13d209e8b2748"
+    },
+    "screw": {
+      "file_count": 601,
+      "total_bytes": 195961707,
+      "tree_meta_sha256": "dfd1ded731b493e5a020e82061de65f5a1316033447e1c60d6a3fd815b36f274"
+    },
+    "cable": {
+      "file_count": 468,
+      "total_bytes": 505197025,
+      "tree_meta_sha256": "0f89613b5c8626795c54720bd50677988ccdc4569ac30ee6018e51ab3b3e98d0"
+    },
+    "transistor": {
+      "file_count": 355,
+      "total_bytes": 403195203,
+      "tree_meta_sha256": "5bf55c90557fb59b0e7f77a5d43d3a75f4b049c1fddcfb5f1ce6d473a03793b7"
+    },
+    "grid": {
+      "file_count": 401,
+      "total_bytes": 161398735,
+      "tree_meta_sha256": "9b4228c74e11a287ce056eafb825feb9ef10b54d6914efda2a6af30aa651dbcd"
+    }
+  },
+  "holdout_access_log_sha256": "ef330523d95574bf5d923cdd233dda0f2c7348a12e52223b0fa00375dcbc8bee",
+  "holdout_access_log_lines": 22
+}

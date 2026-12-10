@@ -1,0 +1,67 @@
+{
+  "schema": "exp24-e13-fullbank-anomalydino-banks-v1",
+  "generated_at": "2026-12-09T20:07:48+08:00",
+  "split_source": "experiments/exp8_pb_bank_thresholds/split_lists.json",
+  "split_seed": 42,
+  "shot": -1,
+  "reference_seed": null,
+  "rotation": true,
+  "rotation_count": 8,
+  "model_name": "dinov2_vits14",
+  "weights_path": "experiments/archive/exeriment1/repro/weights/dinov2_vits14_pretrain.pth",
+  "weights_bytes": 88283115,
+  "weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+  "shared_weights_across_categories": true,
+  "categories": {
+    "screw": {
+      "category": "screw",
+      "build_images_count": 256,
+      "rotation": true,
+      "rotation_count": 8,
+      "reused_existing": false,
+      "started_at": "2026-12-09T19:52:47+08:00",
+      "finished_at": "2026-12-09T20:01:31+08:00",
+      "build_seconds": 523.728,
+      "build_vmhwm_mib": 9682.703,
+      "references_json": "experiments/exp24_e13_fullbank/anomalydino_banks/screw/references.json",
+      "references_sha256": "01cfec18bb537e45c1a07f1e0f06992f6d05e96d286135d4fe1d347ff727acfc",
+      "identity_json": "experiments/exp24_e13_fullbank/anomalydino_banks/screw/identity.json",
+      "bank_dir": "experiments/exp24_e13_fullbank/anomalydino_banks/screw/bank",
+      "bank_npy_path": "experiments/exp24_e13_fullbank/anomalydino_banks/screw/bank/bank.npy",
+      "bank_json_path": "experiments/exp24_e13_fullbank/anomalydino_banks/screw/bank/bank.json",
+      "bank_npy_bytes": 3221225600,
+      "bank_npy_mib": 3072.0001,
+      "bank_npy_gib": 3.0,
+      "bank_shape": [
+        2097152,
+        384
+      ],
+      "bank_sha256": "e6b62030a4af59772cedd884e232891353b2dfccb0b08044a1306256d627ec5b"
+    },
+    "metal_nut": {
+      "category": "metal_nut",
+      "build_images_count": 176,
+      "rotation": true,
+      "rotation_count": 8,
+      "reused_existing": false,
+      "started_at": "2026-12-09T20:01:39+08:00",
+      "finished_at": "2026-12-09T20:07:48+08:00",
+      "build_seconds": 368.417,
+      "build_vmhwm_mib": 6809.562,
+      "references_json": "experiments/exp24_e13_fullbank/anomalydino_banks/metal_nut/references.json",
+      "references_sha256": "bda1ece726985af085914b151a74a05ea808cfe3f00905c9f0b1636a9c0403cc",
+      "identity_json": "experiments/exp24_e13_fullbank/anomalydino_banks/metal_nut/identity.json",
+      "bank_dir": "experiments/exp24_e13_fullbank/anomalydino_banks/metal_nut/bank",
+      "bank_npy_path": "experiments/exp24_e13_fullbank/anomalydino_banks/metal_nut/bank/bank.npy",
+      "bank_json_path": "experiments/exp24_e13_fullbank/anomalydino_banks/metal_nut/bank/bank.json",
+      "bank_npy_bytes": 2214592640,
+      "bank_npy_mib": 2112.0001,
+      "bank_npy_gib": 2.0625,
+      "bank_shape": [
+        1441792,
+        384
+      ],
+      "bank_sha256": "b049acd31de460842eb7c5445e7d3bde2d13528773ee3cf431a3eeae1cec7ee9"
+    }
+  }
+}

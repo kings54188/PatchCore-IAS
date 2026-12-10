@@ -1,0 +1,51 @@
+{
+  "complete": true,
+  "split": "holdout_421",
+  "tier_id": "tier_80",
+  "category": "screw",
+  "n_images": 112,
+  "n_normal": 29,
+  "n_anomaly": 83,
+  "evaluated_at": "2026-12-08T22:42:03+08:00",
+  "score_and_metrics_seconds": 208.11876350599778,
+  "bank_sha256": {
+    "m0prime": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+    "bc4prime": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c"
+  },
+  "bank_vectors": {
+    "m0prime": 25088,
+    "bc4prime": 25088
+  },
+  "center224": {
+    "image_auroc": 0.9705027004570004,
+    "image_ap": 0.9874114046877713,
+    "normal_max": 2.4398012161254883,
+    "min_anomaly": 1.5970191955566406,
+    "margin": -0.8427820205688477,
+    "fpr_at_tpr1_float": 0.2413793103448276,
+    "fpr_at_tpr1_count": {
+      "fp": 7,
+      "n_norm": 29
+    },
+    "full256_aupro_30": 0.9522940299959903,
+    "center224_aupro_30": 0.9621282169639935,
+    "full256_pixel_ap": 0.3824966466554528,
+    "center224_pixel_ap": 0.3884468706535783
+  },
+  "four_window_agg2": {
+    "image_auroc": 0.9721645201495638,
+    "image_ap": 0.98974091607509,
+    "normal_max": 1.7640775637701154,
+    "min_anomaly": 1.3068262254819274,
+    "margin": -0.457251338288188,
+    "fpr_at_tpr1_float": 0.3793103448275862,
+    "fpr_at_tpr1_count": {
+      "fp": 11,
+      "n_norm": 29
+    },
+    "full256_aupro_30": 0.967996131697407,
+    "center224_aupro_30": 0.9609002502281526,
+    "full256_pixel_ap": 0.3808346105561421,
+    "center224_pixel_ap": 0.3849909545147852
+  }
+}

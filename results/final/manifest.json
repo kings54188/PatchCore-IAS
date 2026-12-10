@@ -1,0 +1,2841 @@
+{
+  "schema": "patchcore-thesis-results-manifest-v1",
+  "updated_at": "2026-12-10T13:23:42+08:00",
+  "frozen_config": "results/final/frozen_config.json",
+  "banks_config": "results/final/banks_config.json",
+  "holdout_access_log": "results/final/holdout_access_log.jsonl",
+  "dataset_tag_enum": [
+    "dev",
+    "holdout",
+    "external",
+    "train",
+    "train_calib"
+  ],
+  "records": [
+    {
+      "result_id": "v2_3090_archive_dev182",
+      "experiment_stage": "v2-3090-suite (归档离线基线，dev_182)",
+      "paper_ref": [
+        "第5.4.3节 (3090归档参考)",
+        "表5.8 (3090归档参考)"
+      ],
+      "result_files": [
+        "experiments/v2-3090-suite-conclusions/results_v2_bundle/cloud_final/gate0_dev182_parity.json",
+        "experiments/v2-3090-suite-conclusions/results_v2_bundle/cloud_final/exp4_armc_agg_ablation.json",
+        "experiments/v2-3090-suite-conclusions/results_v2_bundle/cloud_final/RESULTS_SUMMARY_3090.md"
+      ],
+      "git_commit": null,
+      "git_commit_note": "运行于本仓库首次提交(2026-12-05)之前的 RTX 3090 云端批次；env_3090.json 记录 code_sha256=98d1f9d39d647058e6b3aca61d7327567962b58a1fa41e3a88578db985e7c474",
+      "bank_id": [
+        "M0",
+        "Bc(4)_3090_100pct"
+      ],
+      "bank_sha256": {
+        "M0": {
+          "metal_nut": "acf411cc91e36a9b804a805db2ba5bc4d715fd4f4ad8003ffd933b43ac0ae51f",
+          "screw": "db9159a84bf0c93308b4c9d92ec5d6f46365531f78c09029756ac525c83061e6",
+          "cable": "4cdd2859c0e6dfed1851d436eeb40e12e6ef9ce83989b8573216ba7067faea65",
+          "transistor": "39931ae3c0331b129da8ae95ac70574abfa34b505316cde5b6fd5b498059b8c9",
+          "grid": "e89ee387c7f9d4401a0510abb60c42fe11df7db48492ce0e36a280813c7c7605"
+        },
+        "Bc(4)_3090_100pct": {
+          "metal_nut": "2a4b2e221b4028c5db2e3de8f130a079253befcdd72be46a4ae06cdc7b7faf82",
+          "screw": "f9c78c82f20ba2d367160bd1d409e86f8af0b7e19f2205896a83261da7dedafb",
+          "cable": "59b468fdb9ef05b7283a7efcc3fa72f91ff743c20addd1c2b65fbebff0ab8748",
+          "transistor": "94da60c986e12383fc99ad34933bec1892ed39c270566e171ebfb54a9153c440",
+          "grid": "5f9bbc3b6a819702336d2b736addcea1ae89df84c84078c4630121c015f352b6"
+        }
+      },
+      "config": {
+        "mode": "offline_dual (Arm A center224 + Arm C four_window)",
+        "agg_method": "Agg-0 / Agg-1 / Agg-2 (K=64, K=256)",
+        "threshold_source": "dev_182 normal (n=60)",
+        "backend": "pytorch_cuda_rtx3090_tf32_archive"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seed": null
+      },
+      "run_date": "2026-11-28",
+      "run_window": "2026-11-28T23:31:31+08:00 – 2026-11-29T00:25:50+08:00",
+      "dataset_tag": "dev",
+      "dataset_detail": "splits/dev_182.json (182 images: 60 normal / 122 anomaly)",
+      "status": "archived_reference",
+      "notes": "3090 原库文件未随仓库归档，仅存离线统计结果与 repo_facts.json 记录的 bank_npy_sha256。Agg-2 K=256 宏平均 AUROC=0.9912、FPR@TPR=1.0=0.0833。"
+    },
+    {
+      "result_id": "v2_3090_archive_holdout421",
+      "experiment_stage": "v2-3090-suite (归档离线基线，holdout_421)",
+      "paper_ref": [
+        "表5.6 (原印刷/归档参考)",
+        "表5.7 (原印刷参考)",
+        "表5.10 (3090离线Bc(4)+Agg-2)",
+        "图5.15 (3090归档参考)"
+      ],
+      "result_files": [
+        "experiments/v2-3090-suite-conclusions/results_v2_bundle/cloud_final/exp1_holdout_421.json",
+        "experiments/v2-3090-suite-conclusions/results_v2_bundle/cloud_final/exp4_armc_agg_ablation.json",
+        "experiments/v2-3090-suite-conclusions/results_v2_bundle/cloud_final/exp1_per_image.csv",
+        "experiments/v2-3090-suite-conclusions/results_v2_bundle/cloud_final/exp4_per_image.csv",
+        "experiments/v2-3090-suite-conclusions/results_v2_bundle/cloud_final/tables_for_v2.md"
+      ],
+      "git_commit": null,
+      "git_commit_note": "运行于本仓库首次提交(2026-12-05)之前的 RTX 3090 云端批次；exp4_armc_agg_ablation.json 记录 code_sha256=98ef4a020811ed56461d28a5f979ce50f38f9a09c3ea9f516de2a5e9b4a198e5",
+      "bank_id": [
+        "M0",
+        "Bc(4)_3090_100pct"
+      ],
+      "bank_sha256": {
+        "M0": {
+          "metal_nut": "acf411cc91e36a9b804a805db2ba5bc4d715fd4f4ad8003ffd933b43ac0ae51f",
+          "screw": "db9159a84bf0c93308b4c9d92ec5d6f46365531f78c09029756ac525c83061e6",
+          "cable": "4cdd2859c0e6dfed1851d436eeb40e12e6ef9ce83989b8573216ba7067faea65",
+          "transistor": "39931ae3c0331b129da8ae95ac70574abfa34b505316cde5b6fd5b498059b8c9",
+          "grid": "e89ee387c7f9d4401a0510abb60c42fe11df7db48492ce0e36a280813c7c7605"
+        },
+        "Bc(4)_3090_100pct": {
+          "metal_nut": "2a4b2e221b4028c5db2e3de8f130a079253befcdd72be46a4ae06cdc7b7faf82",
+          "screw": "f9c78c82f20ba2d367160bd1d409e86f8af0b7e19f2205896a83261da7dedafb",
+          "cable": "59b468fdb9ef05b7283a7efcc3fa72f91ff743c20addd1c2b65fbebff0ab8748",
+          "transistor": "94da60c986e12383fc99ad34933bec1892ed39c270566e171ebfb54a9153c440",
+          "grid": "5f9bbc3b6a819702336d2b736addcea1ae89df84c84078c4630121c015f352b6"
+        }
+      },
+      "config": {
+        "mode": "offline_dual (Arm A center224 + Arm C four_window)",
+        "agg_method": "Agg-0 (表5.6原印刷) & Agg-2 K=256 (表5.10/图5.15)",
+        "threshold_source": "dev_182 normal (n=60)",
+        "backend": "pytorch_cuda_rtx3090_tf32_archive"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seed": null
+      },
+      "run_date": "2026-11-29",
+      "run_window": "2026-11-29T00:25:50+08:00 – 2026-11-29T00:28:16+08:00",
+      "dataset_tag": "holdout",
+      "dataset_detail": "splits/holdout_421.json (421 images: 142 normal / 279 anomaly)",
+      "status": "archived_reference",
+      "notes": "Arm C Agg-2 K=256 宏平均 Image AUROC=0.9936、FPR@TPR=1.0=0.0760、Full AU-PRO@0.30=0.9394；Arm A 宏平均 Image AUROC=0.9938。"
+    },
+    {
+      "result_id": "exp4_online_m0_holdout421",
+      "experiment_stage": "exp4 (在线四窗口复用M0中心库 + 中心模式M0复核，holdout_421)",
+      "paper_ref": [
+        "表5.6 (方案A中心模式复核)",
+        "图5.15 (与离线Bc(4)对照)"
+      ],
+      "result_files": [
+        "experiments/exp4_online_fourwindow_holdout/results.json",
+        "experiments/exp4_online_fourwindow_holdout/per_image_scores.csv",
+        "experiments/exp4_online_fourwindow_holdout/README.md"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": false,
+      "bank_id": "M0",
+      "bank_sha256": {
+        "metal_nut": "acf411cc91e36a9b804a805db2ba5bc4d715fd4f4ad8003ffd933b43ac0ae51f",
+        "screw": "db9159a84bf0c93308b4c9d92ec5d6f46365531f78c09029756ac525c83061e6",
+        "cable": "4cdd2859c0e6dfed1851d436eeb40e12e6ef9ce83989b8573216ba7067faea65",
+        "transistor": "39931ae3c0331b129da8ae95ac70574abfa34b505316cde5b6fd5b498059b8c9",
+        "grid": "e89ee387c7f9d4401a0510abb60c42fe11df7db48492ce0e36a280813c7c7605"
+      },
+      "config": {
+        "mode": "online_four_window (reusing M0) + online_center224 (M0)",
+        "agg_method": "Agg-2 (K=256) for four_window; patch_max for center224",
+        "threshold_source": "none (ranking/pixel metrics only)",
+        "backend": "onnx_cpu_fp32"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seed": null
+      },
+      "run_date": "2026-12-07",
+      "run_window": "2026-12-07T12:54:26+08:00 – 2026-12-07T13:15:25+08:00",
+      "dataset_tag": "holdout",
+      "dataset_detail": "splits/holdout_421.json (421 images: 142 normal / 279 anomaly)",
+      "status": "registered_negative_finding",
+      "notes": "关键负向实测（保留登记）：在线四窗口直接复用 M0 中心库出现严重边带假阳性退化（宏平均 AUROC=0.9212、FPR@TPR=1.0=0.2992，其中 screw 仅 0.6477）；同期 M0 中心模式复核 AUROC=0.9938、FPR@TPR=1.0=0.0665。"
+    },
+    {
+      "result_id": "exp5_fw_m0_edge_diagnosis_holdout421",
+      "experiment_stage": "exp5 Phase 0 (在线四窗口+M0 边带最大响应落点诊断与反事实测试)",
+      "paper_ref": null,
+      "result_files": [
+        "experiments/exp5_fw_bank_diagnosis/argmax_summary.json",
+        "experiments/exp5_fw_bank_diagnosis/argmax_locations.csv",
+        "experiments/exp5_fw_bank_diagnosis/SUMMARY.md"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": false,
+      "bank_id": "M0",
+      "bank_sha256": {
+        "metal_nut": "acf411cc91e36a9b804a805db2ba5bc4d715fd4f4ad8003ffd933b43ac0ae51f",
+        "screw": "db9159a84bf0c93308b4c9d92ec5d6f46365531f78c09029756ac525c83061e6",
+        "cable": "4cdd2859c0e6dfed1851d436eeb40e12e6ef9ce83989b8573216ba7067faea65",
+        "transistor": "39931ae3c0331b129da8ae95ac70574abfa34b505316cde5b6fd5b498059b8c9",
+        "grid": "e89ee387c7f9d4401a0510abb60c42fe11df7db48492ce0e36a280813c7c7605"
+      },
+      "config": {
+        "mode": "online_four_window (reusing M0) + center_only_agg2 counterfactual",
+        "agg_method": "Agg-2 (K=256) + argmax_location on 256x256",
+        "threshold_source": "none (diagnostic)",
+        "backend": "onnx_cpu_fp32"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seed": null
+      },
+      "run_date": "2026-12-07",
+      "run_window": "2026-12-07T13:53:09+08:00 – 2026-12-07T14:10:06+08:00",
+      "dataset_tag": "holdout",
+      "dataset_detail": "splits/holdout_421.json (421 images; argmax_summary.json 亦附带 dev_182 边带落点对照)",
+      "status": "registered_diagnosis",
+      "notes": "病因确认：M0 仅覆盖中心 224 区域导致正常图边带落点率宏平均 70.34%（异常图仅 7.00%），screw 前 11 名高分正常图 100% 落在边带，证实必须构建 Bc(4) 四窗口汇池库。与 exp4 逐图分数 bit-exact 一致 (max_abs_diff=0.0)。"
+    },
+    {
+      "result_id": "exp5_fw_m0_dev182",
+      "experiment_stage": "exp5 Phase 0 (在线四窗口+M0 开发集对照)",
+      "paper_ref": null,
+      "result_files": [
+        "experiments/exp5_fw_bank_diagnosis/dev_results.json",
+        "experiments/exp5_fw_bank_diagnosis/dev_per_image_scores.csv",
+        "experiments/exp5_fw_bank_diagnosis/SUMMARY.md"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": false,
+      "bank_id": "M0",
+      "bank_sha256": {
+        "metal_nut": "acf411cc91e36a9b804a805db2ba5bc4d715fd4f4ad8003ffd933b43ac0ae51f",
+        "screw": "db9159a84bf0c93308b4c9d92ec5d6f46365531f78c09029756ac525c83061e6",
+        "cable": "4cdd2859c0e6dfed1851d436eeb40e12e6ef9ce83989b8573216ba7067faea65",
+        "transistor": "39931ae3c0331b129da8ae95ac70574abfa34b505316cde5b6fd5b498059b8c9",
+        "grid": "e89ee387c7f9d4401a0510abb60c42fe11df7db48492ce0e36a280813c7c7605"
+      },
+      "config": {
+        "mode": "online_four_window (reusing M0)",
+        "agg_method": "Agg-2 (K=256) + Agg-0 / Agg-1 diagnostics",
+        "threshold_source": "reference_thresholds.json (pre-Bc(4) M0 dev_182 normal, verified diff <= 2.10e-7)",
+        "backend": "onnx_cpu_fp32"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seed": null
+      },
+      "run_date": "2026-12-07",
+      "run_window": "2026-12-07T13:53:09+08:00 – 2026-12-07T14:10:06+08:00",
+      "dataset_tag": "dev",
+      "dataset_detail": "splits/dev_182.json (182 images: 60 normal / 122 anomaly)",
+      "status": "registered_negative_finding",
+      "notes": "开发集同样复现系统性退化：宏平均 Image AUROC=0.9275、FPR@TPR=1.0=0.2927、Normal Max=3.0271、Margin=-0.3434（screw 仅 0.7106）。"
+    },
+    {
+      "result_id": "exp6_bc4_full100_build",
+      "experiment_stage": "exp6 Phase 1 (CPU FP32 Bc(4)-full100 等容量建库)",
+      "paper_ref": null,
+      "result_files": [
+        "experiments/exp6_bc4_build_wire/build_summary.json",
+        "experiments/exp6_bc4_build_wire/SUMMARY.md"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": "Bc(4)-full100",
+      "bank_sha256": {
+        "metal_nut": "53e48e40196170ad3f155f7620dde6e5fb49a39a4ac76bd7bd014c473aecf263",
+        "screw": "8bac6ed5df095476d2eaf300e02e1e2407ff66b9784fbd3b468c572980079784",
+        "cable": "5f75c7f8fa7bac1985e7f1b1cfc6f11bb330e63def84085e75a253fa2e24c2b5",
+        "transistor": "e84e10f828da852aa49c8e229b5f23a75dd78f04a0b8b5e7a69525ca96729d4c",
+        "grid": "dc0df9da15ac53e76e9373fbaa5c558d30785c2881ea8ff4f0c0490556f1cca6"
+      },
+      "config": {
+        "mode": "bank_build (Bc(4) four-window pooled, 100% train/good)",
+        "agg_method": "N/A (bank construction)",
+        "threshold_source": "N/A",
+        "backend": "onnx_cpu_fp32"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seed": null
+      },
+      "run_date": "2026-12-07",
+      "run_window": "2026-12-07T14:26:35+08:00 – 2026-12-07T14:55:59+08:00",
+      "dataset_tag": "train",
+      "dataset_detail": "datasets-mvtec/*/train/good 100% (1,241 images, splits/train_val_only_manifest.csv)",
+      "status": "archived_cpu_100pct",
+      "notes": "总耗时 1763.40s，峰值 RSS 5620 MiB；后续在 exp8 前完整归档至 app/artifacts/bc4-fourwindow-full100/（15/15 文件 SHA-256 核验一致）。未触碰 holdout_421。"
+    },
+    {
+      "result_id": "exp6_bc4_full100_dev182",
+      "experiment_stage": "exp6 Phase 1 (Bc(4)-full100 接入、dev_182 阈值重标定与冒烟验证)",
+      "paper_ref": null,
+      "result_files": [
+        "experiments/exp6_bc4_build_wire/dev182_eval_and_thresholds.json",
+        "experiments/exp6_bc4_build_wire/dev182_bc4_per_image_scores.csv",
+        "experiments/exp6_bc4_build_wire/SUMMARY.md"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": "Bc(4)-full100",
+      "bank_sha256": {
+        "metal_nut": "53e48e40196170ad3f155f7620dde6e5fb49a39a4ac76bd7bd014c473aecf263",
+        "screw": "8bac6ed5df095476d2eaf300e02e1e2407ff66b9784fbd3b468c572980079784",
+        "cable": "5f75c7f8fa7bac1985e7f1b1cfc6f11bb330e63def84085e75a253fa2e24c2b5",
+        "transistor": "e84e10f828da852aa49c8e229b5f23a75dd78f04a0b8b5e7a69525ca96729d4c",
+        "grid": "dc0df9da15ac53e76e9373fbaa5c558d30785c2881ea8ff4f0c0490556f1cca6"
+      },
+      "config": {
+        "mode": "four_window_agg2",
+        "agg_method": "Agg-2 (K=256)",
+        "threshold_source": "dev_182 normal (n=60; 随后被 exp8 的 20% 留出标定替换)",
+        "backend": "onnx_cpu_fp32"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seed": null
+      },
+      "run_date": "2026-12-07",
+      "run_window": "2026-12-07T14:56:12+08:00 – 2026-12-07T15:01:11+08:00",
+      "dataset_tag": "dev",
+      "dataset_detail": "splits/dev_182.json (182 images: 60 normal / 122 anomaly; holdout_touched=false)",
+      "status": "archived_cpu_100pct",
+      "notes": "换库后 dev_182 宏平均 Image AUROC=0.9944、FPR@TPR=1.0=0.0500、Normal Max=2.3672、Margin=+0.2280；48/48 pytest 回归通过。"
+    },
+    {
+      "result_id": "exp7_phase2_bc4_full100_holdout421",
+      "experiment_stage": "exp7 Phase 2 (在线四窗口 + Bc(4)-full100 保留集复验与一致性校验)",
+      "paper_ref": [
+        "表5.6 (与方案A中心模式对照)",
+        "表5.10 (与3090离线Bc(4)+Agg-2对照)"
+      ],
+      "result_files": [
+        "experiments/exp7_bc4_holdout/results.json",
+        "experiments/exp7_bc4_holdout/per_image_scores.csv",
+        "experiments/exp7_bc4_holdout/consistency_samples.csv",
+        "experiments/exp7_bc4_holdout/SUMMARY.md"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": "Bc(4)-full100",
+      "bank_sha256": {
+        "metal_nut": "53e48e40196170ad3f155f7620dde6e5fb49a39a4ac76bd7bd014c473aecf263",
+        "screw": "8bac6ed5df095476d2eaf300e02e1e2407ff66b9784fbd3b468c572980079784",
+        "cable": "5f75c7f8fa7bac1985e7f1b1cfc6f11bb330e63def84085e75a253fa2e24c2b5",
+        "transistor": "e84e10f828da852aa49c8e229b5f23a75dd78f04a0b8b5e7a69525ca96729d4c",
+        "grid": "dc0df9da15ac53e76e9373fbaa5c558d30785c2881ea8ff4f0c0490556f1cca6"
+      },
+      "config": {
+        "mode": "four_window_agg2",
+        "agg_method": "Agg-2 (K=256) + Agg-0 / Agg-1 diagnostics",
+        "threshold_source": "Phase 1 dev_182 normal (n=60, reference_thresholds SHA-256 b4ab11cfdeab145235ec0a294975c722294fe6f9f2c6edfc0d23cd3943318e05)",
+        "backend": "onnx_cpu_fp32"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seed": null
+      },
+      "run_date": "2026-12-07",
+      "run_window": "2026-12-07T15:17:21+08:00 – 2026-12-07T15:34:18+08:00",
+      "dataset_tag": "holdout",
+      "dataset_detail": "splits/holdout_421.json (421 images: 142 normal / 279 anomaly; report-only)",
+      "status": "archived_cpu_100pct",
+      "notes": "保留集宏平均 Image AUROC=0.9939、FPR@TPR=1.0=0.0789、Full AU-PRO@0.30=0.9404；30 张同库在线 vs 离线 PyTorch Legacy-BN max_abs_diff=3.969e-6（PASS <= 1e-3）。亦记录 transistor/cable 相对中心模式弱项。"
+    },
+    {
+      "result_id": "exp8_pb_bc4_prime_build_calib",
+      "experiment_stage": "exp8 Phase 2.5 P-B (交付库 Bc(4)' 80% 建库与 20% 留出正常图阈值重标定)",
+      "paper_ref": null,
+      "result_files": [
+        "experiments/exp8_pb_bank_thresholds/split_lists.json",
+        "experiments/exp8_pb_bank_thresholds/build_summary.json",
+        "experiments/exp8_pb_bank_thresholds/calibration_per_image_scores.csv",
+        "experiments/exp8_pb_bank_thresholds/results.json",
+        "experiments/exp8_pb_bank_thresholds/SUMMARY.md"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": "Bc(4)'",
+      "bank_sha256": {
+        "metal_nut": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+        "screw": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+        "cable": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+        "transistor": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+        "grid": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376"
+      },
+      "config": {
+        "mode": "four_window_agg2 (80% build + 20% calibration)",
+        "agg_method": "Agg-2 (K=256)",
+        "threshold_source": "20% held-out train/good calibration (n=249, seed=42; written to app/system/reference_thresholds.json SHA-256 9474dbbc446b0015e124235933749efca7eab1e45cef24e87915c3f231d80d7b)",
+        "backend": "onnx_cpu_fp32"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seed": 42
+      },
+      "run_date": "2026-12-07",
+      "run_window": "2026-12-07T15:57:25+08:00 – 2026-12-07T16:29:41+08:00",
+      "dataset_tag": "train_calib",
+      "dataset_detail": "datasets-mvtec/*/train/good 80/20 split (seed=42): 992 build + 249 held-out calibration",
+      "status": "active_delivered",
+      "notes": "交付库 app/artifacts/bc4-fourwindow/ 原子替换并验证 15/15 M0 资产未改动；校准样本由 60 增至 249 (4.15x)；48/48 pytest 回归通过。"
+    },
+    {
+      "result_id": "exp8_pb_bc4_prime_dev182",
+      "experiment_stage": "exp8 Phase 2.5 P-B (交付库 Bc(4)' dev_182 评测)",
+      "paper_ref": null,
+      "result_files": [
+        "experiments/exp8_pb_bank_thresholds/dev182_per_image_scores.csv",
+        "experiments/exp8_pb_bank_thresholds/results.json",
+        "experiments/exp8_pb_bank_thresholds/SUMMARY.md"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": "Bc(4)'",
+      "bank_sha256": {
+        "metal_nut": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+        "screw": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+        "cable": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+        "transistor": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+        "grid": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376"
+      },
+      "config": {
+        "mode": "four_window_agg2",
+        "agg_method": "Agg-2 (K=256)",
+        "threshold_source": "20% held-out train/good calibration (n=249, seed=42)",
+        "backend": "onnx_cpu_fp32"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seed": 42
+      },
+      "run_date": "2026-12-07",
+      "run_window": "2026-12-07T16:29:41+08:00 – 2026-12-07T16:34:32+08:00",
+      "dataset_tag": "dev",
+      "dataset_detail": "splits/dev_182.json (182 images: 60 normal / 122 anomaly)",
+      "status": "active_delivered",
+      "notes": "dev_182 宏平均 AUROC=0.9954、FPR@TPR=1.0=0.0500、Normal Max=2.4035、Margin=+0.2426；新 t_p95 样本外迁移 Macro TPR=0.9944、FPR=0.0395、F1=0.9829。"
+    },
+    {
+      "result_id": "exp8_pb_bc4_prime_holdout421",
+      "experiment_stage": "exp8 Phase 2.5 P-B (交付库 Bc(4)' holdout_421 报告)",
+      "paper_ref": null,
+      "result_files": [
+        "experiments/exp8_pb_bank_thresholds/holdout_per_image_scores.csv",
+        "experiments/exp8_pb_bank_thresholds/results.json",
+        "experiments/exp8_pb_bank_thresholds/SUMMARY.md"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": "Bc(4)'",
+      "bank_sha256": {
+        "metal_nut": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+        "screw": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+        "cable": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+        "transistor": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+        "grid": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376"
+      },
+      "config": {
+        "mode": "four_window_agg2",
+        "agg_method": "Agg-2 (K=256)",
+        "threshold_source": "20% held-out train/good calibration (n=249, seed=42)",
+        "backend": "onnx_cpu_fp32"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seed": 42
+      },
+      "run_date": "2026-12-07",
+      "run_window": "2026-12-07T16:34:32+08:00 – 2026-12-07T16:45:58+08:00",
+      "dataset_tag": "holdout",
+      "dataset_detail": "splits/holdout_421.json (421 images: 142 normal / 279 anomaly; report-only)",
+      "status": "active_delivered",
+      "notes": "保留集一次性报告：宏平均 AUROC=0.9928（较 100% 库 -0.0011，如实登记）、FPR@TPR=1.0=0.1134；但新 t_p95 阈值迁移全面改善：TPR=0.9896 (FN=4)、FPR=0.1296 (FP=15)、Macro F1=0.9646。"
+    },
+    {
+      "result_id": "exp9_tables_unify_dev182",
+      "experiment_stage": "exp9 Phase 2.6 (交付库表格统一、中心-四窗口配对 Bootstrap 对照与论文示例图重测，dev_182)",
+      "paper_ref": [
+        "第5.4.3节",
+        "第5.4.4节",
+        "表5.8",
+        "图4.3",
+        "图5.13",
+        "图5.14",
+        "表5.5"
+      ],
+      "result_files": [
+        "experiments/exp9_tables_unify/results.json",
+        "experiments/exp9_tables_unify/dev182_per_image_scores.csv",
+        "experiments/exp9_tables_unify/gt_border_coverage.csv",
+        "experiments/exp9_tables_unify/example_images_retest.csv",
+        "experiments/exp9_tables_unify/SUMMARY.md"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": [
+        "M0",
+        "Bc(4)'"
+      ],
+      "bank_sha256": {
+        "M0": {
+          "metal_nut": "acf411cc91e36a9b804a805db2ba5bc4d715fd4f4ad8003ffd933b43ac0ae51f",
+          "screw": "db9159a84bf0c93308b4c9d92ec5d6f46365531f78c09029756ac525c83061e6",
+          "cable": "4cdd2859c0e6dfed1851d436eeb40e12e6ef9ce83989b8573216ba7067faea65",
+          "transistor": "39931ae3c0331b129da8ae95ac70574abfa34b505316cde5b6fd5b498059b8c9",
+          "grid": "e89ee387c7f9d4401a0510abb60c42fe11df7db48492ce0e36a280813c7c7605"
+        },
+        "Bc(4)'": {
+          "metal_nut": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+          "screw": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+          "cable": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+          "transistor": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+          "grid": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376"
+        }
+      },
+      "config": {
+        "mode": "dual_online (center224 M0 vs four_window_agg2 Bc(4)')",
+        "agg_method": "Agg-2 (K=256) primary; Agg-0 / Agg-1 / Agg-2 (K=64) ablation",
+        "threshold_source": "app/system/reference_thresholds.json (center224=dev_182 n=60; four_window_agg2=20% holdout calib n=249 seed=42)",
+        "backend": "onnx_cpu_fp32",
+        "bootstrap": "stratified_paired_image_level B=2000"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seed": 42,
+        "bootstrap_base_seed": 20261207
+      },
+      "run_date": "2026-12-07",
+      "run_window": "2026-12-07T17:06:34+08:00 – 2026-12-07T17:38:00+08:00",
+      "dataset_tag": "dev",
+      "dataset_detail": "splits/dev_182.json (182 images: 60 normal / 122 anomaly; 按类推荐决策唯一依据)",
+      "status": "active_delivered",
+      "notes": "dev_182 宏平均：中心 AUROC=0.9799 / Full-PRO=0.9221 vs 四窗口 AUROC=0.9954 / Full-PRO=0.9493（ΔFull-PRO=+0.0272 [+0.0100, +0.0461]）；与 exp8 四窗口逐图分数 max_abs_diff=0.0。"
+    },
+    {
+      "result_id": "exp9_tables_unify_holdout421",
+      "experiment_stage": "exp9 Phase 2.6 (交付库表格统一与中心-四窗口配对 Bootstrap 对照，holdout_421)",
+      "paper_ref": [
+        "表5.6",
+        "表5.7",
+        "图5.15",
+        "表E4阶段2"
+      ],
+      "result_files": [
+        "experiments/exp9_tables_unify/results.json",
+        "experiments/exp9_tables_unify/holdout421_per_image_scores.csv",
+        "experiments/exp9_tables_unify/gt_border_coverage.csv",
+        "experiments/exp9_tables_unify/SUMMARY.md"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": [
+        "M0",
+        "Bc(4)'"
+      ],
+      "bank_sha256": {
+        "M0": {
+          "metal_nut": "acf411cc91e36a9b804a805db2ba5bc4d715fd4f4ad8003ffd933b43ac0ae51f",
+          "screw": "db9159a84bf0c93308b4c9d92ec5d6f46365531f78c09029756ac525c83061e6",
+          "cable": "4cdd2859c0e6dfed1851d436eeb40e12e6ef9ce83989b8573216ba7067faea65",
+          "transistor": "39931ae3c0331b129da8ae95ac70574abfa34b505316cde5b6fd5b498059b8c9",
+          "grid": "e89ee387c7f9d4401a0510abb60c42fe11df7db48492ce0e36a280813c7c7605"
+        },
+        "Bc(4)'": {
+          "metal_nut": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+          "screw": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+          "cable": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+          "transistor": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+          "grid": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376"
+        }
+      },
+      "config": {
+        "mode": "dual_online (center224 M0 vs four_window_agg2 Bc(4)')",
+        "agg_method": "Agg-2 (K=256) primary; Agg-0 / Agg-1 / Agg-2 (K=64) ablation",
+        "threshold_source": "app/system/reference_thresholds.json (center224=dev_182 n=60; four_window_agg2=20% holdout calib n=249 seed=42)",
+        "backend": "onnx_cpu_fp32",
+        "bootstrap": "stratified_paired_image_level B=2000"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seed": 42,
+        "bootstrap_base_seed": 20361207
+      },
+      "run_date": "2026-12-07",
+      "run_window": "2026-12-07T17:06:34+08:00 – 2026-12-07T17:38:00+08:00",
+      "dataset_tag": "holdout",
+      "dataset_detail": "splits/holdout_421.json (421 images: 142 normal / 279 anomaly; report-only)",
+      "status": "active_delivered",
+      "notes": "保留集中心 vs 四窗口图像 AUROC 宏平均持平（0.9938 vs 0.9928，Δ=-0.0010 [-0.0056, +0.0044]）；全图域 Full-PRO Δ=+0.0090 [-0.0037, +0.0239]，中心域 Center-PRO Δ=-0.0145 [-0.0217, -0.0080]；与 exp8/exp4 逐图分数 max_abs_diff=0.0。"
+    },
+    {
+      "result_id": "e1_m0_prime_build_calib",
+      "experiment_stage": "exp10 E1 (交付中心库 M0' 80% 建库、20% 留出 n=249 阈值重标定与交付切换)",
+      "paper_ref": null,
+      "result_files": [
+        "experiments/exp10_m0prime_e1e2/build_summary.json",
+        "experiments/exp10_m0prime_e1e2/calibration_summary.json",
+        "experiments/exp10_m0prime_e1e2/calibration_m0prime_per_image_scores.csv",
+        "experiments/exp10_m0prime_e1e2/SUMMARY.md"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": "M0'",
+      "bank_sha256": {
+        "metal_nut": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7",
+        "screw": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+        "cable": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8",
+        "transistor": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988",
+        "grid": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a"
+      },
+      "config": {
+        "mode": "center224 (80% build + 20% calibration; m0prime_center224)",
+        "agg_method": "patch_max (center224)",
+        "threshold_source": "20% held-out train/good calibration (n=249, seed=42; written to app/system/reference_thresholds.json SHA-256 2b4947b1f59ccebf1f45524316e37c13d747358ee84bcf4c1ac39a2ee18fd4ab; four_window_agg2 unchanged)",
+        "backend": "onnx_cpu_fp32"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seed": 42
+      },
+      "run_date": "2026-12-07",
+      "run_window": "2026-12-07T19:27:59+08:00 – 2026-12-07T19:36:48+08:00",
+      "dataset_tag": "train_calib",
+      "dataset_detail": "datasets-mvtec/*/train/good 80/20 split (seed=42, shared experiments/exp8_pb_bank_thresholds/split_lists.json): 992 build + 249 held-out calibration",
+      "status": "active_delivered",
+      "notes": "与 Bc(4)' 共享同一 seed=42 划分重建 M0'（总向量 97,293 与 M0 等容量，单窗精确 coreset_ratio≈0.125）；落盘 app/artifacts/m0prime-centre/；标定样本由 dev 60 扩至留出 249（metal_nut 手算分位抽查 abs_diff=0.0）；原 M0 15/15 文件与 Bc(4)' 15/15 文件零改动；48/48 pytest 通过。"
+    },
+    {
+      "result_id": "e1e2_m0_prime_vs_bc4_prime_dev182",
+      "experiment_stage": "exp10 E1+E2 (同口径中心 M0' vs 四窗口 Bc(4)' 阈值判定、排序定位与 2000 次配对 Bootstrap 对照，dev_182)",
+      "paper_ref": [
+        "第5.4.3节",
+        "第5.4.4节",
+        "表5.8",
+        "图4.3",
+        "图5.13",
+        "图5.14",
+        "表5.5"
+      ],
+      "result_files": [
+        "experiments/exp10_m0prime_e1e2/results_e1e2.json",
+        "experiments/exp10_m0prime_e1e2/dev182_per_image_scores.csv",
+        "experiments/exp10_m0prime_e1e2/SUMMARY.md",
+        "results/final/tables/sec5_4_3_dev182_main.csv",
+        "results/final/tables/online_paired_comparison_bootstrap.csv",
+        "results/final/tables/gt_border_coverage_summary.csv"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": [
+        "M0'",
+        "Bc(4)'"
+      ],
+      "bank_sha256": {
+        "M0'": {
+          "metal_nut": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7",
+          "screw": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+          "cable": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8",
+          "transistor": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988",
+          "grid": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a"
+        },
+        "Bc(4)'": {
+          "metal_nut": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+          "screw": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+          "cable": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+          "transistor": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+          "grid": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376"
+        }
+      },
+      "config": {
+        "mode": "dual_online (center224 M0' vs four_window_agg2 Bc(4)')",
+        "agg_method": "Agg-2 (K=256) for four_window; patch_max for center224",
+        "threshold_source": "app/system/reference_thresholds.json (both center224 & four_window_agg2 calibrated on 20% holdout train/good n=249 seed=42)",
+        "backend": "onnx_cpu_fp32",
+        "bootstrap": "stratified_paired_image_level B=2000"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seed": 42,
+        "bootstrap_base_seed": 20261207
+      },
+      "run_date": "2026-12-07",
+      "run_window": "2026-12-07T19:39:03+08:00 – 2026-12-07T19:48:20+08:00",
+      "dataset_tag": "dev",
+      "dataset_detail": "splits/dev_182.json (182 images: 60 normal / 122 anomaly; 按类推荐决策唯一依据)",
+      "status": "active_delivered",
+      "notes": "dev_182 同口径对照（均为样本外阈值）：M0' vs Bc(4)' t_p95 Macro TPR=0.9811 vs 0.9944、FPR=0.0444 vs 0.0395、F1=0.9769 vs 0.9829；AUROC 0.9895 vs 0.9954（Δ=+0.0058 [-0.0032, +0.0224]，持平）；全图域 Full256-PRO 0.9210 vs 0.9493（Δ=+0.0283 [+0.0110, +0.0471]），中心域 Ctr224-PRO 0.9402 vs 0.9401（Δ=-0.0001 [-0.0111, +0.0115]）。四窗口逐图分数 vs exp8/exp9 max_abs_diff=0.0。"
+    },
+    {
+      "result_id": "e1e2_m0_prime_vs_bc4_prime_holdout421",
+      "experiment_stage": "exp10 E1+E2 (同口径中心 M0' vs 四窗口 Bc(4)' 阈值判定、排序定位与 2000 次配对 Bootstrap 对照，holdout_421)",
+      "paper_ref": [
+        "表5.6",
+        "表5.7",
+        "图5.15",
+        "表E4阶段2"
+      ],
+      "result_files": [
+        "experiments/exp10_m0prime_e1e2/results_e1e2.json",
+        "experiments/exp10_m0prime_e1e2/holdout421_per_image_scores.csv",
+        "experiments/exp10_m0prime_e1e2/SUMMARY.md",
+        "results/final/tables/table5_6_holdout421_main.csv",
+        "results/final/tables/table5_7_holdout421_threshold_transfer.csv",
+        "results/final/tables/table5_7_holdout421_threshold_transfer_per_category.csv",
+        "results/final/tables/online_paired_comparison_bootstrap.csv",
+        "results/final/tables/repro_run_summary.json"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": [
+        "M0'",
+        "Bc(4)'"
+      ],
+      "bank_sha256": {
+        "M0'": {
+          "metal_nut": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7",
+          "screw": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+          "cable": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8",
+          "transistor": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988",
+          "grid": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a"
+        },
+        "Bc(4)'": {
+          "metal_nut": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+          "screw": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+          "cable": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+          "transistor": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+          "grid": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376"
+        }
+      },
+      "config": {
+        "mode": "dual_online (center224 M0' vs four_window_agg2 Bc(4)')",
+        "agg_method": "Agg-2 (K=256) for four_window; patch_max for center224",
+        "threshold_source": "app/system/reference_thresholds.json (both center224 & four_window_agg2 calibrated on 20% holdout train/good n=249 seed=42)",
+        "backend": "onnx_cpu_fp32",
+        "bootstrap": "stratified_paired_image_level B=2000"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seed": 42,
+        "bootstrap_base_seed": 20361207
+      },
+      "run_date": "2026-12-07",
+      "run_window": "2026-12-07T19:48:24+08:00 – 2026-12-07T20:09:57+08:00",
+      "dataset_tag": "holdout",
+      "dataset_detail": "splits/holdout_421.json (421 images: 142 normal / 279 anomaly; report-only)",
+      "status": "active_delivered",
+      "notes": "保留集一次性报告：M0' vs Bc(4)' t_p95 Macro TPR=0.9771 vs 0.9896、FPR=0.0821 vs 0.1296、F1=0.9714 vs 0.9646；图像 AUROC 0.9898 vs 0.9928（Δ=+0.0030 [-0.0029, +0.0104]，持平，属覆盖补全）；全图域 Full256-PRO 0.9264 vs 0.9374（Δ=+0.0111 [-0.0018, +0.0260]，grid +0.0530 显著正差），中心域 Ctr224-PRO 0.9386 vs 0.9265（Δ=-0.0122 [-0.0193, -0.0060]，transistor -0.0634 驱动）。如实记录负结果：M0'(80%) 相比旧 M0(100%) 保留集宏 AUROC 0.9898 vs 0.9938（-0.0040，screw -0.0116/cable -0.0042/grid -0.0033/transistor -0.0009），但 249 样本留出标定使 center224 t_p95 Macro F1 由 0.9408 升至 0.9714。四窗口逐图分数 vs exp8/exp9 max_abs_diff=0.0。"
+    },
+    {
+      "result_id": "e3_agg0_vs_agg2_dev182",
+      "experiment_stage": "exp11 E3 (交付库 Bc(4)' 四窗口 Agg-0 vs Agg-2(K=256) 图像级与像素级 2000 次配对 Bootstrap 对照，dev_182)",
+      "paper_ref": [
+        "第5.5.2节",
+        "表5.8"
+      ],
+      "result_files": [
+        "experiments/exp11_e3e11/e3_results.json",
+        "experiments/exp11_e3e11/e3_pixel_comparison.csv",
+        "experiments/exp11_e3e11/SUMMARY.md"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": "Bc(4)'",
+      "bank_sha256": {
+        "metal_nut": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+        "screw": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+        "cable": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+        "transistor": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+        "grid": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376"
+      },
+      "config": {
+        "mode": "four_window (Agg-0 vs Agg-2 K=256 on delivered Bc(4)')",
+        "agg_method": "Agg-0 (max-of-4-tiles) vs Agg-2 (fused mean_256 Top-256 mean); pixel canonical shared mean_256 + tile-fusion mean_256 vs max_256",
+        "threshold_source": "N/A (ranking & pixel AU-PRO comparison)",
+        "backend": "onnx_cpu_fp32",
+        "bootstrap": "stratified_paired_image_level B=2000"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seed": 42,
+        "bootstrap_base_seed": 20261207,
+        "per_category_stride": 1009
+      },
+      "run_date": "2026-12-07",
+      "run_window": "2026-12-07T20:34:06+08:00 – 2026-12-07T21:02:00+08:00",
+      "dataset_tag": "dev",
+      "dataset_detail": "splits/dev_182.json (182 images: 60 normal / 122 anomaly)",
+      "status": "registered_e3_paired_comparison",
+      "notes": "dev_182 图像级 Agg-2 vs Agg-0 持平：AUROC 0.9954 vs 0.9958 (Δ=-0.0004 [-0.0051, +0.0050])、FPR@0.95 0.0167 vs 0.0167、FPR@1.0 0.0500 vs 0.0619。像素级规范口径共享 mean_256 (Δ=0.0000)；补充融合对照 mean_256 vs max_256 Full256 PRO 0.9493 vs 0.9509 (Δ=-0.0016 [-0.0040, +0.0002])、Ctr224 PRO 持平。逐图分数及 AU-PRO 相对 exp10 max_abs_diff=0.0。"
+    },
+    {
+      "result_id": "e3_agg0_vs_agg2_holdout421",
+      "experiment_stage": "exp11 E3 (交付库 Bc(4)' 四窗口 Agg-0 vs Agg-2(K=256) 图像级与像素级 2000 次配对 Bootstrap 对照，holdout_421)",
+      "paper_ref": [
+        "第5.5.2节",
+        "图5.15",
+        "表E4阶段2"
+      ],
+      "result_files": [
+        "experiments/exp11_e3e11/e3_results.json",
+        "experiments/exp11_e3e11/e3_pixel_comparison.csv",
+        "experiments/exp11_e3e11/SUMMARY.md"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": "Bc(4)'",
+      "bank_sha256": {
+        "metal_nut": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+        "screw": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+        "cable": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+        "transistor": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+        "grid": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376"
+      },
+      "config": {
+        "mode": "four_window (Agg-0 vs Agg-2 K=256 on delivered Bc(4)')",
+        "agg_method": "Agg-0 (max-of-4-tiles) vs Agg-2 (fused mean_256 Top-256 mean); pixel canonical shared mean_256 + tile-fusion mean_256 vs max_256",
+        "threshold_source": "N/A (ranking & pixel AU-PRO comparison)",
+        "backend": "onnx_cpu_fp32",
+        "bootstrap": "stratified_paired_image_level B=2000"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seed": 42,
+        "bootstrap_base_seed": 20361207,
+        "per_category_stride": 1009
+      },
+      "run_date": "2026-12-07",
+      "run_window": "2026-12-07T20:34:06+08:00 – 2026-12-07T21:02:00+08:00",
+      "dataset_tag": "holdout",
+      "dataset_detail": "splits/holdout_421.json (421 images: 142 normal / 279 anomaly; report-only)",
+      "status": "registered_e3_paired_comparison",
+      "notes": "holdout_421 图像级 Agg-2 vs Agg-0 持平：AUROC 0.9928 vs 0.9907 (Δ=+0.0021 [-0.0014, +0.0056])、FPR@0.95 0.0352 vs 0.0469 (Δ=-0.0117 [-0.0466, +0.0325])、FPR@1.0 0.1134 vs 0.1194 (Δ=-0.0061 [-0.0458, +0.0465])。像素级规范口径共享 mean_256 (Δ=0.0000)；补充融合对照 mean_256 vs max_256 Full256 PRO 0.9374 vs 0.9401 (Δ=-0.0027 [-0.0049, -0.0006]，transistor -0.0177 驱动，grid +0.0039 偏均值融合)。逐图分数及 AU-PRO 相对 exp10 max_abs_diff=0.0。"
+    },
+    {
+      "result_id": "e11_split_stability_seed43_44_build_calib",
+      "experiment_stage": "exp11 E11 (留出划分稳定性 seed=43/44 80% 重建 M0' 与 Bc(4)' 及各自 249 留出正常图双模式阈值标定)",
+      "paper_ref": null,
+      "result_files": [
+        "experiments/exp11_e3e11/split_lists_seed43.json",
+        "experiments/exp11_e3e11/split_lists_seed44.json",
+        "experiments/exp11_e3e11/splits_summary.json",
+        "experiments/exp11_e3e11/build_summary_seed43_m0prime.json",
+        "experiments/exp11_e3e11/build_summary_seed43_bc4.json",
+        "experiments/exp11_e3e11/build_summary_seed44_m0prime.json",
+        "experiments/exp11_e3e11/build_summary_seed44_bc4.json",
+        "experiments/exp11_e3e11/calib_seed43_thresholds.json",
+        "experiments/exp11_e3e11/calib_seed43_per_image_scores.csv",
+        "experiments/exp11_e3e11/calib_seed44_thresholds.json",
+        "experiments/exp11_e3e11/calib_seed44_per_image_scores.csv",
+        "experiments/exp11_e3e11/e11_results.json",
+        "experiments/exp11_e3e11/SUMMARY.md"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": [
+        "M0'_seed43",
+        "Bc(4)'_seed43",
+        "M0'_seed44",
+        "Bc(4)'_seed44"
+      ],
+      "bank_sha256": {
+        "M0'_seed43": {
+          "metal_nut": "d1f10e2b4d556bf7a80a7688980e4b9f5d18213bd6fd9bdeafb2ba8a6a7e0ede",
+          "screw": "afda67e5c110dfc075eaed2b7d596d46008ad598046fc5d41c364ea6b32bf4ac",
+          "cable": "e4a4e3f2126aeaeb1eda63c74c7f3b7a862f573219f2594b707256f53453f1fc",
+          "transistor": "373b1c7b4c80dd381964ab8879856fe147338c20974d06a3e2702faf8e55c342",
+          "grid": "e36fa669a15c0808f15d377e0f78b4e09040e0f7355d6268467f416bfe82386f"
+        },
+        "Bc(4)'_seed43": {
+          "metal_nut": "12bbd53a2d78dd74543a73a78a4256dc4bf3f90e39aded14af889f8444d1991b",
+          "screw": "551b463cdc32f514a3b34a8eebcab8d181fdacb9cf737e1e4f1adfec814f786d",
+          "cable": "71bc3725a77d37f5c78d77b4b19c009027299eca836e09cff254456fd8ced521",
+          "transistor": "e38975158f490f59cec371cbe2b2846262b4a983ce9d9ad54f1c13dfcfa80844",
+          "grid": "8424d1d61a538a85882dbe5691888f91e238f37b2f9c2a91c710390f83fe13c3"
+        },
+        "M0'_seed44": {
+          "metal_nut": "395d320c33f425336710551e741e908cd227b89178cff18eda20ef2b8496e500",
+          "screw": "d1fbf623aee92a280c1f0641c4b60af1f136f5679af77ae03c41f0323b93cc42",
+          "cable": "47ea88df88d49cd813468082a4cf2957649b6dc363c548681fb22297256825dc",
+          "transistor": "3e1f2b234daa3d4f2c505e5a2c3db0e8c68f9171848e8a342bbf57de8a5ce492",
+          "grid": "7d323034e8bfc4ad24c044605675e67b27cb760d86ab9f798dc79422eef7a4d6"
+        },
+        "Bc(4)'_seed44": {
+          "metal_nut": "af7c485ebae000d31904a2b80733a8051f52ce3afd9f05aa8bc15532535cfdc1",
+          "screw": "31d0cf74d0b3892aed4b5fad1bd860a14c993e7fc4b2af94dc9526225efa26e1",
+          "cable": "0e93aebe825c2919c3e514726556d7a0657ef23c44d07dd7438da6b4b715da1d",
+          "transistor": "43ab093a12f1cf7dfd8d19a02ea3e62343db50b7e8c3a8f6487ef3427c421b1d",
+          "grid": "cbc5bb94c0f43512ce7e491d57cc18bd2943882f85a9378d40c668b516adcd97"
+        }
+      },
+      "config": {
+        "mode": "dual_build_and_calib (center224 M0' + four_window_agg2 Bc(4)' for split seeds 43 & 44)",
+        "agg_method": "patch_max (center224) + Agg-2 K=256 (four_window)",
+        "threshold_source": "each seed's own 20% held-out train/good calibration (n=249); NOT written to reference_thresholds.json",
+        "backend": "onnx_cpu_fp32",
+        "threshold_bootstrap": "nonparametric resampling of calibration scores B=2000 (base 20461207)"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seeds": [
+          43,
+          44
+        ],
+        "threshold_boot_base": 20461207
+      },
+      "run_date": "2026-12-07",
+      "run_window": "2026-12-07T20:34:07+08:00 – 2026-12-07T21:44:33+08:00",
+      "dataset_tag": "train_calib",
+      "dataset_detail": "datasets-mvtec/*/train/good 80/20 splits (seed=43 & seed=44): 992 build + 249 held-out calibration each",
+      "status": "registered_stability_study_non_delivered",
+      "notes": "两粒稳定性种子全部 20 个库（各 5 类 M0' + 5 类 Bc(4)'）容量均严格对齐交付库 (17248/25088/17561/16699/20697, 总计 97,293) 并通过 load_bank() 校验，仅落盘于 experiments/exp11_e3e11/banks_seed{43,44}/，未改动交付库与 reference_thresholds.json。"
+    },
+    {
+      "result_id": "e11_split_stability_seed42_43_44_dev182",
+      "experiment_stage": "exp11 E11 (留出划分稳定性 seed=42/43/44 双模式 dev_182 阈值判定稳定性汇总)",
+      "paper_ref": null,
+      "result_files": [
+        "experiments/exp11_e3e11/eval_seed43.json",
+        "experiments/exp11_e3e11/eval_seed44.json",
+        "experiments/exp11_e3e11/dev182_seed43_per_image_scores.csv",
+        "experiments/exp11_e3e11/dev182_seed44_per_image_scores.csv",
+        "experiments/exp11_e3e11/e11_results.json",
+        "experiments/exp11_e3e11/SUMMARY.md"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": [
+        "M0'(s42)",
+        "Bc(4)'(s42)",
+        "M0'_seed43",
+        "Bc(4)'_seed43",
+        "M0'_seed44",
+        "Bc(4)'_seed44"
+      ],
+      "bank_sha256": {
+        "M0'(s42)": {
+          "metal_nut": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7",
+          "screw": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+          "cable": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8",
+          "transistor": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988",
+          "grid": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a"
+        },
+        "Bc(4)'(s42)": {
+          "metal_nut": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+          "screw": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+          "cable": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+          "transistor": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+          "grid": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376"
+        },
+        "M0'_seed43": {
+          "metal_nut": "d1f10e2b4d556bf7a80a7688980e4b9f5d18213bd6fd9bdeafb2ba8a6a7e0ede",
+          "screw": "afda67e5c110dfc075eaed2b7d596d46008ad598046fc5d41c364ea6b32bf4ac",
+          "cable": "e4a4e3f2126aeaeb1eda63c74c7f3b7a862f573219f2594b707256f53453f1fc",
+          "transistor": "373b1c7b4c80dd381964ab8879856fe147338c20974d06a3e2702faf8e55c342",
+          "grid": "e36fa669a15c0808f15d377e0f78b4e09040e0f7355d6268467f416bfe82386f"
+        },
+        "Bc(4)'_seed43": {
+          "metal_nut": "12bbd53a2d78dd74543a73a78a4256dc4bf3f90e39aded14af889f8444d1991b",
+          "screw": "551b463cdc32f514a3b34a8eebcab8d181fdacb9cf737e1e4f1adfec814f786d",
+          "cable": "71bc3725a77d37f5c78d77b4b19c009027299eca836e09cff254456fd8ced521",
+          "transistor": "e38975158f490f59cec371cbe2b2846262b4a983ce9d9ad54f1c13dfcfa80844",
+          "grid": "8424d1d61a538a85882dbe5691888f91e238f37b2f9c2a91c710390f83fe13c3"
+        },
+        "M0'_seed44": {
+          "metal_nut": "395d320c33f425336710551e741e908cd227b89178cff18eda20ef2b8496e500",
+          "screw": "d1fbf623aee92a280c1f0641c4b60af1f136f5679af77ae03c41f0323b93cc42",
+          "cable": "47ea88df88d49cd813468082a4cf2957649b6dc363c548681fb22297256825dc",
+          "transistor": "3e1f2b234daa3d4f2c505e5a2c3db0e8c68f9171848e8a342bbf57de8a5ce492",
+          "grid": "7d323034e8bfc4ad24c044605675e67b27cb760d86ab9f798dc79422eef7a4d6"
+        },
+        "Bc(4)'_seed44": {
+          "metal_nut": "af7c485ebae000d31904a2b80733a8051f52ce3afd9f05aa8bc15532535cfdc1",
+          "screw": "31d0cf74d0b3892aed4b5fad1bd860a14c993e7fc4b2af94dc9526225efa26e1",
+          "cable": "0e93aebe825c2919c3e514726556d7a0657ef23c44d07dd7438da6b4b715da1d",
+          "transistor": "43ab093a12f1cf7dfd8d19a02ea3e62343db50b7e8c3a8f6487ef3427c421b1d",
+          "grid": "cbc5bb94c0f43512ce7e491d57cc18bd2943882f85a9378d40c668b516adcd97"
+        }
+      },
+      "config": {
+        "mode": "dual_online stability (center224 + four_window_agg2 across split seeds 42/43/44)",
+        "agg_method": "patch_max (center224) + Agg-2 K=256 (four_window)",
+        "threshold_source": "per-seed 20% held-out train/good t_p95 (n=249); seed 42 cited from exp10",
+        "backend": "onnx_cpu_fp32"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seeds": [
+          42,
+          43,
+          44
+        ]
+      },
+      "run_date": "2026-12-07",
+      "run_window": "2026-12-07T21:53:40+08:00 – 2026-12-07T22:29:55+08:00",
+      "dataset_tag": "dev",
+      "dataset_detail": "splits/dev_182.json (182 images: 60 normal / 122 anomaly)",
+      "status": "registered_stability_study_non_delivered",
+      "notes": "dev_182 三种子稳定性：center224 t_p95 Macro TPR=0.9793 [0.9758, 0.9811]、FPR=0.0523 [0.0444, 0.0624]、F1=0.9739 [0.9626, 0.9823]；four_window_agg2 t_p95 Macro TPR=0.9868 [0.9716, 0.9944]、FPR=0.0620 [0.0395, 0.0791]、F1=0.9711 [0.9576, 0.9829]。"
+    },
+    {
+      "result_id": "e11_split_stability_seed42_43_44_holdout421",
+      "experiment_stage": "exp11 E11 (留出划分稳定性 seed=42/43/44 双模式 holdout_421 阈值判定稳定性汇总，报告专用)",
+      "paper_ref": null,
+      "result_files": [
+        "experiments/exp11_e3e11/eval_seed43.json",
+        "experiments/exp11_e3e11/eval_seed44.json",
+        "experiments/exp11_e3e11/holdout421_seed43_per_image_scores.csv",
+        "experiments/exp11_e3e11/holdout421_seed44_per_image_scores.csv",
+        "experiments/exp11_e3e11/e11_results.json",
+        "experiments/exp11_e3e11/SUMMARY.md"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": [
+        "M0'(s42)",
+        "Bc(4)'(s42)",
+        "M0'_seed43",
+        "Bc(4)'_seed43",
+        "M0'_seed44",
+        "Bc(4)'_seed44"
+      ],
+      "bank_sha256": {
+        "M0'(s42)": {
+          "metal_nut": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7",
+          "screw": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+          "cable": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8",
+          "transistor": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988",
+          "grid": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a"
+        },
+        "Bc(4)'(s42)": {
+          "metal_nut": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+          "screw": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+          "cable": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+          "transistor": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+          "grid": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376"
+        },
+        "M0'_seed43": {
+          "metal_nut": "d1f10e2b4d556bf7a80a7688980e4b9f5d18213bd6fd9bdeafb2ba8a6a7e0ede",
+          "screw": "afda67e5c110dfc075eaed2b7d596d46008ad598046fc5d41c364ea6b32bf4ac",
+          "cable": "e4a4e3f2126aeaeb1eda63c74c7f3b7a862f573219f2594b707256f53453f1fc",
+          "transistor": "373b1c7b4c80dd381964ab8879856fe147338c20974d06a3e2702faf8e55c342",
+          "grid": "e36fa669a15c0808f15d377e0f78b4e09040e0f7355d6268467f416bfe82386f"
+        },
+        "Bc(4)'_seed43": {
+          "metal_nut": "12bbd53a2d78dd74543a73a78a4256dc4bf3f90e39aded14af889f8444d1991b",
+          "screw": "551b463cdc32f514a3b34a8eebcab8d181fdacb9cf737e1e4f1adfec814f786d",
+          "cable": "71bc3725a77d37f5c78d77b4b19c009027299eca836e09cff254456fd8ced521",
+          "transistor": "e38975158f490f59cec371cbe2b2846262b4a983ce9d9ad54f1c13dfcfa80844",
+          "grid": "8424d1d61a538a85882dbe5691888f91e238f37b2f9c2a91c710390f83fe13c3"
+        },
+        "M0'_seed44": {
+          "metal_nut": "395d320c33f425336710551e741e908cd227b89178cff18eda20ef2b8496e500",
+          "screw": "d1fbf623aee92a280c1f0641c4b60af1f136f5679af77ae03c41f0323b93cc42",
+          "cable": "47ea88df88d49cd813468082a4cf2957649b6dc363c548681fb22297256825dc",
+          "transistor": "3e1f2b234daa3d4f2c505e5a2c3db0e8c68f9171848e8a342bbf57de8a5ce492",
+          "grid": "7d323034e8bfc4ad24c044605675e67b27cb760d86ab9f798dc79422eef7a4d6"
+        },
+        "Bc(4)'_seed44": {
+          "metal_nut": "af7c485ebae000d31904a2b80733a8051f52ce3afd9f05aa8bc15532535cfdc1",
+          "screw": "31d0cf74d0b3892aed4b5fad1bd860a14c993e7fc4b2af94dc9526225efa26e1",
+          "cable": "0e93aebe825c2919c3e514726556d7a0657ef23c44d07dd7438da6b4b715da1d",
+          "transistor": "43ab093a12f1cf7dfd8d19a02ea3e62343db50b7e8c3a8f6487ef3427c421b1d",
+          "grid": "cbc5bb94c0f43512ce7e491d57cc18bd2943882f85a9378d40c668b516adcd97"
+        }
+      },
+      "config": {
+        "mode": "dual_online stability (center224 + four_window_agg2 across split seeds 42/43/44)",
+        "agg_method": "patch_max (center224) + Agg-2 K=256 (four_window)",
+        "threshold_source": "per-seed 20% held-out train/good t_p95 (n=249); seed 42 cited from exp10; report-only",
+        "backend": "onnx_cpu_fp32"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seeds": [
+          42,
+          43,
+          44
+        ]
+      },
+      "run_date": "2026-12-07",
+      "run_window": "2026-12-07T21:53:40+08:00 – 2026-12-07T22:29:55+08:00",
+      "dataset_tag": "holdout",
+      "dataset_detail": "splits/holdout_421.json (421 images: 142 normal / 279 anomaly; report-only)",
+      "status": "registered_stability_study_non_delivered",
+      "notes": "holdout_421 三种子稳定性（仅报告稳定性、不选优不替换交付库）：center224 t_p95 Macro TPR=0.9791 [0.9723, 0.9880]、FPR=0.0845 [0.0703, 0.1012]、F1=0.9713 [0.9710, 0.9715]；four_window_agg2 t_p95 Macro TPR=0.9787 [0.9561, 0.9904]、FPR=0.1158 [0.0982, 0.1296]、F1=0.9608 [0.9539, 0.9646]。如实记录 seed=44 四窗口 screw (TPR=0.8675, F1=0.9114) 与 transistor (TPR=0.9286) 因 80/20 划分偶然性波动；47/47 冻结资产零改动。"
+    },
+    {
+      "result_id": "e7_perf_rebench_holdout421_http_switch",
+      "experiment_stage": "exp12 E7 / P-D (交付库 M0' 与 Bc(4)' 保留集421分段耗时、真实HTTP端到端与切换成本性能重测)",
+      "paper_ref": [
+        "表5.5",
+        "第5.3.3节 (分段耗时、HTTP端到端与切换峰值内存)"
+      ],
+      "result_files": [
+        "experiments/exp12_e7_perf/holdout421_segmented_raw.csv",
+        "experiments/exp12_e7_perf/holdout421_segmented_meta.json",
+        "experiments/exp12_e7_perf/http_e2e_raw.csv",
+        "experiments/exp12_e7_perf/http_e2e_meta.json",
+        "experiments/exp12_e7_perf/switch_memory_raw.json",
+        "experiments/exp12_e7_perf/switch_memory_cold_bank.csv",
+        "experiments/exp12_e7_perf/switch_memory_all10.csv",
+        "experiments/exp12_e7_perf/summary_stats.json",
+        "experiments/exp12_e7_perf/frozen_assets_before.json",
+        "experiments/exp12_e7_perf/frozen_assets_after.json",
+        "experiments/exp12_e7_perf/SUMMARY.md"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": [
+        "M0'",
+        "Bc(4)'"
+      ],
+      "bank_sha256": {
+        "M0'": {
+          "metal_nut": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7",
+          "screw": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+          "cable": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8",
+          "transistor": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988",
+          "grid": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a"
+        },
+        "Bc(4)'": {
+          "metal_nut": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+          "screw": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+          "cable": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+          "transistor": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+          "grid": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376"
+        }
+      },
+      "config": {
+        "mode": "dual_online_perf (center224 M0' vs four_window_agg2 Bc(4)')",
+        "agg_method": "patch_max (center224) + Agg-2 K=256 (four_window_agg2)",
+        "threshold_source": "app/system/reference_thresholds.json (SHA-256 2b4947b1f59ccebf1f45524316e37c13d747358ee84bcf4c1ac39a2ee18fd4ab)",
+        "backend": "onnx_cpu_fp32",
+        "cpu_model": "11th Gen Intel(R) Core(TM) i5-1155G7 @ 2.50GHz",
+        "cores": "4C/8T",
+        "mem_total_gib": 14.902,
+        "threads": {
+          "ort_intra_op": 4,
+          "ort_inter_op": 1,
+          "torch_num_threads": 4,
+          "faiss_omp_threads": 1
+        },
+        "execution_mode": "single_process_serial",
+        "repeats": 3
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seed": 42
+      },
+      "run_date": "2026-12-08",
+      "run_window": "2026-12-08T08:04:26+08:00 – 2026-12-08T09:26:25+08:00",
+      "dataset_tag": "holdout",
+      "dataset_detail": "splits/holdout_421.json (421 images: 79/112/105/70/55 >= 30 per cat, report-only latency; HTTP sub150 = 30/cat deterministic linspace; switch/memory uses 10 delivered banks)",
+      "status": "registered_e7_perf_benchmark",
+      "notes": "holdout_421(n=421x3): center224 fn_e2e均值380.68ms/P95 451.09ms、predict均值359.65ms；four_window_agg2 fn_e2e均值1473.61ms/P95 1798.52ms、predict均值1446.36ms（FAISS检索占70.8%/74.4%，四窗聚合仅0.87ms）。模式倍数：预测段4.022x [4.012,4.094]、函数端到端3.878x [3.860,3.886]、真实HTTP服务端预测4.070x、真实HTTP端到端(n=150) 2.832x [2.829,2.842]（HTTP均值693.46/1965.27ms，P95 837.86/2139.83ms，相对函数端到端+318.55/+507.37ms，900次请求分数max_abs_diff=0.0）。冷加载bank+FAISS 151.8-228.4ms，10库全驻留总装载4411.6ms、峰值VmHWM 2207.6MiB（占14.902GiB内存14.47%）。47/47冻结资产+4/4 app守卫零改动。"
+    },
+    {
+      "result_id": "e7_perf_rebench_dev182_crosscheck",
+      "experiment_stage": "exp12 E7 / P-D (交付库 M0' 与 Bc(4)' dev_182 交叉核对集分段耗时重测)",
+      "paper_ref": [
+        "表5.5 (dev_182 交叉核对)"
+      ],
+      "result_files": [
+        "experiments/exp12_e7_perf/dev182_segmented_raw.csv",
+        "experiments/exp12_e7_perf/dev182_segmented_meta.json",
+        "experiments/exp12_e7_perf/summary_stats.json",
+        "experiments/exp12_e7_perf/SUMMARY.md"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": [
+        "M0'",
+        "Bc(4)'"
+      ],
+      "bank_sha256": {
+        "M0'": {
+          "metal_nut": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7",
+          "screw": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+          "cable": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8",
+          "transistor": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988",
+          "grid": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a"
+        },
+        "Bc(4)'": {
+          "metal_nut": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+          "screw": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+          "cable": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+          "transistor": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+          "grid": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376"
+        }
+      },
+      "config": {
+        "mode": "dual_online_perf (center224 M0' vs four_window_agg2 Bc(4)')",
+        "agg_method": "patch_max (center224) + Agg-2 K=256 (four_window_agg2)",
+        "threshold_source": "app/system/reference_thresholds.json (SHA-256 2b4947b1f59ccebf1f45524316e37c13d747358ee84bcf4c1ac39a2ee18fd4ab)",
+        "backend": "onnx_cpu_fp32",
+        "cpu_model": "11th Gen Intel(R) Core(TM) i5-1155G7 @ 2.50GHz",
+        "cores": "4C/8T",
+        "mem_total_gib": 14.902,
+        "threads": {
+          "ort_intra_op": 4,
+          "ort_inter_op": 1,
+          "torch_num_threads": 4,
+          "faiss_omp_threads": 1
+        },
+        "execution_mode": "single_process_serial",
+        "repeats": 3
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seed": 42
+      },
+      "run_date": "2026-12-08",
+      "run_window": "2026-12-08T08:44:20+08:00 – 2026-12-08T09:01:59+08:00",
+      "dataset_tag": "dev",
+      "dataset_detail": "splits/dev_182.json (182 images: 36/48/45/30/23; grid n=23<30 P95 suppressed per statistical rule)",
+      "status": "registered_e7_perf_benchmark",
+      "notes": "dev_182(n=182x3)交叉核对：center224 fn_e2e均值385.94ms/P95 465.15ms、four_window_agg2 fn_e2e均值1485.00ms/P95 1818.45ms；预测段倍数3.981x [3.839,4.061]、函数端到端倍数3.848x [3.628,3.926]；10/10组合parity_diff=0.0，与holdout_421主测速集高度一致。"
+    },
+    {
+      "result_id": "e9_concurrency_2x_fourwindow_dev182",
+      "experiment_stage": "exp14 E9 / P-D (交付库四窗口模式 Bc(4)' 2并发 POST /api/detect 复测与健康检查验证)",
+      "paper_ref": [
+        "第5.3.3节 (服务并发稳定性与健康接口响应验证)"
+      ],
+      "result_files": [
+        "experiments/exp14_e9_concurrency/per_request_records.csv",
+        "experiments/exp14_e9_concurrency/per_round_health.csv",
+        "experiments/exp14_e9_concurrency/summary.json",
+        "experiments/exp14_e9_concurrency/server.log",
+        "experiments/exp14_e9_concurrency/frozen_assets_before.json",
+        "experiments/exp14_e9_concurrency/frozen_assets_after.json",
+        "experiments/exp14_e9_concurrency/SUMMARY.md"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": "Bc(4)'",
+      "bank_sha256": {
+        "metal_nut": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+        "screw": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+        "cable": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+        "transistor": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+        "grid": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376"
+      },
+      "config": {
+        "mode": "four_window_agg2",
+        "agg_method": "Agg-2 (K=256)",
+        "threshold_source": "app/system/reference_thresholds.json (SHA-256 2b4947b1f59ccebf1f45524316e37c13d747358ee84bcf4c1ac39a2ee18fd4ab)",
+        "backend": "onnx_cpu_fp32",
+        "concurrency_level": 2,
+        "groups": [
+          "same_cat_grid",
+          "same_cat_metal_nut",
+          "same_cat_screw",
+          "cross_cat_grid_screw"
+        ],
+        "categories_tested": [
+          "grid",
+          "metal_nut",
+          "screw"
+        ],
+        "repeats_per_group": 3,
+        "health_endpoint": "GET /api/health",
+        "detect_endpoint": "POST /api/detect",
+        "server_executor": "ThreadPoolExecutor(max_workers=1) for /api/detect; AnyIO default threadpool for sync /api/health"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seed": 42
+      },
+      "run_date": "2026-12-08",
+      "run_window": "2026-12-08T09:47:25+08:00 – 2026-12-08T09:48:41+08:00",
+      "dataset_tag": "dev",
+      "dataset_detail": "splits/dev_182.json (6 images across 3 categories: grid, metal_nut, screw; 1 normal + 1 anomaly each; holdout_421 not touched)",
+      "status": "registered_e9_concurrency_verification",
+      "notes": "2并发实测（4组x3轮=12轮，24次POST /api/detect）：24/24返回HTTP 200，零超时零报错；与单请求HTTP基线及exp10逐图分数max_abs_diff=0.0，判定标签与bank_sha256 24/24一致。受单线程推理队列约束，先完成请求HTTP均值1984.6ms（1713.0–2453.7ms），排队等待请求均值4007.5ms（3423.4–4627.6ms），跨类切库额外增加约260–310ms。26/26次GET /api/health（含12次双请求在途探测5.05–14.30ms与12次轮后探测4.49–34.46ms）均返回200与正常体；server.log 72行零ERROR/WARNING/Traceback，SQLite WAL落库37/37条，峰值VmHWM 2466.30MiB。47/47冻结资产+4/4 app守卫零改动。仅报2并发实测结论，不推断更高并发度。"
+    },
+    {
+      "result_id": "e10_regression_acceptance_dev182",
+      "experiment_stage": "exp15 E10 / P-D (回归验收：48项自动测试、五类×两模式真实HTTP、无头浏览器三步流程、重启历史回查与API/SIGKILL故障注入)",
+      "paper_ref": [
+        "第5.3节 (系统功能回归、Web端到端交互、持久化与异常输入防护验收)"
+      ],
+      "result_files": [
+        "experiments/exp15_e10_regression/pytest_output.txt",
+        "experiments/exp15_e10_regression/pytest_summary.json",
+        "experiments/exp15_e10_regression/per_request_http_matrix.csv",
+        "experiments/exp15_e10_regression/health_checks.csv",
+        "experiments/exp15_e10_regression/browser_flow_result.json",
+        "experiments/exp15_e10_regression/browser_exported_history.csv",
+        "experiments/exp15_e10_regression/browser_step1_single_fourwindow.png",
+        "experiments/exp15_e10_regression/browser_step2_batch_queue.png",
+        "experiments/exp15_e10_regression/browser_step3_history_csv.png",
+        "experiments/exp15_e10_regression/history_restart_and_faults.json",
+        "experiments/exp15_e10_regression/summary.json",
+        "experiments/exp15_e10_regression/server_run1.log",
+        "experiments/exp15_e10_regression/server_run2.log",
+        "experiments/exp15_e10_regression/server_run3.log",
+        "experiments/exp15_e10_regression/frozen_assets_before.json",
+        "experiments/exp15_e10_regression/frozen_assets_after.json",
+        "experiments/exp15_e10_regression/SUMMARY.md"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": [
+        "M0'",
+        "Bc(4)'"
+      ],
+      "bank_sha256": {
+        "M0'": {
+          "metal_nut": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7",
+          "screw": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+          "cable": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8",
+          "transistor": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988",
+          "grid": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a"
+        },
+        "Bc(4)'": {
+          "metal_nut": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+          "screw": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+          "cable": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+          "transistor": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+          "grid": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376"
+        }
+      },
+      "config": {
+        "mode": "dual_online_regression (center224 M0' + four_window_agg2 Bc(4)')",
+        "agg_method": "patch_max (center224) + Agg-2 K=256 (four_window_agg2)",
+        "threshold_source": "app/system/reference_thresholds.json (SHA-256 2b4947b1f59ccebf1f45524316e37c13d747358ee84bcf4c1ac39a2ee18fd4ab; API label 'dev_p95', calibrated on 20% held-out train/good n=249 seed=42)",
+        "backend": "onnx_cpu_fp32",
+        "pytest_command": ".venv-cpu/bin/python -m pytest app/tests/ -v",
+        "browser_driver": "Playwright via uv + /usr/bin/google-chrome (158.0.8127.88, headless=True)",
+        "fault_injection_scope": "API-layer invalid inputs (5 cases) + hard SIGKILL server restart on isolated /tmp PATCHCORE_DATA_DIR"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seed": 42
+      },
+      "run_date": "2026-12-08",
+      "run_window": "2026-12-08T10:06:01+08:00 – 2026-12-08T10:10:19+08:00",
+      "dataset_tag": "dev",
+      "dataset_detail": "splits/dev_182.json (11 unique dev_182 images across all 5 categories: 1 normal + 1 anomaly per category for HTTP matrix + metal_nut test/color/004.png for browser 3-image batch queue; holdout_421 not touched)",
+      "status": "registered_e10_regression_acceptance",
+      "notes": "回归验收全量实测通过：(1) 48/48 pytest 全部通过（12.93s，墙钟13.966s，3条Pillow弃用告警）；(2) 五类×两模式共20次真实 POST /api/detect 全部返回200，分数与exp10逐图CSV max_abs_diff=0.0，bank_sha256/protocol/threshold_source/t_p95 20/20一致；(3) 无头Chrome+Playwright实测四窗口单图检测（grid bent/002 diff=0.0）、3图批量队列降序展示（metal_nut max_abs_diff=0.0）、历史页与CSV导出（24/24行与界面0差异；仅存在1条无害/favicon.ico 404）；(4) 优雅重启前后GET /api/history均为24条且全字段及四类结果图200 PNG一致；(5) 5项API非法输入均返回预期422/415且随后正常检测200(diff=0.0)与健康接口200，SIGKILL强杀重启后25/25条历史零丢失并恢复正常检测(终态26条)；12/12健康探测200，三段服务日志零ERROR/5xx，AC全程在线(1)，47/47冻结资产+7/7 app/前端守卫零改动。"
+    },
+    {
+      "result_id": "e5_external10_hypothesis_registration",
+      "record_type": "hypothesis_registration",
+      "experiment_stage": "exp16 E5 / P-D (外部10类验证——预注册假设冻结，严格先于数据下载与建库)",
+      "paper_ref": [
+        "第5.4节 (外部10类未见类别泛化验证——预注册假设)"
+      ],
+      "result_files": [
+        "experiments/exp16_e5_external/HYPOTHESIS.md",
+        "experiments/exp16_e5_external/frozen_assets_before.json"
+      ],
+      "hypothesis_file_sha256": "0f2a0081e963fed22dfd040b7c18726ac482a0e7f28af92ab435aee27e59cce2",
+      "registered_at": "2026-12-08T10:29:23+08:00",
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": null,
+      "bank_sha256": null,
+      "config": {
+        "target_external_categories": [
+          "bottle",
+          "capsule",
+          "carpet",
+          "hazelnut",
+          "leather",
+          "pill",
+          "tile",
+          "toothbrush",
+          "wood",
+          "zipper"
+        ],
+        "split_policy": "train_good_holdout_80_20 (random.Random(42).shuffle on sorted filenames)",
+        "bank_pair": "M0' (center224, coreset_ratio=0.125) vs Bc(4)' (four_window, coreset_ratio=0.03125)",
+        "agg_method": "Agg-2 (K=256) primary, Agg-0 diagnostic",
+        "bootstrap": {
+          "method": "stratified_paired_image_level_bootstrap",
+          "n_boot": 2000,
+          "base_seed": 20461207,
+          "per_category_seed_formula": "base_seed + cat_idx * 1009",
+          "ci_level": 0.95
+        },
+        "hypotheses_summary": {
+          "H1": "未见10类图像级AUROC中心与四窗口统计持平（覆盖补全而非普遍提升排序）。PASS标准：(a) >=7/10类Δ_AUROC 95% CI覆盖0（显著非零<=3类），且(b) 宏平均Δ_AUROC 95% CI覆盖0或|Δ_AUROC_macro|<0.0100。",
+          "H2": "全图域Full256-PRO@0.30四窗口宏平均>中心且逐类获益与256x256域边带缺陷像素占比正相关；中心域Ctr224-PRO@0.30四窗口宏平均<=中心。PASS标准：(a) Δ_Full256_macro>0.0，且(b) Δ_Full256_PRO与pooled_border_pixel_ratio的Spearman ρ>0.30，且(c) Δ_Ctr224_macro<=0.0。",
+          "H3": "按已知5类同规则（Full256-PRO显著获益CI_lo>0且Ctr224-PRO无显著损失CI_hi>=0才推荐四窗口，否则默认中心），预期10新类中仅少数类（0–3类）推荐四窗口。PASS标准：0 <= n_rec_fw <= 3；FAIL标准：n_rec_fw >= 4。"
+        }
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seed": 42,
+        "bootstrap_base_seed": 20461207
+      },
+      "run_date": "2026-12-08",
+      "dataset_tag": "external",
+      "dataset_detail": "Pre-registration before downloading 10 unseen MVTec AD categories (bottle, capsule, carpet, hazelnut, leather, pill, tile, toothbrush, wood, zipper); holdout_421 untouched",
+      "status": "hypothesis_registered_before_experiment",
+      "notes": "E5外部10类验证预注册假设冻结登记（HYPOTHESIS.md SHA-256=0f2a0081e963fed22dfd040b7c18726ac482a0e7f28af92ab435aee27e59cce2）。此时datasets-mvtec/尚仅含原有5类，10个外部类尚未下载、划分或建库；47个冻结资产+7个app守卫已完成动手前快照。"
+    },
+    {
+      "result_id": "e5_external10_validation_results",
+      "experiment_stage": "exp16 E5 / P-D (外部10类未见类别验证：下载、seed=42留出划分、离线双库构建、阈值标定、完整test集一次性只读评测与预注册假设判定)",
+      "paper_ref": [
+        "第5.4节 (外部10类未见类别泛化验证与预注册假设对照)"
+      ],
+      "result_files": [
+        "experiments/exp16_e5_external/HYPOTHESIS.md",
+        "experiments/exp16_e5_external/download_manifest.json",
+        "experiments/exp16_e5_external/split_lists_seed42.json",
+        "experiments/exp16_e5_external/build_summary.json",
+        "experiments/exp16_e5_external/calibration_summary.json",
+        "experiments/exp16_e5_external/calibration_per_image_scores.csv",
+        "experiments/exp16_e5_external/calibration_bottle.json",
+        "experiments/exp16_e5_external/calibration_capsule.json",
+        "experiments/exp16_e5_external/calibration_carpet.json",
+        "experiments/exp16_e5_external/calibration_hazelnut.json",
+        "experiments/exp16_e5_external/calibration_leather.json",
+        "experiments/exp16_e5_external/calibration_pill.json",
+        "experiments/exp16_e5_external/calibration_tile.json",
+        "experiments/exp16_e5_external/calibration_toothbrush.json",
+        "experiments/exp16_e5_external/calibration_wood.json",
+        "experiments/exp16_e5_external/calibration_zipper.json",
+        "experiments/exp16_e5_external/calibration_scores_bottle.csv",
+        "experiments/exp16_e5_external/calibration_scores_capsule.csv",
+        "experiments/exp16_e5_external/calibration_scores_carpet.csv",
+        "experiments/exp16_e5_external/calibration_scores_hazelnut.csv",
+        "experiments/exp16_e5_external/calibration_scores_leather.csv",
+        "experiments/exp16_e5_external/calibration_scores_pill.csv",
+        "experiments/exp16_e5_external/calibration_scores_tile.csv",
+        "experiments/exp16_e5_external/calibration_scores_toothbrush.csv",
+        "experiments/exp16_e5_external/calibration_scores_wood.csv",
+        "experiments/exp16_e5_external/calibration_scores_zipper.csv",
+        "experiments/exp16_e5_external/per_image_scores_bottle.csv",
+        "experiments/exp16_e5_external/per_image_scores_capsule.csv",
+        "experiments/exp16_e5_external/per_image_scores_carpet.csv",
+        "experiments/exp16_e5_external/per_image_scores_hazelnut.csv",
+        "experiments/exp16_e5_external/per_image_scores_leather.csv",
+        "experiments/exp16_e5_external/per_image_scores_pill.csv",
+        "experiments/exp16_e5_external/per_image_scores_tile.csv",
+        "experiments/exp16_e5_external/per_image_scores_toothbrush.csv",
+        "experiments/exp16_e5_external/per_image_scores_wood.csv",
+        "experiments/exp16_e5_external/per_image_scores_zipper.csv",
+        "experiments/exp16_e5_external/summary.json",
+        "experiments/exp16_e5_external/frozen_assets_before.json",
+        "experiments/exp16_e5_external/frozen_assets_after.json",
+        "experiments/exp16_e5_external/SUMMARY.md"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": [
+        "M0'_external10_seed42",
+        "Bc(4)'_external10_seed42"
+      ],
+      "bank_sha256": {
+        "M0'_external10_seed42": {
+          "bottle": "134c2b57432129cb98939a8ea8f7ecba9b983cd2e359ff7527d9c94fa347ec0a",
+          "capsule": "42b164185fd1923fd1621412c59b985dc195348dca2ccf420528b2bf91833b14",
+          "carpet": "0ad44d18159ecb7776166cd32e5e4a2eb7d40b86df18ea6fcd538cb58e18c680",
+          "hazelnut": "215397bfe4a549f4d81bf5cd89d021a10b77e6dace59a55bbc779dea0086df3f",
+          "leather": "6901a135da1f9dd27876c368fcf3a50b8df8184da185f837402f2121968b7e9b",
+          "pill": "6deba66118a22697fb72c852659f0a1f179bacc6fc5aff4b89b86645cd165959",
+          "tile": "7e6c469070d4d4e595f4546d150ba3dc52491f0c95f03f4b2e84b163761a1d3e",
+          "toothbrush": "0cc94504c6543e517ec509e28dd986f5c9b535e1cc52b426e1d2513eeebfb002",
+          "wood": "5c6b2c5bbd7ce9e9091bfb1770cbdab997549317cd9df0c2444630e11a2d1816",
+          "zipper": "e00d48f4de4f9c389e8724607fa0039090a08dd1f794464b2d150d767083ada8"
+        },
+        "Bc(4)'_external10_seed42": {
+          "bottle": "0d26408c82fc3a0490f4d736019c24d0d4f74591b882dfe26b5b12b74a5578f0",
+          "capsule": "3df221318ccca0964cd3acfa992223b8f2d59c9184e2abf9fb23e15db433dba1",
+          "carpet": "f84a4878aae6718d8764400631cec5ef38faeb1cbd7978be302fedd983903eab",
+          "hazelnut": "50086fe0c47dfc1568aa1ad15694baf727eab4795bf3c105e59f7e3aa9c2c399",
+          "leather": "e63a5e7f3fd2a05ddc5e39f7024fc8ffcf511b01ef764ae68fa967d2832f3745",
+          "pill": "ea3c2e4a3c5a144e4b0a24d763604c4335c8d6f350b159f34fb734206c7afdae",
+          "tile": "924de39cd0047b2d5040315395189b8de2d8a96730806203d045772d8c20164e",
+          "toothbrush": "2ae80165823790d4d3961e0ea1bc9f9c72921d202727990e1f97e1c814305da7",
+          "wood": "3ba106cb0aeca4bcec66dbccb95006e31b65f31cf5a62b922d4a53b9950c4dc9",
+          "zipper": "4c698c8cc4e215ea5b81f879383f52488689d4b97fad8011a0da9eba8a2073d6"
+        }
+      },
+      "config": {
+        "mode": "offline_dual_external10 (M0' center224 ratio=0.125 vs Bc(4)' four_window ratio=0.03125)",
+        "agg_method": "Agg-2 (K=256) primary, Agg-0 diagnostic",
+        "threshold_source": "20% held-out train/good per category (seed=42, total n=480, t_p95/t_max; manual quantile spot-check on bottle abs_diff=0.0)",
+        "backend": "onnx_cpu_fp32 (wide_resnet50_2_legacy_bn_l2l3.onnx)",
+        "external_categories": [
+          "bottle",
+          "capsule",
+          "carpet",
+          "hazelnut",
+          "leather",
+          "pill",
+          "tile",
+          "toothbrush",
+          "wood",
+          "zipper"
+        ],
+        "download_source": "Official MVTec AD per-category archives (https://mvtec-datasets.com/datasets/mvtec_anomaly_detection/<cat>.tar.xz); 10/10 match official counts",
+        "bootstrap": {
+          "method": "stratified_paired_image_level_bootstrap",
+          "n_boot": 2000,
+          "base_seed": 20461207,
+          "per_category_seed_formula": "base_seed + cat_idx * 1009",
+          "ci_level": 0.95,
+          "ci_method": "percentile_2.5_97.5",
+          "max_pro_grid_error_across_10": 2.0329814239827826e-05
+        },
+        "hypothesis_registration_id": "e5_external10_hypothesis_registration",
+        "hypothesis_verdicts": {
+          "H1": "PASS",
+          "H2": "FAIL",
+          "H3": "FAIL"
+        },
+        "test_set_governance": "10个新类完整test集（265正常+857异常=1,122张）仅作一次性报告用外部评测集，未用于任何选库或调参；原5类保留集splits/holdout_421.json全程未读取、未登记访问日志。"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "split_seed": 42,
+        "bootstrap_base_seed": 20461207
+      },
+      "run_date": "2026-12-08",
+      "run_window": "2026-12-08T10:29:23+08:00 – 2026-12-08T12:49:02+08:00",
+      "dataset_tag": "external",
+      "dataset_detail": "MVTec AD 10 unseen categories (bottle, capsule, carpet, hazelnut, leather, pill, tile, toothbrush, wood, zipper): train/good=2,388 (1,908 build / 480 calib, seed=42); full test=1,122 (265 good + 857 anomaly, report-only evaluation sets); holdout_421 untouched",
+      "status": "registered_e5_external10_validation",
+      "notes": "外部10类验证完成（报告用评测集仅读一次，AC全程在线1，47/47冻结资产+7/7 app守卫+5/5已有数据集+holdout_421零改动）。10类宏平均：图像AUROC M0' 0.9894 vs Bc(4)' Agg-2 0.9845（Agg-0 0.9824，Δ=-0.0049 [-0.0167,+0.0036]，9/10类CI覆零，仅carpet显著略降-0.0084，极小样本类toothbrush点估计-0.0778）；FPR@TPR=1.0 0.3159→0.2259；t_p95迁移 M0' TPR=0.9705/FPR=0.2260/F1=0.9506 vs Bc(4)' TPR=0.9846/FPR=0.2825/F1=0.9495；全图域Full256-PRO@0.30 0.9199→0.9438（Δ=+0.0239 [+0.0187,+0.0295]），与256x256域边带占比（宏均3.21%）强正相关（Spearman ρ=+0.7455 p=0.0133，Pearson r=+0.8826 p=0.00072）；中心域Ctr224-PRO@0.30反预期显著提升 0.9240→0.9336（Δ=+0.0096 [+0.0046,+0.0158]，0/10类显著损失，tile/wood/zipper/pill显著获益）。预注册假设判定：H1=PASS，H2=FAIL（H2a/H2b通过、H2c因纹理/满幅类中心域正向增益不通过），H3=FAIL（主规则7/10外部观察性推荐四窗口，附加Δ>=0.01门槛仍4/10）。结论：四窗口'覆盖补全'定性在10新类得到复现，但'仅少数类推荐四窗口'的按类推荐口径不可直接升级为普适稀疏规律，全部逐类结论仅标外部观察。"
+    },
+    {
+      "result_id": "e6_fewshot_fair_ablation_dev182",
+      "experiment_stage": "exp17 E6 (PatchCore 少样本公平消融 4配置×3档×3种子=180组 + AnomalyDINO 无旋转 1/4-shot + B=2000 配对 Bootstrap，dev_182 中心模式 D1)",
+      "paper_ref": [
+        "第5.2节 (少样本公平消融与 AnomalyDINO 对比)"
+      ],
+      "result_files": [
+        "experiments/exp17_e6_fewshot/SUMMARY.md",
+        "experiments/exp17_e6_fewshot/e6_summary.json",
+        "experiments/exp17_e6_fewshot/assets_and_baseline_audit.json",
+        "experiments/exp17_e6_fewshot/baseline_parity_check.json",
+        "experiments/exp17_e6_fewshot/references/index.json",
+        "experiments/exp17_e6_fewshot/patchcore_dev_groups.csv",
+        "experiments/exp17_e6_fewshot/patchcore_dev_per_image.csv",
+        "experiments/exp17_e6_fewshot/patchcore_dev_summary.json",
+        "experiments/exp17_e6_fewshot/anomalydino_rot0_dev_groups.csv",
+        "experiments/exp17_e6_fewshot/anomalydino_rot0_dev_per_image.csv",
+        "experiments/exp17_e6_fewshot/anomalydino_rot8_cpu_repro_dev_groups.csv",
+        "experiments/exp17_e6_fewshot/anomalydino_rot8_cpu_repro_dev_per_image.csv",
+        "experiments/exp17_e6_fewshot/anomalydino_dev_summary.json",
+        "experiments/exp17_e6_fewshot/dev_paired_bootstrap.json",
+        "experiments/exp17_e6_fewshot/dev_config_selection.json",
+        "experiments/exp17_e6_fewshot/frozen_assets_before.json",
+        "experiments/exp17_e6_fewshot/frozen_assets_after.json"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": "ephemeral_fewshot_d1_banks_not_delivered",
+      "bank_sha256": null,
+      "config": {
+        "mode": "center224_d1_only (crop224-empty-gt-v4)",
+        "patchcore_configs": [
+          "c10_rot0",
+          "c100_rot0",
+          "c10_rot8",
+          "c100_rot8"
+        ],
+        "patchcore_shots": [
+          1,
+          4,
+          16
+        ],
+        "patchcore_bn_mode": "pure_imagenet_v1_frozen_eval (wide_resnet50_2-95faca4d.pth; 53 BN layers frozen, zero probe/extraction drift)",
+        "anomalydino_configs": [
+          "rot8_archived_verified",
+          "rot0_official_runner"
+        ],
+        "anomalydino_shots": [
+          1,
+          4
+        ],
+        "reference_rule": "few_shot_refs sorted slice (shared-fewshot-references-v1); 1⊂4⊂16 holds for seed=0 only, disjoint for seed=1/2",
+        "dev_selected_config": "c100_rot8",
+        "dev_selection_criterion": "5-class Image AUROC macro mean (3-seed mean) on dev_182",
+        "std_convention": "population pstdev (ddof=0) matching fewshot_summary.py",
+        "backend": "pytorch_cpu_fp32 + faiss_cpu_IndexFlatL2 (k=1)",
+        "bootstrap": {
+          "method": "stratified_paired_image_level_bootstrap",
+          "n_boot": 2000,
+          "base_seed": 20261207,
+          "per_category_seed_formula": "base_seed + 1009 * cat_idx",
+          "ci_level": 0.95
+        }
+      },
+      "seed": {
+        "reference_seeds": [
+          0,
+          1,
+          2
+        ],
+        "coreset_seed": 0,
+        "bootstrap_base_seed": 20261207
+      },
+      "run_date": "2026-12-08",
+      "run_window": "2026-12-08T13:34:12+08:00 – 2026-12-08T16:08:51+08:00",
+      "dataset_tag": "dev",
+      "dataset_detail": "splits/train_val_only_manifest.csv 5-class val split == splits/dev_182.json (182 images: 60 normal / 122 anomaly; unique empty-crop anomaly grid/test/glue/008.png)",
+      "status": "registered_e6_fewshot_ablation",
+      "notes": "30组PatchCore基线复现门禁PASS(max_abs_diff=2.366e-07<=1e-3, 53层BN零漂移)。dev_182 5类Image AUROC(3种子均值±pstdev)：1-shot c10_rot0 0.6912±0.0174 → c100_rot8 0.8156±0.0162 (DINO 8旋归档 0.9322±0.0068 / 无旋 0.8971±0.0206)；4-shot c10_rot0 0.7896±0.0087 → c100_rot8 0.9171±0.0089 (DINO 8旋归档 0.9452±0.0035 / 无旋 0.9290±0.0040)；16-shot c10_rot0 0.8859±0.0144 → c10_rot8 0.9488±0.0113 / c100_rot8 0.9430±0.0126。仅依dev 5类Image AUROC宏平均选定c100_rot8(三档均值0.8919居首，1/4-shot均第1)。47/47冻结资产+16/16 app/代码守卫零改动。"
+    },
+    {
+      "result_id": "e6_fewshot_fair_ablation_holdout421",
+      "experiment_stage": "exp17 E6 (基于 dev 选定配置 c100_rot8 与 AnomalyDINO 8旋/无旋在 holdout_421 一次性报告，中心模式 D1)",
+      "paper_ref": [
+        "第5.2节 (少样本公平消融保留集一次性验证)"
+      ],
+      "result_files": [
+        "experiments/exp17_e6_fewshot/SUMMARY.md",
+        "experiments/exp17_e6_fewshot/e6_summary.json",
+        "experiments/exp17_e6_fewshot/dev_config_selection.json",
+        "experiments/exp17_e6_fewshot/holdout_groups.csv",
+        "experiments/exp17_e6_fewshot/holdout_per_image.csv",
+        "experiments/exp17_e6_fewshot/holdout_summary.json",
+        "experiments/exp17_e6_fewshot/frozen_assets_before.json",
+        "experiments/exp17_e6_fewshot/frozen_assets_after.json"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": "ephemeral_fewshot_d1_banks_not_delivered",
+      "bank_sha256": null,
+      "config": {
+        "mode": "center224_d1_only (crop224-empty-gt-v4)",
+        "selected_patchcore_config": "c100_rot8 (coreset=100%, 8-way rotation; selected strictly on dev_182)",
+        "patchcore_shots": [
+          1,
+          4,
+          16
+        ],
+        "anomalydino_configs": [
+          "rot8",
+          "rot0"
+        ],
+        "anomalydino_shots": [
+          1,
+          4
+        ],
+        "std_convention": "population pstdev (ddof=0) matching fewshot_summary.py",
+        "backend": "pytorch_cpu_fp32 + faiss_cpu_IndexFlatL2 (k=1)",
+        "bootstrap": {
+          "method": "stratified_paired_image_level_bootstrap",
+          "n_boot": 2000,
+          "base_seed": 20361207,
+          "per_category_seed_formula": "base_seed + 1009 * cat_idx",
+          "ci_level": 0.95
+        }
+      },
+      "seed": {
+        "reference_seeds": [
+          0,
+          1,
+          2
+        ],
+        "coreset_seed": 0,
+        "bootstrap_base_seed": 20361207
+      },
+      "run_date": "2026-12-08",
+      "run_window": "2026-12-08T15:03:46+08:00 – 2026-12-08T16:05:45+08:00",
+      "dataset_tag": "holdout",
+      "dataset_detail": "splits/holdout_421.json (421 images: 142 normal / 279 anomaly; 0 empty-crop anomalies in D1; report-only)",
+      "status": "registered_e6_fewshot_holdout_report",
+      "notes": "holdout_421一次性报告(5类Image AUROC / AU-PRO@0.30，3种子均值±pstdev)：1-shot PC(c100_rot8) 0.7955±0.0238 / 0.7247±0.0064 vs DINO(8旋) 0.9365±0.0067 / 0.8476±0.0027 (ΔAUROC=-0.1410 [-0.1818,-0.1034], ΔPRO=-0.1229 [-0.1481,-0.0951]，1-shot仍显著弱于AnomalyDINO)；4-shot PC(c100_rot8) 0.8936±0.0140 / 0.8464±0.0042 vs DINO(8旋) 0.9556±0.0011 / 0.8673±0.0029 (ΔAUROC=-0.0620 [-0.0924,-0.0340]仍显著落后，但像素AU-PRO追平 ΔPRO=-0.0210 [-0.0424,+0.0018]，4类+0.0045 [-0.0172,+0.0265])；16-shot PC(c100_rot8) 0.9421±0.0098 / 0.8917±0.0105 相对4-shot DINO(8旋)图像AUROC持平(-0.0135 [-0.0338,+0.0062])且像素AU-PRO显著反超(+0.0243 [+0.0044,+0.0454])；DINO无旋1/4-shot为0.8947/0.9194(8旋增益+0.0418/+0.0361显著为正)。47/47冻结资产+16/16守卫零改动。"
+    },
+    {
+      "result_id": "exp18_supplement_s1_s5",
+      "experiment_stage": "exp18 S1-S5 (校准迁移诊断、E5 效应量总表、外部 10 类随机 vs 分块留出对照、15 类全 test 宏平均对照与 E7 阶段定义精确可加修正)",
+      "paper_ref": [
+        "第5.3.3节 (E7 阶段定义精确可加修正与 HTTP 拆解)",
+        "第5.4节 (S1 校准迁移诊断、S2 E5 效应量总表、S3 分块留出敏感性、S4 15 类全 test 宏平均与原论文对照)"
+      ],
+      "result_files": [
+        "experiments/exp18_supplement/SUMMARY.md",
+        "experiments/exp18_supplement/s1_calibration_diagnostics.csv",
+        "experiments/exp18_supplement/s1_calibration_diagnostics.json",
+        "experiments/exp18_supplement/s2_e5_effect_size_table.csv",
+        "experiments/exp18_supplement/s2_e5_effect_size_table.md",
+        "experiments/exp18_supplement/s2_e5_effect_size_table.json",
+        "experiments/exp18_supplement/s3_random_vs_block_comparison.csv",
+        "experiments/exp18_supplement/s3_random_vs_block_summary.json",
+        "experiments/exp18_supplement/s3_block/split_lists_block_tail20.json",
+        "experiments/exp18_supplement/s3_block/build_summary.json",
+        "experiments/exp18_supplement/s3_block/calibration_summary.json",
+        "experiments/exp18_supplement/s3_block/calibration_per_image_scores.csv",
+        "experiments/exp18_supplement/s4_15class_macro_auroc.csv",
+        "experiments/exp18_supplement/s4_15class_macro_auroc.json",
+        "experiments/exp18_supplement/s5_e7_stage_redefinition.md",
+        "experiments/exp18_supplement/s5_e7_stage_redefinition.json",
+        "experiments/exp18_supplement/s5_e7_stage_redefinition_sub150.csv",
+        "experiments/exp18_supplement/s5_e7_stage_redefinition_holdout421.csv",
+        "experiments/exp18_supplement/frozen_assets_before.json",
+        "experiments/exp18_supplement/frozen_assets_after.json",
+        "experiments/exp18_supplement/s3_block/test_scores_bottle.csv",
+        "experiments/exp18_supplement/s3_block/test_scores_capsule.csv",
+        "experiments/exp18_supplement/s3_block/test_scores_carpet.csv",
+        "experiments/exp18_supplement/s3_block/test_scores_hazelnut.csv",
+        "experiments/exp18_supplement/s3_block/test_scores_leather.csv",
+        "experiments/exp18_supplement/s3_block/test_scores_pill.csv",
+        "experiments/exp18_supplement/s3_block/test_scores_tile.csv",
+        "experiments/exp18_supplement/s3_block/test_scores_toothbrush.csv",
+        "experiments/exp18_supplement/s3_block/test_scores_wood.csv",
+        "experiments/exp18_supplement/s3_block/test_scores_zipper.csv"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": [
+        "M0' (delivered, read-only)",
+        "Bc(4)' (delivered, read-only)",
+        "M0'_external10_seed42 (E5, read-only)",
+        "Bc(4)'_external10_seed42 (E5, read-only)",
+        "M0'_external10_block_tail20 (S3 offline study, non-delivered)",
+        "Bc(4)'_external10_block_tail20 (S3 offline study, non-delivered)"
+      ],
+      "bank_sha256": {
+        "M0'_external10_block_tail20": {
+          "bottle": "563edbadcf1141729b59db08e6209732cbd2f9732c4c85c4b1d6fc0dc0eb3ee2",
+          "capsule": "7250e589e9b0eca9ad37f21e859f62bc13deed52c34877bb67380530fe77ac66",
+          "carpet": "5db1c3158c270d047e1cbf350b2be188e6d32b958ac092f51bf06cd30354e3fa",
+          "hazelnut": "bb74837f6dd9acbf9454e3b502d7d4bc7c6030330fc2d3b1a6b808452cc8f64e",
+          "leather": "ae93f0311ad0516d5d0060f66b7d1bded4e4c2d947d5f05c1489a7e769a69245",
+          "pill": "db9f387d0bad5963426ae59bab2b5bcfa7b18543ed2385aa58fb9a9f88715bd2",
+          "tile": "4e77e353523e8e6f6ce554daf77d691eac0a75327fd7e63367d9cd18b59208af",
+          "toothbrush": "2b831eebefb036aa953551ca6e4206c38d70209e651f813253a45c4643b56e4d",
+          "wood": "24d41cf92e7427666ba0a9f9a8c513aad2291ce42535b31dd6e7c3b705746c9a",
+          "zipper": "cc5fa731bfd783751657aae2d36d2f40ef1c88bbd5f8d3e24fbb19b861ee48ef"
+        },
+        "Bc(4)'_external10_block_tail20": {
+          "bottle": "0c4ec90e19c8f1e03151d20bded9a20e828c550ef67ddb8d34d9ba6b464dbadb",
+          "capsule": "fd5e97c861ea67001b7e9d7b0923105aed3235bf9caac2e487b3e1e65dbb203a",
+          "carpet": "dff30eebb4bbb7640521ba7366f58ac930a975e84023298dafb1447e517b8856",
+          "hazelnut": "961a445a15f9c65bc85157faa71ad8cc9a854df93a579c871db375cd83e46047",
+          "leather": "5f3ae2db813a18f87d3f1efc0bc3ceb822fbf1e547d4cbe3402a79ee057664bc",
+          "pill": "9c5f19dc51d9e74e22ebb34d8f55eb7b1737648ef83c316889f133cad8af4243",
+          "tile": "92d04bcde2cd2f13585930688b10546fc7d3f0cac0a281f026e93d3236e0fc31",
+          "toothbrush": "08088707c3f12d0e1311f2f671235e565a1566bdabf61a0938599f4c439e93b9",
+          "wood": "1bc1350cb27a3450b8f4ca647526255bcd3fe2a9f25eb94bb997f8b7d3d991a0",
+          "zipper": "e61bd8351500e38144a51c4833edfc5edeaa7bf5d15b4a50516a636a6bd15856"
+        }
+      },
+      "config": {
+        "scope": "report_only_analysis_and_calibration_diagnostics (zero modification to delivered banks, thresholds, app code, or thesis DOCX)",
+        "s1_calibration": {
+          "quantiles": [
+            "p50",
+            "p90",
+            "p95",
+            "p99"
+          ],
+          "nominal_fpr": {
+            "t_p95": 0.05,
+            "t_p99": 0.01
+          },
+          "bootstrap_B": 2000,
+          "seed_5": "20561208 + cat_idx * 1009",
+          "seed_10": "20661208 + cat_idx * 1009"
+        },
+        "s2_e5_effect_table": {
+          "bootstrap_B": 2000,
+          "seed_formula": "20461207 + cat_idx * 1009",
+          "primary_rule_fw_count": 7,
+          "effect_ge_001_fw_count": 4
+        },
+        "s3_random_vs_block": {
+          "block_definition": "sorted train/good/*.png first int(n*0.8) build / contiguous trailing 20% calib",
+          "bootstrap_B": 2000,
+          "seed_formula": "20461207 + cat_idx * 1009",
+          "report_only": true
+        },
+        "s4_15class_macro": {
+          "total_test_images": 1725,
+          "delivered_5_source": "exp10 M0' (dev_182 + holdout_421 == test_full_603, 0 missing)",
+          "external_10_source": "exp16 M0' (1,122 full test, 0 missing)",
+          "paper_reference": "Roth et al. CVPR 2022 Table 1 & Supplemental Table S1"
+        },
+        "s5_e7_stage_redefinition": {
+          "paired_subset_n": "150 images x 3 repeats = 450 paired rows per mode",
+          "raw_identity_max_abs_err_ms": 0.0,
+          "display_2dec_max_rounding_err_ms": 0.01,
+          "frozen_primary_ratios": {
+            "http_e2e": "2.83x (2.832x 3-rep med / 2.834x sub150 mean)",
+            "predict_stage": "4.02x (4.022x holdout421 3-rep med)"
+          }
+        },
+        "deviations": "无偏离"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "s1_boot_base_5": 20561208,
+        "s1_boot_base_10": 20661208,
+        "s2_s3_boot_base": 20461207,
+        "s4_boot_base": 20761208
+      },
+      "run_date": "2026-12-08",
+      "run_window": "2026-12-08T16:34:05+08:00 – 2026-12-08T18:27:31+08:00",
+      "dataset_tag": "external",
+      "dataset_detail": "S1: 5-class calib(249)->holdout421 normal(142) & 10-class calib(480)->test normal(265); S2: E5 10-class test(1,122); S3: 10-class train/good block_tail20(1,908/480)->test(1,122); S4: 15-class full test(1,725 = 603+1,122); S5: exp12 raw CSVs (421/182/sub150). splits/holdout_421.json untouched (0 reads).",
+      "status": "registered_supplement_s1_s5",
+      "notes": "S1校准诊断：5类holdout421正常图t_p95实际FPR中心0.0821/四窗0.1296（0/5类KS显著，均KS 0.1947/0.1824）；外部10类t_p95实际FPR中心0.2260/四窗0.2825（leather/carpet/wood/zipper四类KS>=0.421显著漂移）。S2：E5逐类效应量总表补齐边带占比95% CI（AUROC CI复核diff=0.0），主规则7/10、附加Δ>=0.01门槛4/10。S3：外部10类随机vs末段20%分块留出t_p95对照——中心FPR 0.2260→0.2456 (Δ=+0.0196 [-0.0142,+0.0509])、TPR 0.9705→0.9780；四窗FPR 0.2825→0.2695 (Δ=-0.0131 [-0.0480,+0.0191])、TPR 0.9846→0.9568。S4：15类全test(1,725张)中心M0'等权宏平均AUROC=0.9895 [0.9849,0.9933]（原论文Table S1 PC-10%算术均0.9893/公布0.990，PC-25% 0.9910/0.991）。S5：E7逐图8恒等式最大误差0.0，sub150配对算术均值加法表浮点误差<=6.82e-13ms（两位小数差<=0.01ms），显式拆出server_inference_uplift(+55.38/+242.02ms)与http_minus_server_inf(283.42/293.25ms)。47/47冻结资产+7/7 app守卫+5/5数据集+holdout_421零改动；无偏离。"
+    },
+    {
+      "result_id": "exp19_e8_robustness",
+      "experiment_stage": "E8 鲁棒性扩展 (交付库 M0'/Bc(4)' 5类 × 9种固定扰动 + 基线，dev_182 与 holdout_421 双模式报告)",
+      "paper_ref": [
+        "第5.3.4节 (鲁棒性扩展：由2类单模式观察扩展至5类9扰动双模式，支撑工程参数规范)"
+      ],
+      "result_files": [
+        "experiments/exp19_e8_robustness/SUMMARY.md",
+        "experiments/exp19_e8_robustness/e8_robustness_summary.json",
+        "experiments/exp19_e8_robustness/e8_macro_summary.csv",
+        "experiments/exp19_e8_robustness/e8_per_category_summary.csv",
+        "experiments/exp19_e8_robustness/parity_check_dev182.json",
+        "experiments/exp19_e8_robustness/perturbation_gen_dev_182.json",
+        "experiments/exp19_e8_robustness/perturbation_gen_holdout_421.json",
+        "experiments/exp19_e8_robustness/frozen_assets_before.json",
+        "experiments/exp19_e8_robustness/frozen_assets_after.json",
+        "experiments/exp19_e8_robustness/per_image_scores_baseline_dev182.csv",
+        "experiments/exp19_e8_robustness/per_image_scores_rot_p5_dev182.csv",
+        "experiments/exp19_e8_robustness/per_image_scores_rot_m5_dev182.csv",
+        "experiments/exp19_e8_robustness/per_image_scores_rot_p15_dev182.csv",
+        "experiments/exp19_e8_robustness/per_image_scores_rot_m15_dev182.csv",
+        "experiments/exp19_e8_robustness/per_image_scores_bright_p20_dev182.csv",
+        "experiments/exp19_e8_robustness/per_image_scores_bright_m20_dev182.csv",
+        "experiments/exp19_e8_robustness/per_image_scores_blur_dev182.csv",
+        "experiments/exp19_e8_robustness/per_image_scores_shift_p8_dev182.csv",
+        "experiments/exp19_e8_robustness/per_image_scores_shift_m8_dev182.csv",
+        "experiments/exp19_e8_robustness/per_image_scores_baseline_holdout421.csv",
+        "experiments/exp19_e8_robustness/per_image_scores_rot_p5_holdout421.csv",
+        "experiments/exp19_e8_robustness/per_image_scores_rot_m5_holdout421.csv",
+        "experiments/exp19_e8_robustness/per_image_scores_rot_p15_holdout421.csv",
+        "experiments/exp19_e8_robustness/per_image_scores_rot_m15_holdout421.csv",
+        "experiments/exp19_e8_robustness/per_image_scores_bright_p20_holdout421.csv",
+        "experiments/exp19_e8_robustness/per_image_scores_bright_m20_holdout421.csv",
+        "experiments/exp19_e8_robustness/per_image_scores_blur_holdout421.csv",
+        "experiments/exp19_e8_robustness/per_image_scores_shift_p8_holdout421.csv",
+        "experiments/exp19_e8_robustness/per_image_scores_shift_m8_holdout421.csv"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": [
+        "M0' (delivered, read-only)",
+        "Bc(4)' (delivered, read-only)"
+      ],
+      "bank_sha256": {
+        "M0'": {
+          "metal_nut": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7",
+          "screw": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+          "cable": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8",
+          "transistor": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988",
+          "grid": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a"
+        },
+        "Bc(4)'": {
+          "metal_nut": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+          "screw": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+          "cable": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+          "transistor": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+          "grid": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376"
+        }
+      },
+      "config": {
+        "scope": "report_only_robustness_evaluation (zero modification to delivered banks, thresholds, app code, datasets, splits, or thesis DOCX)",
+        "backend": "onnx_cpu_fp32_legacy_bn",
+        "protocol": "D1_256_to_224_center_and_four_window_Agg2_K256",
+        "perturbations": [
+          "rot_p5",
+          "rot_m5",
+          "rot_p15",
+          "rot_m15",
+          "bright_p20",
+          "bright_m20",
+          "blur",
+          "shift_p8",
+          "shift_m8"
+        ],
+        "rotation_fill": "cv2.INTER_LINEAR (image) / cv2.INTER_NEAREST (mask) + cv2.BORDER_REPLICATE",
+        "shift_fill": "dx=dy=+-8px native resolution, cv2.INTER_LINEAR / cv2.INTER_NEAREST + cv2.BORDER_REPLICATE",
+        "brightness": "x1.2 / x0.8 round+clip [0,255], mask unchanged",
+        "blur": "cv2.GaussianBlur (5x5, sigma=1.0, BORDER_DEFAULT), mask unchanged",
+        "bootstrap_B": 2000,
+        "bootstrap_seed_formula": "20461207 + cat_idx * 1009",
+        "parity_vs_exp10_max_abs_diff": 0.0,
+        "deviations": "无偏离"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "boot_base_seed": 20461207,
+        "boot_cat_stride": 1009
+      },
+      "run_date": "2026-12-08",
+      "run_window": "2026-12-08T18:48:15+08:00 – 2026-12-08T20:25:08+08:00",
+      "dataset_tag": "dev_182+holdout_421",
+      "dataset_detail": "5 MVTec categories (metal_nut, screw, cable, transistor, grid) x 10 conditions (baseline + 9 fixed perturbations) on dev_182 (182 imgs) & holdout_421 (421 imgs, report-only, logged in holdout_access_log.jsonl). Perturbed PNGs stored strictly under experiments/exp19_e8_robustness/perturbed/.",
+      "status": "registered_e8_robustness",
+      "notes": "holdout_421宏平均AUROC：基线C=0.9898/FW=0.9928；非旋转5项高度稳健且双模式敏感度一致(|DiD|<=0.0017)：blur C=0.9891/FW=0.9923、bright+20% 0.9926/0.9954、bright-20% 0.9855/0.9886、shift+8px 0.9895/0.9926、shift-8px 0.9840/0.9887。旋转下四窗口显著比中心更脆弱：rot+5° C=0.9861 vs FW=0.9047(DiD=-0.0844)、rot-5° 0.9905 vs 0.8908(DiD=-0.1027)、rot+15° 0.9261 vs 0.6772(DiD=-0.2519)、rot-15° 0.8928 vs 0.6916(DiD=-0.2042)，主因BORDER_REPLICATE旋转在画布四角引入边带拉伸伪影进入四窗口256x256评分域（grid在±5°即跌至0.6200/0.5633，而中心域Ctr224-PRO仍0.9442/0.9240），±15°叠加transistor定向目标姿态失配。47/47冻结资产+7/7 app守卫+5/5数据集+3/3划分零改动，holdout_access_log前缀字节一致(+1条真实登记)；无偏离。"
+    },
+    {
+      "result_id": "e12_nstar_criterion_registration",
+      "record_type": "criterion_registration",
+      "experiment_stage": "exp13 E12 / n* 判据冻结登记（完整参考改为交付配置，严格先于读取任何 E12 评测结果）",
+      "paper_ref": [
+        "第2.2节 (适用前提：每类至少约 n* 张正常图)",
+        "第5.2节 (样本量边界：AUROC 对参考张数曲线)"
+      ],
+      "result_files": [
+        "experiments/exp13_scaling_curve/nstar_criterion.md"
+      ],
+      "registered_at": "2026-12-08T21:17:42+08:00",
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": null,
+      "bank_sha256": null,
+      "config": {
+        "criterion": "n* = 使 dev_182 宏平均 Image AUROC 不低于完整参考结果 99%（等价差距 < 0.01）的最小每类参考张数；读法取交付线（均值）首次不低于 0.9796 的最小张数",
+        "full_reference": "交付配置（80% 库、10% coreset 等效、无增强）",
+        "dev_reference_auroc": 0.9895,
+        "dev_threshold": 0.9796,
+        "holdout_reference_auroc": 0.9898,
+        "holdout_threshold": 0.9799,
+        "previous_criterion": "完整参考指 100% 档（1241 张）结果",
+        "change_reason": "100% 档超出交付配置（用了留出的标定图，不可交付），终点不会是 0.9898；n* 须与交付系统对上",
+        "registered_before_any_e12_results": true
+      }
+    },
+    {
+      "result_id": "exp13_e12_scaling_curve",
+      "experiment_stage": "E12 数据量缩放曲线 (20%/40%/60%/80%/100% 严格嵌套 × M0'/Bc(4)' 双模式 50 套库，dev_182 与 holdout_421 评测与断点续跑)",
+      "paper_ref": [
+        "第2.2节 (适用前提：每类至少约 n* 张正常图)",
+        "第5.2节 (样本量边界：AUROC 对参考张数曲线)"
+      ],
+      "result_files": [
+        "experiments/exp13_scaling_curve/SUMMARY.md",
+        "experiments/exp13_scaling_curve/e12_scaling_summary.json",
+        "experiments/exp13_scaling_curve/e12_macro_summary.csv",
+        "experiments/exp13_scaling_curve/e12_per_category_summary.csv",
+        "experiments/exp13_scaling_curve/build_summary.json",
+        "experiments/exp13_scaling_curve/split_lists_nested.json",
+        "experiments/exp13_scaling_curve/nstar_criterion.md",
+        "experiments/exp13_scaling_curve/parity_check_tier80_dev182.json",
+        "experiments/exp13_scaling_curve/parity_check_tier80_holdout421.json",
+        "experiments/exp13_scaling_curve/frozen_assets_before.json",
+        "experiments/exp13_scaling_curve/frozen_assets_after.json",
+        "experiments/exp13_scaling_curve/per_image_scores_tier_20_dev182.csv",
+        "experiments/exp13_scaling_curve/per_image_scores_tier_40_dev182.csv",
+        "experiments/exp13_scaling_curve/per_image_scores_tier_60_dev182.csv",
+        "experiments/exp13_scaling_curve/per_image_scores_tier_80_dev182.csv",
+        "experiments/exp13_scaling_curve/per_image_scores_tier_100_dev182.csv",
+        "experiments/exp13_scaling_curve/per_image_scores_tier_20_holdout421.csv",
+        "experiments/exp13_scaling_curve/per_image_scores_tier_40_holdout421.csv",
+        "experiments/exp13_scaling_curve/per_image_scores_tier_60_holdout421.csv",
+        "experiments/exp13_scaling_curve/per_image_scores_tier_80_holdout421.csv",
+        "experiments/exp13_scaling_curve/per_image_scores_tier_100_holdout421.csv"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": [
+        "exp13_tier20_m0prime_bc4prime (non-delivered)",
+        "exp13_tier40_m0prime_bc4prime (non-delivered)",
+        "exp13_tier60_m0prime_bc4prime (non-delivered)",
+        "exp13_tier80_m0prime_bc4prime (gate80 10/10 bit-exact vs delivered M0'/Bc(4)')",
+        "exp13_tier100_m0prime_bc4prime (non-delivered, includes calib split)"
+      ],
+      "bank_sha256": {
+        "tier_20": {
+          "M0'": {
+            "metal_nut": "28fc0303b5b7b2e210b0dea406fb28659e9c3f1b9762540217ef9f5517491a67",
+            "screw": "b94908bcb082679a78cb4b47287205cec4d4f24021e8cee9d24883fcbea32d45",
+            "cable": "c3840456ab2b35bf542ca78ac4e952c93f65d8cd0be1ec990b6d593464d04d49",
+            "transistor": "2fb3f343eeddb390f79523de3420e77d9757b961ec80117df533a550c71b5f61",
+            "grid": "30a76512e719befc9d37214471eb48851b169e34ff95875a8891e7a934195ee7"
+          },
+          "Bc(4)'": {
+            "metal_nut": "d474e12bc7f725f28f69b48dc6ca30bb3f6c276014bc62545a4b1272aebf2254",
+            "screw": "41c48e18a45745b3999f19037f5d408aaa369d70f94d772d9f2b28c07cfc953b",
+            "cable": "9236ac757f68f9caa0d94316aa30e93376fe4648dbe2fe7315450a111a57d7e3",
+            "transistor": "15b28d80975d6013fab2fc5cfc64e2a036d830c872c488b98f88f192cd2ea439",
+            "grid": "39793f674aefe444bb1e5196a5c150532130e28fa075afbc4775f112bf5cc7ac"
+          }
+        },
+        "tier_40": {
+          "M0'": {
+            "metal_nut": "43b38e68f640cfc42f59abd5809159dfabb11790cc7bba55f6b99ba6e562ff37",
+            "screw": "475aaa1c2814662c45da2d5839c818a73abd3f61d9e6c689b2407f12189b0453",
+            "cable": "c3dadb254af102075250f57aefe0f3d1e7859987241f65110423ed3db57b8aed",
+            "transistor": "607e22911fe592a3e6c38cceb09a37caef863d93430316d942a95690c15e82c7",
+            "grid": "0dfbc0e12191f4097f8cd63e8caee87d765bfbd1893ea132c853c74b3911a9b4"
+          },
+          "Bc(4)'": {
+            "metal_nut": "39fb6a46674f7d6a63c8a5970bffb66f59be022b917b7c53a622ccf61a6a5e44",
+            "screw": "11a2f89e3e1d7cdafdd71216ae673f2966664479dda931f06867ba091b9503b9",
+            "cable": "1f683ad8da18d70dcdb8e4506f7af9adedf3777f9aa3de7b92ed79a7ee330087",
+            "transistor": "4c1c1940b5d39fc5e8fbdd61b360f5e7d2504d71f7b329769c453ac948050018",
+            "grid": "d288b45f4704bf237e8ff8be57b252fae7d4160b2c5ebf4322063d83e59365d0"
+          }
+        },
+        "tier_60": {
+          "M0'": {
+            "metal_nut": "7ca7df01e0e31f430dfcfc7573cc44eb2d5ec1d722066aae13362e3947bf6b39",
+            "screw": "e325033656e09ae9f6d8d9c0b60d5017705f52ddaa8e35f0f509a86a40f90fdf",
+            "cable": "6a8cbe5851468c0ff4065bc71761f714f7f6f63faf92231185cba4de0887ab80",
+            "transistor": "4fc76b78ff7ff69e9352ebbdd738551862a329d5c535e543333a4b51ec966c22",
+            "grid": "274589b3427c752ff5a7d0f4ec30b2912aab8fecffe6c8944d736c1dd142d4eb"
+          },
+          "Bc(4)'": {
+            "metal_nut": "dbd02c46a03a1ebaedb185fe3ec3c31656b3e639c85a69bf80af79c1fbe967be",
+            "screw": "f38b617dc8c1849313488ec4b4e08d563b2a9c961e9b76a6c3aad6197bde5290",
+            "cable": "b71c95690ec03a981f15045062273d245ecdcb7796b66d649ebee72b9e8305b8",
+            "transistor": "e73a2e8f4d14a8c167bc7d40082281f47b36eeda045e3e1c040ceeebc5cdcc26",
+            "grid": "e6370869dbd574a6244f6fe28a5ef2d097b1a8e2375f998a147c7641705b980a"
+          }
+        },
+        "tier_80": {
+          "M0'": {
+            "metal_nut": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7",
+            "screw": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+            "cable": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8",
+            "transistor": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988",
+            "grid": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a"
+          },
+          "Bc(4)'": {
+            "metal_nut": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+            "screw": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+            "cable": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+            "transistor": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+            "grid": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376"
+          }
+        },
+        "tier_100": {
+          "M0'": {
+            "metal_nut": "aa8224ecd1cf6481aa38dcb04f9a073027b887da431047528ae1537e5643abd4",
+            "screw": "f321d334538e506b3144dcea4afe1ee53c86604b7004fb0833cd52608439920b",
+            "cable": "e4ebaf86565ec404a27a939b6915b1fd12c3b949f16df4f8b1c371b97efe3b2c",
+            "transistor": "53d8d0a248bdfb06861bb8b6701513a72bf217644c3c930197eb67238096507f",
+            "grid": "837c47a3c04451f98bb56b3954ec67af768079f7ef9f88daec03ae0f40b6a1e8"
+          },
+          "Bc(4)'": {
+            "metal_nut": "b5482e54bc70facfe7a52af6ef5945bafb7ebb0cb0329fc17979228f84186721",
+            "screw": "080d49d31ea712cd86e18076556d1e9918e8911fbdbe21c27313af0069f8a1a7",
+            "cable": "8f629b627f40f88538efdf30a2d6054d806675254c2bb0753e5caf5ba84c11a7",
+            "transistor": "eecdb19f58d92c736f897e788b4ea2135f036e7f896d432fcd0cc607d8bfb844",
+            "grid": "ebec5f154e8bdccb136696de94adbb1cdd42f57fceb791662cc466bb899e2ec6"
+          }
+        }
+      },
+      "config": {
+        "scope": "scaling_curve_only (50 banks stored strictly under experiments/exp13_scaling_curve/banks/; zero changes to delivered banks, thresholds, app code, datasets, splits, or thesis DOCX)",
+        "backend": "onnx_cpu_fp32_legacy_bn",
+        "protocol": "D1_256_to_224_center_and_four_window_Agg2_K256",
+        "tiers_pct": [
+          20,
+          40,
+          60,
+          80,
+          100
+        ],
+        "threshold_calibration": false,
+        "bootstrap_B": 2000,
+        "bootstrap_seed_formula": "20461207 + cat_idx * 1009",
+        "gate80_match_count": "10/10",
+        "parity_vs_exp10_max_abs_diff": {
+          "dev_182": 0.0,
+          "holdout_421": 0.0
+        },
+        "deviations": "原任务 agy-e12scale 于 2026-12-08T23:09 冻结后因夜间断电重启丢失进程；经核对 50 库与 dev_182 均完整且通过 tier_80 门禁与对拍后，仅对 holdout_421 登记 1 条续跑访问日志并以 run_e12_eval.py --resume 补完 grid tier_100 并落盘五档逐图 CSV。其余实验设计、划分、建库与评测口径无偏离。"
+      },
+      "seed": {
+        "split_seed": 42,
+        "coreset_seed": 0,
+        "boot_base_seed": 20461207,
+        "boot_cat_stride": 1009
+      },
+      "run_date": "2026-12-09",
+      "run_window": "2026-12-08T20:45:26+08:00 – 2026-12-09T09:51:36+08:00 (resumed after power outage)",
+      "dataset_tag": "dev_182+holdout_421",
+      "dataset_detail": "train/good nested 20%/40%/60%/80%/100% (246/495/743/992/1241 imgs, seed=42) -> dev_182 (182 imgs) & holdout_421 (421 imgs, report-only, logged in holdout_access_log.jsonl).",
+      "status": "registered_e12_scaling_curve",
+      "notes": "dev_182 宏平均 AUROC (20%→40%→60%→80%→100%)：M0' 0.9637→0.9888→0.9959→0.9895→0.9827，Bc(4)' 0.9524→0.9926→0.9949→0.9954→0.9935；holdout_421 宏平均 AUROC：M0' 0.9630→0.9858→0.9844→0.9898→0.9937，Bc(4)' 0.9549→0.9856→0.9869→0.9928→0.9944。依 nstar_criterion.md（dev 参考 0.9895、阈值 0.9796；holdout 校验参考 0.9898、阈值 0.9799），tier_20 未达标而 tier_40 首次达标，n* 落在 tier_20（42–64张/类）与 tier_40（85–128张/类）之间。80% 档图像 AUROC 已进入平台区（100%-80% 差值区间在两划分双模式下均跨零：dev C=-0.0069[-0.0255,+0.0040]/FW=-0.0019[-0.0069,+0.0000]，holdout C=+0.0039[-0.0009,+0.0116]/FW=+0.0016[-0.0013,+0.0048]）；但 holdout Bc(4)' FPR@TPR=1.0 仍由 0.1134 降至 0.0622，且 screw 对数据量最敏感（holdout 20%→100% C +0.0997 / FW +0.1392）。47/47 冻结资产 + 7/7 app 守卫 + 5/5 数据集 + 4/4 划分零改动。"
+    },
+    {
+      "result_id": "e12b_lowend_multiseed",
+      "experiment_stage": "E12b (exp22_e12b_lowend): 低端加密点 (32/64) 与多种子 (42/43/44) 缩放曲线 (仅中心模式 M0' 与 c100_rot8)",
+      "paper_ref": null,
+      "result_files": [
+        "experiments/exp22_e12b_lowend/SUMMARY.md",
+        "experiments/exp22_e12b_lowend/e12b_summary.json",
+        "experiments/exp22_e12b_lowend/e12b_plot_data.csv",
+        "experiments/exp22_e12b_lowend/e12b_plot_data.json",
+        "experiments/exp22_e12b_lowend/build_summary.json",
+        "experiments/exp22_e12b_lowend/split_lists_e12b.json",
+        "experiments/exp22_e12b_lowend/eval_summary_dev182.json",
+        "experiments/exp22_e12b_lowend/eval_summary_holdout421.json",
+        "experiments/exp22_e12b_lowend/frozen_assets_before.json",
+        "experiments/exp22_e12b_lowend/frozen_assets_after.json",
+        "experiments/exp22_e12b_lowend/per_image_scores/per_image_scores_c100_rot8_n32_seed42_dev182.csv",
+        "experiments/exp22_e12b_lowend/per_image_scores/per_image_scores_c100_rot8_n32_seed42_holdout421.csv",
+        "experiments/exp22_e12b_lowend/per_image_scores/per_image_scores_c100_rot8_n32_seed43_dev182.csv",
+        "experiments/exp22_e12b_lowend/per_image_scores/per_image_scores_c100_rot8_n32_seed44_dev182.csv",
+        "experiments/exp22_e12b_lowend/per_image_scores/per_image_scores_c100_rot8_n64_seed42_dev182.csv",
+        "experiments/exp22_e12b_lowend/per_image_scores/per_image_scores_c100_rot8_n64_seed42_holdout421.csv",
+        "experiments/exp22_e12b_lowend/per_image_scores/per_image_scores_c100_rot8_n64_seed43_dev182.csv",
+        "experiments/exp22_e12b_lowend/per_image_scores/per_image_scores_c100_rot8_n64_seed44_dev182.csv",
+        "experiments/exp22_e12b_lowend/per_image_scores/per_image_scores_m0prime_n32_seed42_dev182.csv",
+        "experiments/exp22_e12b_lowend/per_image_scores/per_image_scores_m0prime_n32_seed42_holdout421.csv",
+        "experiments/exp22_e12b_lowend/per_image_scores/per_image_scores_m0prime_n32_seed43_dev182.csv",
+        "experiments/exp22_e12b_lowend/per_image_scores/per_image_scores_m0prime_n32_seed44_dev182.csv",
+        "experiments/exp22_e12b_lowend/per_image_scores/per_image_scores_m0prime_n64_seed42_dev182.csv",
+        "experiments/exp22_e12b_lowend/per_image_scores/per_image_scores_m0prime_n64_seed42_holdout421.csv",
+        "experiments/exp22_e12b_lowend/per_image_scores/per_image_scores_m0prime_n64_seed43_dev182.csv",
+        "experiments/exp22_e12b_lowend/per_image_scores/per_image_scores_m0prime_n64_seed44_dev182.csv",
+        "experiments/exp22_e12b_lowend/per_image_scores/per_image_scores_m0prime_tier_20_seed43_dev182.csv",
+        "experiments/exp22_e12b_lowend/per_image_scores/per_image_scores_m0prime_tier_20_seed44_dev182.csv",
+        "experiments/exp22_e12b_lowend/per_image_scores/per_image_scores_m0prime_tier_40_seed43_dev182.csv",
+        "experiments/exp22_e12b_lowend/per_image_scores/per_image_scores_m0prime_tier_40_seed44_dev182.csv",
+        "experiments/exp22_e12b_lowend/per_image_scores/per_image_scores_m0prime_tier_60_seed43_dev182.csv",
+        "experiments/exp22_e12b_lowend/per_image_scores/per_image_scores_m0prime_tier_60_seed44_dev182.csv",
+        "experiments/exp22_e12b_lowend/per_image_scores/per_image_scores_m0prime_tier_80_seed43_dev182.csv",
+        "experiments/exp22_e12b_lowend/per_image_scores/per_image_scores_m0prime_tier_80_seed44_dev182.csv"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": [
+        "exp22_e12b_m0prime_seeds42_43_44 (n32/n64 + tier_20/40/60/80, 70 new + 20 reused E12)",
+        "exp22_e12b_c100_rot8_seeds42_43_44 (n32/n64, 30 new)"
+      ],
+      "bank_sha256_summary": {
+        "n_new_banks": 100,
+        "full_records_in": "experiments/exp22_e12b_lowend/build_summary.json"
+      },
+      "bank_sha256": {
+        "m0prime:n32:seed42:metal_nut": "b3444dd39776d5e48051de0ffe96a496da6fb65913f31894d6d65c95cf5b781b",
+        "m0prime:n32:seed43:metal_nut": "b63eac8bd97d56fc85f0f9c6ba0868e920d68f9062d2681f441723f9d264c710",
+        "m0prime:n32:seed44:metal_nut": "164016ccc7d04051eacbf0c7e02edb6ac22135bbf67015dc241d5731b019f125",
+        "m0prime:n64:seed42:metal_nut": "e8b0e2abff23577c7d65b694df83452038c5be945e6f15dbfa74e255cdc68b20",
+        "m0prime:n64:seed43:metal_nut": "cba25113498b20ea60d0b29674c37f1791f0da22dce3d304eaf1705075e35f8b",
+        "m0prime:n64:seed44:metal_nut": "8c5808bb0cabc4f5dcc802817dc99d37dbb4e6a97b76be11b1f63fb8c67ce748",
+        "m0prime:tier_20:seed43:metal_nut": "323c48ec1caff2adb2cd9d88d5b63da5c410f2de6c5a5fedd393569a0ac147c5",
+        "m0prime:tier_20:seed44:metal_nut": "de70fec900cb3378817e2906204b26bbd2ddb5610d90cf5c3568a6902c41448f",
+        "m0prime:tier_40:seed43:metal_nut": "f6485e8648a375a0d1dadd4015b384efd2500d29d374dc087a38cad390eb9d0d",
+        "m0prime:tier_40:seed44:metal_nut": "56ccde4b19ace256b4d46877db97aab1b59ca37140ea92206449ace34df00a30",
+        "m0prime:tier_60:seed43:metal_nut": "db2dd0399aa6269471847edeb777be6a9fdb8437d5bd2bf2c79e212e5cd29b93",
+        "m0prime:tier_60:seed44:metal_nut": "c485832c458c2de68cf67b907e75b98af8dd1b39056a81b8f1fa0765beb6221c",
+        "m0prime:tier_80:seed43:metal_nut": "d1f10e2b4d556bf7a80a7688980e4b9f5d18213bd6fd9bdeafb2ba8a6a7e0ede",
+        "m0prime:tier_80:seed44:metal_nut": "395d320c33f425336710551e741e908cd227b89178cff18eda20ef2b8496e500",
+        "m0prime:n32:seed42:screw": "7de9a44b455e30328bb68d45182ec0bbd18d96644be5bed3180f2b59678f1033",
+        "m0prime:n32:seed43:screw": "ea26d7133088bf462dafa00d8fa93964ec65fd666629672acc1abe32f17de0e1",
+        "m0prime:n32:seed44:screw": "7c2e8b7190e1ac4557693fef8f6717a4c8245af7f5d2a10207863dcb201ba84d",
+        "m0prime:n64:seed42:screw": "b94908bcb082679a78cb4b47287205cec4d4f24021e8cee9d24883fcbea32d45",
+        "m0prime:n64:seed43:screw": "1897f38f27a025c0f5ae4903738edab52dbcb53b50257bb2693152a4ffe2a961",
+        "m0prime:n64:seed44:screw": "e6d7e3648d50ce48aa01cf860874c70bbd800681dffbaa1fcb68ae33f05c5c3d",
+        "m0prime:tier_20:seed43:screw": "1897f38f27a025c0f5ae4903738edab52dbcb53b50257bb2693152a4ffe2a961",
+        "m0prime:tier_20:seed44:screw": "e6d7e3648d50ce48aa01cf860874c70bbd800681dffbaa1fcb68ae33f05c5c3d",
+        "m0prime:tier_40:seed43:screw": "a7ea23d7dbf3178d173aed53e11e933fc27c20bbaaf5f597145ff83b704a4ef2",
+        "m0prime:tier_40:seed44:screw": "167ee09d11557f0788240bb71af9a83f216c8aee766d5ba6b89de46a95e7c94b",
+        "m0prime:tier_60:seed43:screw": "e16cf31e70a03a8a50982a3d25e943dd0032b8a8b6c23d4bfd2dfe7491fa2180",
+        "m0prime:tier_60:seed44:screw": "672c3f17b5bdd08abe0ea8a43edd5de95d42918892f6db57b001e52006932099",
+        "m0prime:tier_80:seed43:screw": "afda67e5c110dfc075eaed2b7d596d46008ad598046fc5d41c364ea6b32bf4ac",
+        "m0prime:tier_80:seed44:screw": "d1fbf623aee92a280c1f0641c4b60af1f136f5679af77ae03c41f0323b93cc42",
+        "m0prime:n32:seed42:cable": "9f77c04404a9b5e8e2d53f81dc8bb6ef48a2af8410312dd4949dc3325f599215",
+        "m0prime:n32:seed43:cable": "9237739b3fc692db79dd89232c44102910ed4143aeaa47c7004509ea9558cde9",
+        "m0prime:n32:seed44:cable": "ff2100328832b0f431fb2733666b48093b009a4f6009dab29708ea37a16701fa",
+        "m0prime:n64:seed42:cable": "5d9efd4a2cb3c971f72434a0844986bb399be42ad163c8d5edcf75d3ca692251",
+        "m0prime:n64:seed43:cable": "723b8dc2704783802db6e24870f660ca5c95f6d00f62fcf974b0bd323a11f27b",
+        "m0prime:n64:seed44:cable": "fab2a6cd165bb40b9cdf477962578b797a69bf1b0ef9ff0c1b6c1af7e34ee059",
+        "m0prime:tier_20:seed43:cable": "9cbce3f69629ab0ab12842a19b476b13771852aa3795bb4241cce8ee55a8f10d",
+        "m0prime:tier_20:seed44:cable": "6ce3ebbd8ea240ede950ffa56791efea3c86d349e8e78aa117b312ba9772731d",
+        "m0prime:tier_40:seed43:cable": "f18c72e192b8805e21671e2ee22921143aa5e0af054c1ad28990fc666ec3e413",
+        "m0prime:tier_40:seed44:cable": "a5195b598f2c11fda5b411e27737651637d72c9b99f30744724e2f5484f17b52",
+        "m0prime:tier_60:seed43:cable": "1d7bb606cea1160e7011537ac110190a6859c6792ab3ad3cd524d4d5b1402af0",
+        "m0prime:tier_60:seed44:cable": "b484e12f84981576fe34c074a212a1a303b0960858c1cec1e26eef022ecb074d",
+        "m0prime:tier_80:seed43:cable": "e4a4e3f2126aeaeb1eda63c74c7f3b7a862f573219f2594b707256f53453f1fc",
+        "m0prime:tier_80:seed44:cable": "47ea88df88d49cd813468082a4cf2957649b6dc363c548681fb22297256825dc",
+        "m0prime:n32:seed42:transistor": "6a80635d63312933200a867d45fd7fd2ce857077e6f60c748f74feb69281bd4f",
+        "m0prime:n32:seed43:transistor": "360f6ec99ef10e82751f7d79d3346249cac7e8f101ffeeed81c640f804654cb2",
+        "m0prime:n32:seed44:transistor": "3967e65460878b31437884e1d041025e0b6071d8ee7665f3a4042be44c46a1ea",
+        "m0prime:n64:seed42:transistor": "0b94bc67d69c484e132ac2435d388459f545e7772f7344dc8254627e36ccd963",
+        "m0prime:n64:seed43:transistor": "a13fcf4485bc4a16b9225754a19d863c38dcc9483172f5ba636cb8e714617608",
+        "m0prime:n64:seed44:transistor": "a7f54904cc4d29d3d33dd0b42e47fec9c0ee26dc0fa14a7761988c0d925983e5",
+        "m0prime:tier_20:seed43:transistor": "7280bf53c5a5b0b581c7ead80c451551ba0a2e64e1eb5750295fcc96d9eb257f",
+        "m0prime:tier_20:seed44:transistor": "cac0142f2dd20fd7e64fd3720c41d0e00b101ea06ccce2b98b91b7fad1867fc3",
+        "m0prime:tier_40:seed43:transistor": "b9b7bfd81627823ea2daebedfef43511feb4ea3768606ac9f05c1e604ddd9f64",
+        "m0prime:tier_40:seed44:transistor": "fc6230666b79de064c74d0ec2b0cd7a5429c23d39de0b42d16180eb7a5cdc0fe",
+        "m0prime:tier_60:seed43:transistor": "407dd73f55fb9c3ba87cacfee3d3c8440da5f4aaf4c2ff563f994a8850836714",
+        "m0prime:tier_60:seed44:transistor": "86251dbcb411e875637a1b79c82e0080198d8b5726b501d5a1a95f2b47110b99",
+        "m0prime:tier_80:seed43:transistor": "373b1c7b4c80dd381964ab8879856fe147338c20974d06a3e2702faf8e55c342",
+        "m0prime:tier_80:seed44:transistor": "3e1f2b234daa3d4f2c505e5a2c3db0e8c68f9171848e8a342bbf57de8a5ce492",
+        "m0prime:n32:seed42:grid": "da0eab221cb054abe27525882947adabdb0bec928503b44ec3be3841dac84a2e",
+        "m0prime:n32:seed43:grid": "1770f6f1bed78570dc2d52b1e265ac89d50493398b8bd3c0d203d7c00d4274ae",
+        "m0prime:n32:seed44:grid": "75a44aaf6edfb40ee699a51eb084706e7171e266416aea92697570666e880852",
+        "m0prime:n64:seed42:grid": "25c1d5ffd962ef742ee75eb06d31f4ff592a2a1eb01125a096a4bff28cdad6ce",
+        "m0prime:n64:seed43:grid": "107c857949dd867c12735c92bca5f96533692be48b1f65554e546ac896220b06",
+        "m0prime:n64:seed44:grid": "735bab2a4793c004b568a84fadbb78d3eb73cb7181b6ef8eab54b8a46b1e92ef",
+        "m0prime:tier_20:seed43:grid": "dfdfece2b0e2cff15124b5b11b06247f4a211cbc428f0ecf63d58700fdf32144",
+        "m0prime:tier_20:seed44:grid": "f693caeceaaa605f73320cde2ddeb0e73fe7984136dcaf478fb532a4bfe7c397",
+        "m0prime:tier_40:seed43:grid": "c739d9120b151e6d1c2e7140af02c63fa8fd5b21ab8833f7a1d9dd231ec1aafc",
+        "m0prime:tier_40:seed44:grid": "886d65de00fa04cfa8486112c8dd53954b8615cf0f62c87706d8caaa6dcf7a6d",
+        "m0prime:tier_60:seed43:grid": "874f11d5c980bbc80f6a9ec79ba8d6ff8e38dcc682a0a482d85399a44ff89b11",
+        "m0prime:tier_60:seed44:grid": "367e8c2d181b61eb4e3d1d71dcd2589bd6c537b07bfd04ed9f14286a6b83708b",
+        "m0prime:tier_80:seed43:grid": "e36fa669a15c0808f15d377e0f78b4e09040e0f7355d6268467f416bfe82386f",
+        "m0prime:tier_80:seed44:grid": "7d323034e8bfc4ad24c044605675e67b27cb760d86ab9f798dc79422eef7a4d6",
+        "c100_rot8:n32:seed42:metal_nut": "5c7b4a7077adb900bca673b7d139cb7d0c026b46a5c2d6e1500c91d034b8bcee",
+        "c100_rot8:n32:seed43:metal_nut": "0f2c9a5505e024cb19908cfeabcf48e98e12495c3308dd13656c470630209878",
+        "c100_rot8:n32:seed44:metal_nut": "be06817e91dacdcc27211b4054f6949bf7d403e8c57abe90a0da045979e55473",
+        "c100_rot8:n64:seed42:metal_nut": "836da20a1693a7c6a3f16396577697913718fe41e184879845d86ec75aa96de8",
+        "c100_rot8:n64:seed43:metal_nut": "1a5b02b432c4d171f2859f874630209f510eac1bc2294997d01701e2d71ed20b",
+        "c100_rot8:n64:seed44:metal_nut": "562975f6c6fe25b709b54e954a10e2d5cb64719ba5bc3ee8d8bf49b30c834afd",
+        "c100_rot8:n32:seed42:screw": "e67d15e04721673ac50e03a84863a7b5722214d46be6f88b50814a38c24c6656",
+        "c100_rot8:n32:seed43:screw": "ace78c4eae3c44e0b2a05f38deca1e0fbadaa56d4c4b976d00f6302c8ce27d14",
+        "c100_rot8:n32:seed44:screw": "daeb4b470bca87fc339d92e47e61b1dbd46e41f068d8c5897b4302f35c35b897",
+        "c100_rot8:n64:seed42:screw": "28f0596e248508da76e56983bda31503aa5e3dfef05ff4cf2085c12fd8d2efb7",
+        "c100_rot8:n64:seed43:screw": "a3065455fe9726780c0e63d30aaac873416ea1a8543d71f283e6bc97d5225778",
+        "c100_rot8:n64:seed44:screw": "8e7362cba041e706f39727498e5c2f1be9ea4b43292275ff2b67405286387a08",
+        "c100_rot8:n32:seed42:cable": "db823d358b5499872ac65410b7cb3c621c25506850b1fdf93f73ffaa51c0d8ca",
+        "c100_rot8:n32:seed43:cable": "6445324e23b9b10e32ce25728e9baa19f6505b2fb7f111ac5692a65c9d33dfa8",
+        "c100_rot8:n32:seed44:cable": "9a01f1b1d9ddc8f3271023086427c2a02c785b41c4349d229157dff7cc120d27",
+        "c100_rot8:n64:seed42:cable": "2bb3770f665d8b33bc35e54223c39866ca58fc6ad66038cf90257df3cd36d0b5",
+        "c100_rot8:n64:seed43:cable": "3473ba7def14b75cbc8e9fcdb3c805248b975a1fe72aff11ce994807a6ee8522",
+        "c100_rot8:n64:seed44:cable": "fd37f4be1129bcec4390dbb0cd8df5b2e694a88dc150e05f43cc19806101acd1",
+        "c100_rot8:n32:seed42:transistor": "be946ef5b96d78a45e33b538fa9c9e81653efd79237b63baf11e23c81fad5761",
+        "c100_rot8:n32:seed43:transistor": "f2f593bd4c6ddbb46bf3d937ba2f9c8db2cb39d70fb7f4f6c608e24936b8f1a6",
+        "c100_rot8:n32:seed44:transistor": "a465be51ee32f389c86fb50775f6cb4d19930006211f7851b7662b1b12411b8b",
+        "c100_rot8:n64:seed42:transistor": "bb1e9ac23b927e3322428eb11637364d7b899687889e0ac3963cfd3895530042",
+        "c100_rot8:n64:seed43:transistor": "8cc39b170a1e925d6a0b28d6fb1ddb8f420feb24bd40f964f06673c780562ab2",
+        "c100_rot8:n64:seed44:transistor": "8d1e3f9ab23243204efd663760c17406b798035ecdf47dd886eaa7768737f699",
+        "c100_rot8:n32:seed42:grid": "14c7eac8f170dd37d0e34a70f55a038197d24ec414b7ba97c469673a256e0ba6",
+        "c100_rot8:n32:seed43:grid": "faaa235198c68215f84a385656bd9aedeff5d8511c3bfe301b5c8b404046d79b",
+        "c100_rot8:n32:seed44:grid": "2df8e3d2066cdf258baba30bbaa02dd73e977effa477934ec59ac3258719c2f1",
+        "c100_rot8:n64:seed42:grid": "894894b13bd17b87e0690e5dc634b09acb931689c0fca6f0395d478ed3d022cc",
+        "c100_rot8:n64:seed43:grid": "883db40347e46b55be1dd135f57b3d6fa43440e5d5d96c54a784928ed54f0f9f",
+        "c100_rot8:n64:seed44:grid": "b1ab2bd68601fce6e29a2cc1e3a39a1d6653ef594364dc2817a3d7cd9cd7a0e8"
+      },
+      "config": {
+        "scope": "center_mode_only (100 new banks stored strictly under experiments/exp22_e12b_lowend/banks/; zero four-window banks; c100_rot8 capped at n=64; zero changes to delivered banks, thresholds, app code, datasets, splits, or thesis DOCX)",
+        "delivery_line_backend": "onnx_cpu_fp32_legacy_bn (M0' delivered_coreset_ratios, coreset_seed=0)",
+        "best_line_backend": "pytorch_cpu_fp32_pure_imagenet_v1_frozen_bn (E6 c100_rot8: 100% coreset + 8-way rotation)",
+        "reused_e6_1_4_16": "experiments/exp17_e6_fewshot/{patchcore_dev_summary.json,holdout_summary.json} (seeds 0/1/2 sorted slice)",
+        "reused_e12_seed42": "experiments/exp13_scaling_curve/per_image_scores_tier_{20,40,60,80,100}_{dev182,holdout421}.csv",
+        "threshold_calibration": false,
+        "bootstrap_B": 2000,
+        "bootstrap_seed_formula": "20461207 + cat_idx * 1009",
+        "deviations": "1) 最佳线 c100_rot8 每图 8x784=6272 向量（而非 2d 笔误所写 n*784），与 E6 及 2c 计算一致；2) 交付线沿用 E12/M0' 精确类别 coreset_ratio (~0.1250–0.1253) 以保证 42/43/44 三种子及 tier_80 与 M0' 完全同口径。"
+      },
+      "seed": {
+        "e6_sorted_slice_seeds": [
+          0,
+          1,
+          2
+        ],
+        "e12_e12b_shuffle_prefix_seeds": [
+          42,
+          43,
+          44
+        ],
+        "coreset_seed": 0,
+        "boot_base_seed": 20461207,
+        "boot_cat_stride": 1009
+      },
+      "run_date": "2026-12-09",
+      "run_window": "2026-12-09T10:25:54+08:00 – 2026-12-09T12:33:08+08:00",
+      "dataset_tag": "dev+holdout",
+      "dataset_detail": "train/good n=32/64 & 20/40/60/80% (seeds 42/43/44) -> dev_182 (20 new configs) & holdout_421 (4 seed=42 n32/n64 configs only, report-only, logged in holdout_access_log.jsonl).",
+      "status": "registered_e12b_lowend_multiseed",
+      "notes": "dev_182 3种子均值 AUROC: 交付线 n32=0.9528±0.0166, tier_20=0.9659±0.0047, n64=0.9675±0.0076, tier_40=0.9843±0.0042, tier_60=0.9940±0.0020, tier_80=0.9896±0.0019; 最佳线 c100_rot8 n32=0.9590±0.0071, n64=0.9681±0.0062。依 nstar_criterion.md (dev>=0.9796, holdout>=0.9799), n=64 仍未达标, tier_40 首次达标, n* 收窄至 [64, tier_40 (85-128张/均值99.0)]。两条线在 dev_182 于 n32 未检出差异 (+0.0062 [-0.0160,+0.0273]) 并在 n64 重合 (+0.0006 [-0.0207,+0.0191]); 在 holdout_421 seed=42 上 n32 差距缩小到 +0.0344 [+0.0145,+0.0561], n64 未检出差异 (+0.0126 [-0.0017,+0.0287])。"
+    },
+    {
+      "result_id": "exp20_e8b_rotation_padding",
+      "experiment_stage": "E8b 旋转填充对照实验 (replicate/reflect101/const128 × ±5°/±15° × unmasked/masked，M0'/Bc(4)' 双模式)",
+      "paper_ref": [
+        "第5.3.4节 (E8 旋转敏感度机制隔离：分离填充伪影与真实旋转响应)"
+      ],
+      "result_files": [
+        "experiments/exp20_e8b_rotation_padding/SUMMARY.md",
+        "experiments/exp20_e8b_rotation_padding/e8b_rotation_padding_summary.json",
+        "experiments/exp20_e8b_rotation_padding/e8b_macro_summary.csv",
+        "experiments/exp20_e8b_rotation_padding/e8b_per_category_summary.csv",
+        "experiments/exp20_e8b_rotation_padding/parity_check_exp10_dev182.json",
+        "experiments/exp20_e8b_rotation_padding/parity_gate_e8_dev182.json",
+        "experiments/exp20_e8b_rotation_padding/parity_gate_e8_holdout421.json",
+        "experiments/exp20_e8b_rotation_padding/perturbation_gen_dev_182.json",
+        "experiments/exp20_e8b_rotation_padding/perturbation_gen_holdout_421.json",
+        "experiments/exp20_e8b_rotation_padding/frozen_assets_before.json",
+        "experiments/exp20_e8b_rotation_padding/frozen_assets_after.json",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_baseline_dev182.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_baseline_holdout421.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_replicate_rot_p5_unmasked_dev182.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_replicate_rot_p5_masked_dev182.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_replicate_rot_m5_unmasked_dev182.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_replicate_rot_m5_masked_dev182.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_replicate_rot_p15_unmasked_dev182.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_replicate_rot_p15_masked_dev182.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_replicate_rot_m15_unmasked_dev182.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_replicate_rot_m15_masked_dev182.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_reflect101_rot_p5_unmasked_dev182.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_reflect101_rot_p5_masked_dev182.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_reflect101_rot_m5_unmasked_dev182.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_reflect101_rot_m5_masked_dev182.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_reflect101_rot_p15_unmasked_dev182.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_reflect101_rot_p15_masked_dev182.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_reflect101_rot_m15_unmasked_dev182.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_reflect101_rot_m15_masked_dev182.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_const128_rot_p5_unmasked_dev182.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_const128_rot_p5_masked_dev182.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_const128_rot_m5_unmasked_dev182.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_const128_rot_m5_masked_dev182.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_const128_rot_p15_unmasked_dev182.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_const128_rot_p15_masked_dev182.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_const128_rot_m15_unmasked_dev182.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_const128_rot_m15_masked_dev182.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_replicate_rot_p5_unmasked_holdout421.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_replicate_rot_p5_masked_holdout421.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_replicate_rot_m5_unmasked_holdout421.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_replicate_rot_m5_masked_holdout421.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_replicate_rot_p15_unmasked_holdout421.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_replicate_rot_p15_masked_holdout421.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_replicate_rot_m15_unmasked_holdout421.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_replicate_rot_m15_masked_holdout421.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_reflect101_rot_p5_unmasked_holdout421.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_reflect101_rot_p5_masked_holdout421.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_reflect101_rot_m5_unmasked_holdout421.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_reflect101_rot_m5_masked_holdout421.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_reflect101_rot_p15_unmasked_holdout421.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_reflect101_rot_p15_masked_holdout421.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_reflect101_rot_m15_unmasked_holdout421.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_reflect101_rot_m15_masked_holdout421.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_const128_rot_p5_unmasked_holdout421.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_const128_rot_p5_masked_holdout421.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_const128_rot_m5_unmasked_holdout421.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_const128_rot_m5_masked_holdout421.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_const128_rot_p15_unmasked_holdout421.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_const128_rot_p15_masked_holdout421.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_const128_rot_m15_unmasked_holdout421.csv",
+        "experiments/exp20_e8b_rotation_padding/per_image_scores_const128_rot_m15_masked_holdout421.csv"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": [
+        "M0' (delivered, read-only)",
+        "Bc(4)' (delivered, read-only)"
+      ],
+      "bank_sha256": {
+        "M0'": {
+          "metal_nut": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7",
+          "screw": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+          "cable": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8",
+          "transistor": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988",
+          "grid": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a"
+        },
+        "Bc(4)'": {
+          "metal_nut": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+          "screw": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+          "cable": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+          "transistor": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+          "grid": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376"
+        }
+      },
+      "config": {
+        "scope": "report_only_rotation_padding_control (zero modification to delivered banks, thresholds, app code, datasets, splits, or thesis)",
+        "backend": "onnx_cpu_fp32_legacy_bn",
+        "protocol": "D1_256_to_224_center_and_four_window_Agg2_K256",
+        "border_modes": [
+          "BORDER_REPLICATE",
+          "BORDER_REFLECT_101",
+          "BORDER_CONSTANT(128)"
+        ],
+        "angles_deg": [
+          5.0,
+          -5.0,
+          15.0,
+          -15.0
+        ],
+        "scoring_masks": [
+          "unmasked",
+          "masked"
+        ],
+        "bootstrap_B": 2000,
+        "bootstrap_seed_formula": "20461207 + cat_idx * 1009",
+        "parity_gate_vs_e8_dev182_max_abs_diff": 0.0,
+        "parity_gate_vs_e8_holdout421_max_abs_diff": 0.0,
+        "verdict": "受填充伪影影响"
+      },
+      "seed": {
+        "coreset_seed": 0,
+        "boot_base_seed": 20461207,
+        "boot_cat_stride": 1009
+      },
+      "run_date": "2026-12-09",
+      "run_window": "2026-12-09T13:21:07+08:00 – 2026-12-09T15:30:11+08:00",
+      "dataset_tag": "dev_182+holdout_421",
+      "dataset_detail": "5 MVTec categories x 3 paddings x 4 rotation angles (+/-5, +/-15 deg) x 2 mask modes (unmasked/masked) on dev_182 & holdout_421 (report-only, logged in holdout_access_log.jsonl).",
+      "status": "registered_e8b_rotation_padding",
+      "notes": "结论：受填充伪影影响。E8 replicate 对拍门禁均 0.000e+00 (<=1e-3)。holdout_421 四窗口 macro AUROC：replicate rot+15° 由 0.6772 屏蔽后恢复至 0.8686；reflect101+masked 在 ±5° 达 0.9646/0.9638，在 ±15° 达 0.9527/0.9605（反超中心模式 0.9254/0.9024）。E8 ±5°/±15° 结论在三种填充下不一致（const128 产生强对比灰阶跃甚至伤及 ±15° 中心模式）。47/47 冻结资产及守卫文件零改动。"
+    },
+    {
+      "result_id": "exp21_e13_cpu_compare",
+      "experiment_stage": "E13 三方法同台 CPU 预测段耗时、峰值内存与库/权重占用对照 (dev_182)",
+      "paper_ref": [
+        "摘要 / 第1.3(2)节 (定位领先结论及 EfficientAD 不可用下的表述收窄)",
+        "第5.2节 (三方法同台 CPU 预测段耗时、VmHWM 与库/权重占用对照表)",
+        "第6.1(1)节 (研究结论收窄口径)",
+        "附录 D4 / 附录 E2 (同台 CPU 对照明细与仅从日志汇总不重测的复现声明)"
+      ],
+      "result_files": [
+        "experiments/exp21_e13_cpu_compare/SUMMARY.md",
+        "experiments/exp21_e13_cpu_compare/e13_summary.json",
+        "experiments/exp21_e13_cpu_compare/e13_comparison_table.csv",
+        "experiments/exp21_e13_cpu_compare/dev182_e13_per_image_timing.csv",
+        "experiments/exp21_e13_cpu_compare/peak_memory_records.csv",
+        "experiments/exp21_e13_cpu_compare/raw_patchcore_onnx.csv",
+        "experiments/exp21_e13_cpu_compare/raw_patchcore_pytorch.csv",
+        "experiments/exp21_e13_cpu_compare/raw_anomalydino_pytorch.csv",
+        "experiments/exp21_e13_cpu_compare/meta_patchcore_onnx.json",
+        "experiments/exp21_e13_cpu_compare/meta_patchcore_pytorch.json",
+        "experiments/exp21_e13_cpu_compare/meta_anomalydino_pytorch.json",
+        "experiments/exp21_e13_cpu_compare/run_e13_meta.json",
+        "experiments/exp21_e13_cpu_compare/efficientad_audit.json",
+        "experiments/exp21_e13_cpu_compare/anomalydino_banks/banks_meta.json",
+        "experiments/exp21_e13_cpu_compare/frozen_assets_before.json",
+        "experiments/exp21_e13_cpu_compare/frozen_assets_after.json",
+        "experiments/exp21_e13_cpu_compare/snapshot_frozen_assets.py",
+        "experiments/exp21_e13_cpu_compare/audit_efficientad.py",
+        "experiments/exp21_e13_cpu_compare/prepare_anomalydino_banks.py",
+        "experiments/exp21_e13_cpu_compare/bench_e13_worker.py",
+        "experiments/exp21_e13_cpu_compare/run_e13_compare.py",
+        "experiments/exp21_e13_cpu_compare/summarize_e13.py",
+        "experiments/exp21_e13_cpu_compare/register_manifest.py",
+        "experiments/exp21_e13_cpu_compare/anomalydino_banks/metal_nut/identity.json",
+        "experiments/exp21_e13_cpu_compare/anomalydino_banks/metal_nut/bank/bank.npy",
+        "experiments/exp21_e13_cpu_compare/anomalydino_banks/metal_nut/bank/bank.json",
+        "experiments/exp21_e13_cpu_compare/anomalydino_banks/screw/identity.json",
+        "experiments/exp21_e13_cpu_compare/anomalydino_banks/screw/bank/bank.npy",
+        "experiments/exp21_e13_cpu_compare/anomalydino_banks/screw/bank/bank.json",
+        "experiments/exp21_e13_cpu_compare/anomalydino_banks/cable/identity.json",
+        "experiments/exp21_e13_cpu_compare/anomalydino_banks/cable/bank/bank.npy",
+        "experiments/exp21_e13_cpu_compare/anomalydino_banks/cable/bank/bank.json",
+        "experiments/exp21_e13_cpu_compare/anomalydino_banks/transistor/identity.json",
+        "experiments/exp21_e13_cpu_compare/anomalydino_banks/transistor/bank/bank.npy",
+        "experiments/exp21_e13_cpu_compare/anomalydino_banks/transistor/bank/bank.json",
+        "experiments/exp21_e13_cpu_compare/anomalydino_banks/grid/identity.json",
+        "experiments/exp21_e13_cpu_compare/anomalydino_banks/grid/bank/bank.npy",
+        "experiments/exp21_e13_cpu_compare/anomalydino_banks/grid/bank/bank.json"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": [
+        "M0' (delivered, read-only)",
+        "Bc(4)' (E7 reference only, not re-measured)",
+        "AnomalyDINO_4shot_seed0_rot8 (exp21 local bank for CPU timing)"
+      ],
+      "bank_sha256": {
+        "M0'": {
+          "metal_nut": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7",
+          "screw": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+          "cable": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8",
+          "transistor": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988",
+          "grid": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a"
+        },
+        "AnomalyDINO_4shot_seed0_rot8": {
+          "metal_nut": "f7772857e21d3399c47a7c688c024a234f11c8ce56a6c168013c30bdedc54db9",
+          "screw": "3c3becc0de9668950f998f70085cba5c56626b74fd05d2b6ddd0c37767cd188f",
+          "cable": "0ade98423dc45df9e9813558c8385e87ab96c28d22fa418f4745fe3de8a09c89",
+          "transistor": "9cbd743a11dbf34e9e85a9a83385aa7896ac82df105ca272746d7073227ae55f",
+          "grid": "471b911f58ddd98fbbf7e639b7d207dc1ff3e42b84fcf9839fdf267180870fdb"
+        }
+      },
+      "config": {
+        "scope": "dev_182_cpu_benchmark_only (zero holdout_421 access; zero modification to delivered banks, thresholds, app code, or thesis)",
+        "predict_stage_definition": "resize_norm_ms + backbone_ms + scoring_ms + aggregation_ms (excludes io_decode, HTTP, heatmap, persist, and cold init)",
+        "threads": {
+          "torch_num_threads": 4,
+          "ort_intra_op_num_threads": 4,
+          "ort_inter_op_num_threads": 1,
+          "faiss_omp_threads": 1
+        },
+        "repeats": 3,
+        "warmup_per_cat": 2,
+        "process_isolation": "separate OS subprocess per (method, runtime) and per (method, runtime, category) memory probe",
+        "efficientad_available": false,
+        "efficientad_status": "UNAVAILABLE_STOPPED",
+        "reproducibility_policy": "耗时与内存类指标受 CPU 热状态与负载波动影响，复现时仅从原始计时日志与 CSV 重新汇总统计表，不重新执行计时基准测试。"
+      },
+      "seed": {
+        "patchcore_m0prime_coreset_seed": 0,
+        "anomalydino_reference_seed": 0,
+        "anomalydino_shot": 4,
+        "anomalydino_rotation": true
+      },
+      "run_date": "2026-12-09",
+      "run_window": "2026-12-09T15:57:12+08:00 – 2026-12-09T16:13:39+08:00",
+      "dataset_tag": "dev",
+      "dataset_detail": "splits/dev_182.json (182 images x 3 repeats per method/runtime; holdout_421 untouched; EfficientAD unavailable/stopped).",
+      "status": "registered_e13_cpu_compare",
+      "notes": "EfficientAD 不可用（缺 5 类 70k 步正式训练权重/检查点、live Web 无入口、.venv-cpu 无 anomalib），已停测并建议收窄为“定位指标领先”（不写“更适合 CPU 部署”）。dev_182 (n=182, 4线程, 3轮中位) predict_stage_ms：PatchCore M0' ONNX P50=347.99 ms / P95=459.59 ms / 均值=370.06 ms（单类 VmHWM 中位 904.18 MiB）；PatchCore M0' PyTorch P50=347.64 ms / P95=463.85 ms / 均值=381.38 ms（单类 VmHWM 中位 1059.75 MiB）；AnomalyDINO PyTorch (4-shot rot8) P50=470.40 ms / P95=473.17 ms / 均值=467.96 ms（单类 VmHWM 中位 614.04 MiB）。47/47 冻结资产 + 7/7 app 守卫 + 5/5 数据集 + 3/3 划分文件零改动；holdout_access_log 未增加。"
+    },
+    {
+      "result_id": "reproduce_all_final",
+      "experiment_stage": "最终一键复现收尾 (scripts/reproduce_all.sh 全量精度重算 + E13 原始日志重汇总 + 36 条 manifest 与冻结资产全量核对)",
+      "paper_ref": [
+        "第5.2节 (E13 仅从原始日志汇总耗时与峰值内存)",
+        "第5.4.3–5.4.4节 (dev_182 主表与聚合消融表5.8)",
+        "表5.6 (holdout_421 主性能对比)",
+        "表5.7 (holdout_421 跨集阈值迁移)",
+        "图5.15 / 表E4阶段2 (Agg-0 vs Agg-2)",
+        "GT 边带覆盖率与配对 Bootstrap (95% CI)",
+        "7 张代表性示例图重测"
+      ],
+      "result_files": [
+        "results/final/tables/sec5_4_3_dev182_main.csv",
+        "results/final/tables/table5_6_holdout421_main.csv",
+        "results/final/tables/table5_7_holdout421_threshold_transfer.csv",
+        "results/final/tables/table5_7_holdout421_threshold_transfer_per_category.csv",
+        "results/final/tables/table5_8_dev182_agg_ablation.csv",
+        "results/final/tables/fig5_15_holdout421_agg0_vs_agg2.csv",
+        "results/final/tables/online_paired_comparison_bootstrap.csv",
+        "results/final/tables/gt_border_coverage_summary.csv",
+        "results/final/tables/gt_border_coverage_per_image.csv",
+        "results/final/tables/example_images_retest.csv",
+        "results/final/tables/dev182_per_image_scores.csv",
+        "results/final/tables/holdout421_per_image_scores.csv",
+        "results/final/tables/repro_run_summary.json",
+        "experiments/exp23_reproduce_final/SUMMARY.md",
+        "experiments/exp23_reproduce_final/snapshot_and_env.py",
+        "experiments/exp23_reproduce_final/verify_repro.py",
+        "experiments/exp23_reproduce_final/register_manifest.py",
+        "experiments/exp23_reproduce_final/frozen_assets_before.json",
+        "experiments/exp23_reproduce_final/frozen_assets_after.json",
+        "experiments/exp23_reproduce_final/verification_report.json",
+        "experiments/exp23_reproduce_final/reproduce_all.log"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": [
+        "M0'",
+        "Bc(4)'"
+      ],
+      "bank_sha256": {
+        "center": {
+          "metal_nut": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7",
+          "screw": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+          "cable": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8",
+          "transistor": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988",
+          "grid": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a"
+        },
+        "four_window": {
+          "metal_nut": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+          "screw": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+          "cable": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+          "transistor": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+          "grid": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376"
+        }
+      },
+      "config": {
+        "reproducibility_policy": "精度类结果从交付库与交付阈值全量重算证明可复现；耗时与内存类结果受 CPU 频率热稳态与系统负载随时刻波动影响，仅从 E13 原始计时日志重新汇总（summarize_e13.py）、不重新执行耗时测量。",
+        "script": "scripts/reproduce_all.sh",
+        "smoke": false,
+        "banks_config_path": "results/final/banks_config.json",
+        "thresholds_path": "app/system/reference_thresholds.json",
+        "thresholds_sha256": "2b4947b1f59ccebf1f45524316e37c13d747358ee84bcf4c1ac39a2ee18fd4ab",
+        "backend": "onnx",
+        "bootstrap_n_boot": 2000,
+        "accuracy_gate_max_abs_diff": 0.001,
+        "thread_policy": "app/src/adrepro/system_inference.py & scripts/repro_eval_configured.py: torch.set_num_threads(4), ORT SessionOptions default / CPUExecutionProvider"
+      },
+      "seed": {
+        "dev_bootstrap_base_seed": 20261207,
+        "holdout_bootstrap_base_seed": 20361207,
+        "m0prime_calibration_seed": 42,
+        "coreset_seed": 0
+      },
+      "run_date": "2026-12-09",
+      "run_window": "2026-12-09T16:28:46+08:00 – 2026-12-09T17:01:29+08:00",
+      "reproduce_all_timing_seconds": {
+        "wall_total_s": 1893,
+        "dev_182_s": 574.2420734299994,
+        "holdout_421_s": 1306.7711549650012
+      },
+      "dataset_tag": "dev+holdout",
+      "dataset_detail": "splits/dev_182.json (n=182) + splits/holdout_421.json (n=421, report-only, holdout_access_log +1 backfilled=false); E13 timing re-aggregated from dev_182 raw logs only.",
+      "status": "registered_reproduce_all_final",
+      "notes": "全量复现 scripts/reproduce_all.sh (1893s) 通过，12 份论文表格 CSV 与 exp10/exp9 基线逐项对拍 max_abs_diff=0.0 (<=1e-3)；E13 离线重汇总 summarize_e13.py 与原 e13_summary.json 完全一致 (max_abs_diff=0.0)；manifest.json 原 36 条记录共 415 项引用文件零缺失；47/47 冻结资产 + 7/7 app 守卫 + 5/5 数据集 + 3/3 划分文件零改动，holdout_421.json mtime 不变，holdout_access_log.jsonl 21->22 (+1, backfilled=false)。"
+    },
+    {
+      "result_id": "exp25_field_recalib_method_freeze",
+      "record_type": "post_hoc_exploratory_method_freeze",
+      "experiment_stage": "Exp25 外部纹理类现场重标定仿真——事后探索性方法冻结登记（严格先于任何仿真计算与结果读取）",
+      "is_frozen_experiment": false,
+      "post_hoc_exploratory_simulation": true,
+      "paper_ref": [
+        "第5.5节 (阈值校准与现场重标定探索性仿真)",
+        "第6.2/6.3节 (研究局限与工程建议/展望)",
+        "附录 C / 附录 E (事后探索性仿真说明)"
+      ],
+      "result_files": [
+        "experiments/exp25_field_recalib_sim/METHOD.md",
+        "experiments/exp25_field_recalib_sim/register_manifest.py"
+      ],
+      "method_sha256": "5d6cb253a06a4496f2405ca581749d32261075e155194fb6daac3fc317e29064",
+      "registered_at": "2026-12-10T10:08:34+08:00",
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": [
+        "exp16_e5_external M0' & Bc(4)' (seed42, read-only CSV post-processing only; zero model inference)"
+      ],
+      "bank_sha256": null,
+      "config": {
+        "scope": "pure CSV post-processing on frozen experiments/exp16_e5_external/per_image_scores_<class>.csv and calibration_<class>.json; no model run, no app/frozen asset changes",
+        "categories": [
+          "leather",
+          "carpet",
+          "wood",
+          "zipper"
+        ],
+        "k_values": [
+          5,
+          10
+        ],
+        "repeats": 2000,
+        "sampling": "without_replacement_from_test_good; calibration_subset_strictly_excluded_from_FPR_eval; TPR_evaluated_on_all_test_anomalous",
+        "quantile_definition": "numpy.quantile(scores, 0.95, method='linear') matching thesis eq (4-1)",
+        "decision_rule": "score > t_p95 (strict inequality, identical to E5/S1)",
+        "modes": [
+          "center224",
+          "four_window_agg2"
+        ],
+        "baseline_control": "train_good_holdout20_seed42 t_p95 from experiments/exp16_e5_external/calibration_<class>.json",
+        "reported_summary": "median (P50) and 95% empirical interval [P2.5, P97.5]",
+        "branch_criterion_positive": "at k=10, 4-class macro median FPR <= 0.15 AND macro median TPR >= 0.90 for both modes",
+        "fundamental_limitation": "within-batch simulation (calibration and evaluation normal images drawn from the same test/good batch, not an independent field batch); small-sample wide intervals",
+        "registered_before_any_sim_results": true
+      },
+      "seed": {
+        "base_seed": 20261210,
+        "formula": "20261210 + cat_idx * 1000 + k (cat_idx in {0:leather, 1:carpet, 2:wood, 3:zipper})"
+      },
+      "run_date": "2026-12-10",
+      "dataset_tag": "external_4_texture_test_within_batch_sim",
+      "status": "registered_post_hoc_method_freeze",
+      "notes": "事后探索性仿真（非冻结实验）：在查看或计算任何重标定仿真结果前冻结 METHOD.md（SHA-256=5d6cb253a06a4496f2405ca581749d32261075e155194fb6daac3fc317e29064）。类别集 leather/carpet/wood/zipper，k∈{5,10}，R=2000 次无放回抽取，固定基种子 20261210，线性插值 95% 分位，严格排除标定图参与评价。"
+    },
+    {
+      "result_id": "exp25_field_recalib_sim",
+      "record_type": "post_hoc_exploratory_simulation",
+      "experiment_stage": "Exp25 外部 4 个漂移纹理类现场重标定探索性仿真（纯 CSV 后处理，非冻结实验）",
+      "is_frozen_experiment": false,
+      "post_hoc_exploratory_simulation": true,
+      "paper_ref": [
+        "第5.5节 (阈值校准与现场重标定探索性仿真)",
+        "第6.2/6.3节 (研究局限与工程建议/展望)",
+        "附录 C / 附录 E (事后探索性仿真明细与溯源)"
+      ],
+      "result_files": [
+        "experiments/exp25_field_recalib_sim/METHOD.md",
+        "experiments/exp25_field_recalib_sim/SUMMARY.md",
+        "experiments/exp25_field_recalib_sim/run_sim.py",
+        "experiments/exp25_field_recalib_sim/register_manifest.py",
+        "experiments/exp25_field_recalib_sim/sim_results_summary.csv",
+        "experiments/exp25_field_recalib_sim/sim_macro_summary.csv",
+        "experiments/exp25_field_recalib_sim/sim_summary.json"
+      ],
+      "method_freeze_result_id": "exp25_field_recalib_method_freeze",
+      "method_freeze_registered_at": "2026-12-10T10:08:34+08:00",
+      "method_sha256_verified": "5d6cb253a06a4496f2405ca581749d32261075e155194fb6daac3fc317e29064",
+      "registered_at": "2026-12-10T10:10:04+08:00",
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": [
+        "exp16_e5_external M0' & Bc(4)' (seed42, read-only CSV post-processing; zero model inference)"
+      ],
+      "bank_sha256": {
+        "center224": {
+          "leather": "6901a135da1f9dd27876c368fcf3a50b8df8184da185f837402f2121968b7e9b",
+          "carpet": "0ad44d18159ecb7776166cd32e5e4a2eb7d40b86df18ea6fcd538cb58e18c680",
+          "wood": "5c6b2c5bbd7ce9e9091bfb1770cbdab997549317cd9df0c2444630e11a2d1816",
+          "zipper": "e00d48f4de4f9c389e8724607fa0039090a08dd1f794464b2d150d767083ada8"
+        },
+        "four_window_agg2": {
+          "leather": "e63a5e7f3fd2a05ddc5e39f7024fc8ffcf511b01ef764ae68fa967d2832f3745",
+          "carpet": "f84a4878aae6718d8764400631cec5ef38faeb1cbd7978be302fedd983903eab",
+          "wood": "3ba106cb0aeca4bcec66dbccb95006e31b65f31cf5a62b922d4a53b9950c4dc9",
+          "zipper": "4c698c8cc4e215ea5b81f879383f52488689d4b97fad8011a0da9eba8a2073d6"
+        }
+      },
+      "config": {
+        "scope": "pure CSV post-processing on frozen experiments/exp16_e5_external/per_image_scores_<class>.csv and calibration_<class>.json; no model run, no app/frozen asset changes",
+        "categories": [
+          "leather",
+          "carpet",
+          "wood",
+          "zipper"
+        ],
+        "k_values": [
+          5,
+          10
+        ],
+        "repeats": 2000,
+        "sampling": "without_replacement_from_test_good; calibration_subset_strictly_excluded_from_FPR_eval; TPR_evaluated_on_all_test_anomalous",
+        "quantile_definition": "numpy.quantile(scores, 0.95, method='linear') matching thesis eq (4-1)",
+        "decision_rule": "score > t_p95 (strict inequality, identical to E5/S1)",
+        "modes": [
+          "center224",
+          "four_window_agg2"
+        ],
+        "baseline_control": "train_good_holdout20_seed42 t_p95 from experiments/exp16_e5_external/calibration_<class>.json",
+        "reported_summary": "median (P50) and 95% empirical interval [P2.5, P97.5]",
+        "branch_criterion_positive": "at k=10, 4-class macro median FPR <= 0.15 AND macro median TPR >= 0.90 for both modes",
+        "fundamental_limitation": "within-batch simulation (calibration and evaluation normal images drawn from the same test/good batch, not an independent field batch); small-sample wide intervals",
+        "registered_before_any_sim_results": true
+      },
+      "seed": {
+        "base_seed": 20261210,
+        "formula": "20261210 + cat_idx * 1000 + k (cat_idx in {0:leather, 1:carpet, 2:wood, 3:zipper})"
+      },
+      "run_date": "2026-12-10",
+      "run_window": "2026-12-10T10:08:34+08:00 (method freeze) -> 2026-12-10T10:10:04+08:00 (sim complete)",
+      "dataset_tag": "external_4_texture_test_within_batch_sim",
+      "dataset_detail": "experiments/exp16_e5_external/per_image_scores_{leather,carpet,wood,zipper}.csv (pure CSV post-processing, within-batch normal split k∈{5,10}, R=2000 repeats; holdout_421 untouched).",
+      "branch_outcome": {
+        "criterion": "at k=10, 4-class macro median FPR <= 0.15 AND macro median TPR >= 0.90 for both modes",
+        "center224_k10_fpr_p50": 0.11742424242424242,
+        "four_window_agg2_k10_fpr_p50": 0.11363636363636363,
+        "center224_k10_tpr_p50": 0.9782948572687502,
+        "four_window_agg2_k10_tpr_p50": 0.9691597425487049,
+        "passed_positive_branch": true,
+        "label": "positive_exploratory_support"
+      },
+      "status": "registered_post_hoc_exploratory_simulation",
+      "notes": "事后探索性仿真（非冻结实验，METHOD.md 冻结于 2026-12-10T10:08:34+08:00 且 SHA-256 校验零改动）。4 个漂移纹理类（leather/carpet/wood/zipper）现状训练留出 t_p95 宏均实际 FPR：中心 0.4546 / 四窗口 0.5182（TPR 0.9979 / 0.9972）。现场重标定 k=5 宏均中位 FPR：中心 0.1782 [0.0581, 0.3634] / 四窗口 0.1782 [0.0463, 0.3665]（中位 TPR 0.9825 / 0.9776）；k=10 宏均中位 FPR：中心 0.1174 [0.0366, 0.2513] / 四窗口 0.1136 [0.0253, 0.2601]（中位 TPR 0.9783 / 0.9692）。分支结论：positive_exploratory_support。根本局限：within-batch 仿真（标定图与评价图来自同一 test/good 批次），且 k=5/10 小样本区间较宽。"
+    },
+    {
+      "result_id": "e13_fullbank_supplement",
+      "experiment_stage": "E13 补全（AnomalyDINO 全量 80% 参考库 screw/metal_nut 同台 CPU 预测段耗时与峰值内存，dev_182）",
+      "paper_ref": [
+        "第5.2节 / 表5.3（AnomalyDINO 足量正常参考条件下的 CPU 预测段延迟、峰值内存与磁盘占用界定）",
+        "第5.2节 / 附录 D4（与 E13 4-shot 8-rot 及 PatchCore M0'/Bc(4)' 同台对照）"
+      ],
+      "result_files": [
+        "experiments/exp24_e13_fullbank/SUMMARY.md",
+        "experiments/exp24_e13_fullbank/e13_fullbank_summary.json",
+        "experiments/exp24_e13_fullbank/e13_fullbank_comparison_table.csv",
+        "experiments/exp24_e13_fullbank/dev182_e13_fullbank_per_image_timing.csv",
+        "experiments/exp24_e13_fullbank/peak_memory_records.csv",
+        "experiments/exp24_e13_fullbank/anomalydino_banks/banks_meta.json",
+        "experiments/exp24_e13_fullbank/frozen_assets_before.json",
+        "experiments/exp24_e13_fullbank/frozen_assets_after.json",
+        "experiments/exp24_e13_fullbank/snapshot_frozen_assets.py",
+        "experiments/exp24_e13_fullbank/prepare_fullbank.py",
+        "experiments/exp24_e13_fullbank/bench_e13_fullbank_worker.py",
+        "experiments/exp24_e13_fullbank/run_e13_fullbank.py",
+        "experiments/exp24_e13_fullbank/resume_screw_r3.py",
+        "experiments/exp24_e13_fullbank/summarize_e13_fullbank.py",
+        "experiments/exp24_e13_fullbank/register_manifest.py",
+        "experiments/exp24_e13_fullbank/raw_anomalydino_screw_pytorch.csv",
+        "experiments/exp24_e13_fullbank/meta_anomalydino_screw_pytorch.json",
+        "experiments/exp24_e13_fullbank/anomalydino_banks/screw/references.json",
+        "experiments/exp24_e13_fullbank/anomalydino_banks/screw/identity.json",
+        "experiments/exp24_e13_fullbank/anomalydino_banks/screw/build_meta.json",
+        "experiments/exp24_e13_fullbank/anomalydino_banks/screw/bank/bank.npy",
+        "experiments/exp24_e13_fullbank/anomalydino_banks/screw/bank/bank.json",
+        "experiments/exp24_e13_fullbank/raw_anomalydino_metal_nut_pytorch.csv",
+        "experiments/exp24_e13_fullbank/meta_anomalydino_metal_nut_pytorch.json",
+        "experiments/exp24_e13_fullbank/anomalydino_banks/metal_nut/references.json",
+        "experiments/exp24_e13_fullbank/anomalydino_banks/metal_nut/identity.json",
+        "experiments/exp24_e13_fullbank/anomalydino_banks/metal_nut/build_meta.json",
+        "experiments/exp24_e13_fullbank/anomalydino_banks/metal_nut/bank/bank.npy",
+        "experiments/exp24_e13_fullbank/anomalydino_banks/metal_nut/bank/bank.json"
+      ],
+      "git_commit": "c0dc5208cbc1cacc80409d743bcfd6a01da04a3a",
+      "git_dirty": true,
+      "bank_id": [
+        "AnomalyDINO_full80pct_screw_rot8 (256 imgs, seed=42 split)",
+        "AnomalyDINO_full80pct_metal_nut_rot8 (176 imgs, seed=42 split)"
+      ],
+      "bank_sha256": {
+        "screw": "e6b62030a4af59772cedd884e232891353b2dfccb0b08044a1306256d627ec5b",
+        "metal_nut": "b049acd31de460842eb7c5445e7d3bde2d13528773ee3cf431a3eeae1cec7ee9"
+      },
+      "config": {
+        "supplement_to_result_id": "exp21_e13_cpu_compare",
+        "scope": "dev_182_cpu_benchmark_only (zero holdout_421 access; zero modification to delivered banks, thresholds, or app code)",
+        "predict_stage_definition": "resize_norm_ms + backbone_ms + scoring_ms + aggregation_ms (excludes io_decode, HTTP, heatmap, persist, and cold init)",
+        "aggregation_protocol": "E13-identical 3-round median over dev_182 (n=182 x 3 rounds = 546 rows per category, 0 duplicates); pooled-546 cross-check included in SUMMARY.md",
+        "split_source": "experiments/exp8_pb_bank_thresholds/split_lists.json (seed=42, 80% train/good)",
+        "threads": {
+          "torch_num_threads": 4,
+          "faiss_omp_max_threads": 1
+        },
+        "repeats": 3,
+        "warmup_per_cat": 2,
+        "ac_online": true,
+        "process_isolation": "separate OS subprocess per category for bank build, per-category mem_probe, and dev_182 x 3 rounds timing (never co-resident)",
+        "bank_assets": {
+          "screw": {
+            "bank_npy_path": "experiments/exp24_e13_fullbank/anomalydino_banks/screw/bank/bank.npy",
+            "bank_sha256": "e6b62030a4af59772cedd884e232891353b2dfccb0b08044a1306256d627ec5b",
+            "bank_shape": [
+              2097152,
+              384
+            ],
+            "bank_npy_bytes": 3221225600,
+            "bank_npy_mib": 3072.0001,
+            "bank_npy_gib": 3.0,
+            "build_images_count": 256
+          },
+          "metal_nut": {
+            "bank_npy_path": "experiments/exp24_e13_fullbank/anomalydino_banks/metal_nut/bank/bank.npy",
+            "bank_sha256": "b049acd31de460842eb7c5445e7d3bde2d13528773ee3cf431a3eeae1cec7ee9",
+            "bank_shape": [
+              1441792,
+              384
+            ],
+            "bank_npy_bytes": 2214592640,
+            "bank_npy_mib": 2112.0001,
+            "bank_npy_gib": 2.0625,
+            "build_images_count": 176
+          }
+        },
+        "timing_assets": {
+          "screw": {
+            "raw_csv": "experiments/exp24_e13_fullbank/raw_anomalydino_screw_pytorch.csv",
+            "meta_json": "experiments/exp24_e13_fullbank/meta_anomalydino_screw_pytorch.json",
+            "total_rows": 546,
+            "duplicate_rows": 0,
+            "started_at": "2026-12-09T20:14:45+08:00",
+            "finished_at": "2026-12-09T22:44:46+08:00",
+            "ac_online": true
+          },
+          "metal_nut": {
+            "raw_csv": "experiments/exp24_e13_fullbank/raw_anomalydino_metal_nut_pytorch.csv",
+            "meta_json": "experiments/exp24_e13_fullbank/meta_anomalydino_metal_nut_pytorch.json",
+            "total_rows": 546,
+            "duplicate_rows": 0,
+            "started_at": "2026-12-10T10:19:42+08:00",
+            "finished_at": "2026-12-10T11:51:39+08:00",
+            "ac_online": true
+          }
+        },
+        "verification": {
+          "all_match_before": true,
+          "frozen_files_checked": 47,
+          "app_guard_files_checked": 7,
+          "datasets_checked": 5,
+          "split_files_checked": 3,
+          "holdout_access_log_lines": 22,
+          "holdout_log_unchanged": true
+        },
+        "reproducibility_policy": "耗时与内存类指标受 CPU 热稳态与系统负载波动影响，复现时仅从原始计时日志与 CSV 重新汇总，不重新执行耗时基准测试。"
+      },
+      "seed": {
+        "split_seed": 42,
+        "anomalydino_shot": -1,
+        "anomalydino_rotation": true
+      },
+      "run_date": "2026-12-10",
+      "run_window": "2026-12-09T19:52:40+08:00 – 2026-12-10T13:07:53+08:00",
+      "dataset_tag": "dev",
+      "dataset_detail": "splits/dev_182.json (182 images x 3 repeats per full-bank category; holdout_421 untouched).",
+      "status": "registered_e13_fullbank_supplement",
+      "notes": "E13 补全（非新实验编号），与 exp21_e13_cpu_compare 完全同口径（dev_182 n=182、预热2次、连续3轮取中位、torch 4线程/FAISS 1线程、AC在线、循环外预加载库与FAISS索引）。 使用与 PatchCore M0'/Bc(4)' 完全相同的 seed=42 80% 建库图清单（screw 256张、metal_nut 176张，8方向旋转）。 screw (256图×8旋, 2097152x384, 3221225600 B = 3.0000 GiB): 3轮中位 P50=14841.71 ms (P95=15067.97 ms, 均值=14846.40±134.94 ms; 546行合并P50=14829.68 ms), backbone均值=204.25 ms, scoring均值=14635.87 ms (98.6%), 单类VmHWM中位=6644.32 MiB [6642.36, 6647.45], 3轮进程VmHWM=6645.51 MiB。 metal_nut (176图×8旋, 1441792x384, 2214592640 B = 2.0625 GiB): 3轮中位 P50=9947.61 ms (P95=10208.03 ms, 均值=9983.68±84.81 ms; 546行合并P50=9951.85 ms), backbone均值=197.63 ms, scoring均值=9780.03 ms (98.0%), 单类VmHWM中位=4714.81 MiB [4714.66, 4720.22], 3轮进程VmHWM=4730.09 MiB。 47/47 冻结资产 + 7/7 app 守卫 + 5/5 数据集 + 3/3 划分文件零改动；holdout_421 未访问（holdout_access_log 保持 22 行）。"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schema": "patchcore-repro-run-summary-v1",
+  "generated_at": "2026-12-09T17:00:25+08:00",
+  "smoke": false,
+  "banks_config_path": "results/final/banks_config.json",
+  "active_pair": {
+    "center": "M0'",
+    "four_window": "Bc(4)'"
+  },
+  "backend": "onnx",
+  "thresholds_path": "app/system/reference_thresholds.json",
+  "thresholds_sha256": "2b4947b1f59ccebf1f45524316e37c13d747358ee84bcf4c1ac39a2ee18fd4ab",
+  "bank_sha256": {
+    "center": {
+      "metal_nut": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7",
+      "screw": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+      "cable": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8",
+      "transistor": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988",
+      "grid": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a"
+    },
+    "four_window": {
+      "metal_nut": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+      "screw": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+      "cable": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+      "transistor": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+      "grid": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376"
+    }
+  },
+  "timing_seconds": {
+    "dev_182": 574.2420734299994,
+    "holdout_421": 1306.7711549650012,
+    "eval_total": 1881.0132283950006
+  },
+  "all_assets_unchanged": true,
+  "consistency_checks": {},
+  "outputs": [
+    {
+      "path": "results/final/tables/sec5_4_3_dev182_main.csv",
+      "rows": 14,
+      "sha256": "5f6066d743011100571c82bc088c30c69c9d58ce37841a67ae4a4ad914bcb052"
+    },
+    {
+      "path": "results/final/tables/table5_6_holdout421_main.csv",
+      "rows": 12,
+      "sha256": "429ac787d393d1d8c9b8e02b1878f96b23c4bc413284450bc3db6f4266cddda0"
+    },
+    {
+      "path": "results/final/tables/table5_7_holdout421_threshold_transfer.csv",
+      "rows": 4,
+      "sha256": "2673e0fb7825272eed03dd5105915f17b12b6e4722b682ae8c5c3d902099d2e5"
+    },
+    {
+      "path": "results/final/tables/table5_7_holdout421_threshold_transfer_per_category.csv",
+      "rows": 20,
+      "sha256": "74fe662d7f255cbd56cf149e142f422fbe8a3edb84bd2044ec04d23aa07f4f9d"
+    },
+    {
+      "path": "results/final/tables/table5_8_dev182_agg_ablation.csv",
+      "rows": 4,
+      "sha256": "e91ebf9a45cbdb059a938f8cd9d060e50460a82ae41eb15ec877c443e3ee0cea"
+    },
+    {
+      "path": "results/final/tables/fig5_15_holdout421_agg0_vs_agg2.csv",
+      "rows": 6,
+      "sha256": "10f81b6643ecb2a818f90af20b68b1fcf16775dad63467f915c31119aa372aff"
+    },
+    {
+      "path": "results/final/tables/online_paired_comparison_bootstrap.csv",
+      "rows": 36,
+      "sha256": "11e98c9e77710cd6a72bd0e214b6c02bc0b0c386153fa139c74807bf0481f17b"
+    },
+    {
+      "path": "results/final/tables/gt_border_coverage_summary.csv",
+      "rows": 12,
+      "sha256": "deab5e7a3fa6a48bc5153566473fc7b10257a328af2e1c13f57e4dda657eb362"
+    },
+    {
+      "path": "results/final/tables/gt_border_coverage_per_image.csv",
+      "rows": 401,
+      "sha256": "10710bf923567d6f6ebd6704565eef82b76d939913c4431ba3357b7db5e4d24a"
+    },
+    {
+      "path": "results/final/tables/example_images_retest.csv",
+      "rows": 7,
+      "sha256": "d36b22c91fd0f4d6b999ff01a69c6f70329b3c5e8f242211db88ef5006999e3c"
+    },
+    {
+      "path": "results/final/tables/dev182_per_image_scores.csv",
+      "rows": 182,
+      "sha256": "6c1263103af9219db74fabd3bdd5d562b907e10950aa7722eb89ee9812b16e62"
+    },
+    {
+      "path": "results/final/tables/holdout421_per_image_scores.csv",
+      "rows": 421,
+      "sha256": "1fe0e09ac61bf45f454c1e62b422ceca11b320dc97b64b967775ca39b7219f70"
+    }
+  ]
+}

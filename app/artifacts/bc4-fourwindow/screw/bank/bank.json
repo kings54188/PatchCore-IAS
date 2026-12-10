@@ -1,0 +1,103 @@
+{
+  "bank_file_sha256": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+  "bank_raw_sha256": "9af0d93f95c4f2e26897d18e5df4ace9440a2cd2e7ff1eb824ce6d50aac81515",
+  "dtype": "float32",
+  "identity": {
+    "bank_type": "bc4_four_window",
+    "bn_mode": "v1_legacy_43_129_0",
+    "category": "screw",
+    "config": {
+      "augmentation": false,
+      "backbone": "wide_resnet50_2",
+      "bn_mode": "v1_legacy_43_129_0",
+      "coreset_ratio": 0.03125062280771684,
+      "crop": 224,
+      "embedding_dimension": 1024,
+      "extraction_backend": "onnx_cpu_fp32",
+      "k": 1,
+      "layers": [
+        "layer2",
+        "layer3"
+      ],
+      "number_of_starting_points": 10,
+      "patchsize": 3,
+      "projection_dim": 128,
+      "resize": 256,
+      "sampler": "approx_greedy_coreset",
+      "seed": 0,
+      "target_vectors": 25088,
+      "tiles": [
+        [
+          0,
+          0
+        ],
+        [
+          32,
+          0
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          32,
+          32
+        ]
+      ],
+      "use_backbone_rng_offset": true,
+      "weights": "IMAGENET1K_V1"
+    },
+    "coreset_ratio": 0.03125062280771684,
+    "manifest_sha256": "9872f05c1080da92fa8247bbe42de4ccb7fc701d510a42fecce49d6f8bd2f954",
+    "onnx_model_sha256": "3e5d6dcff01b7f0d8213fc51be32ab5770bb2d9cd562793d49fc8710bf27b85e",
+    "patchcore_commit": "fcaa92f124fb1ad74a7acf56726decd4b27cbcad",
+    "seed": 0,
+    "split_lists_sha256": "d452b55ce410583faef35a7a6ba4e393778f59c329c25a7878329f0ed858eab3",
+    "target_vectors": 25088,
+    "tiles": [
+      [
+        0,
+        0
+      ],
+      [
+        32,
+        0
+      ],
+      [
+        0,
+        32
+      ],
+      [
+        32,
+        32
+      ]
+    ],
+    "train_images_count": 256,
+    "train_split_fraction": 0.8,
+    "train_split_policy": "holdout_80_20_seed42",
+    "train_split_seed": 42,
+    "use_backbone_rng_offset": true,
+    "weights_sha256": "95faca4d11227dddf8633dbb5ff6c8a9003c1aa5b8945c73834b8007b10950b8"
+  },
+  "schema": "m0-bank-v1",
+  "shape": [
+    25088,
+    1024
+  ],
+  "statistics": {
+    "build_seconds": 429.9657672510002,
+    "candidate_patches": 802816,
+    "coreset_ratio": 0.03125062280771684,
+    "coreset_seconds": 321.7076601560002,
+    "coreset_vectors": 25088,
+    "dimension": 1024,
+    "extract_seconds": 107.72244869399947,
+    "per_tile_patch_grid": [
+      28,
+      28
+    ],
+    "tiles_per_image": 4,
+    "train_images": 256,
+    "train_split_policy": "holdout_80_20_seed42"
+  }
+}

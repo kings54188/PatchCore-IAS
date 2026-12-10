@@ -1,0 +1,124 @@
+{
+  "schema": "patchcore-thesis-banks-config-v1",
+  "updated_at": "2026-12-07T19:37:00+08:00",
+  "description": "交付库与复现脚本统一配置。自 E1 起交付中心库切换为 M0'（80% train/good seed=42 重建，20% 留出 n=249 标定阈值），与 Bc(4)' 同口径；原 M0 库文件保持只读不动并保留于 archived_banks 归档记录中。",
+  "active_pair": {
+    "center": "M0'",
+    "four_window": "Bc(4)'"
+  },
+  "backend": "onnx",
+  "thresholds": {
+    "path": "app/system/reference_thresholds.json",
+    "sha256": "2b4947b1f59ccebf1f45524316e37c13d747358ee84bcf4c1ac39a2ee18fd4ab",
+    "center_protocol_key": "center224",
+    "four_window_protocol_key": "four_window_agg2"
+  },
+  "center": {
+    "bank_id": "M0'",
+    "protocol": "center224",
+    "bank_type": "m0prime_center224",
+    "data_ratio": "80% train/good (992 images, seed=42)",
+    "threshold_source": "20% held-out train/good calibration (n=249, seed=42)",
+    "categories": {
+      "metal_nut": {
+        "group_dir": "app/artifacts/m0prime-centre/metal_nut",
+        "vectors": 17248,
+        "bank_npy_sha256": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7"
+      },
+      "screw": {
+        "group_dir": "app/artifacts/m0prime-centre/screw",
+        "vectors": 25088,
+        "bank_npy_sha256": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb"
+      },
+      "cable": {
+        "group_dir": "app/artifacts/m0prime-centre/cable",
+        "vectors": 17561,
+        "bank_npy_sha256": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8"
+      },
+      "transistor": {
+        "group_dir": "app/artifacts/m0prime-centre/transistor",
+        "vectors": 16699,
+        "bank_npy_sha256": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988"
+      },
+      "grid": {
+        "group_dir": "app/artifacts/m0prime-centre/grid",
+        "vectors": 20697,
+        "bank_npy_sha256": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a"
+      }
+    }
+  },
+  "four_window": {
+    "bank_id": "Bc(4)'",
+    "protocol": "four_window_agg2",
+    "bank_type": "bc4_four_window",
+    "agg_rule": "Agg-2 (K=256)",
+    "data_ratio": "80% train/good (992 images, seed=42)",
+    "threshold_source": "20% held-out train/good calibration (n=249, seed=42)",
+    "categories": {
+      "metal_nut": {
+        "group_dir": "app/artifacts/bc4-fourwindow/metal_nut",
+        "vectors": 17248,
+        "bank_npy_sha256": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8"
+      },
+      "screw": {
+        "group_dir": "app/artifacts/bc4-fourwindow/screw",
+        "vectors": 25088,
+        "bank_npy_sha256": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c"
+      },
+      "cable": {
+        "group_dir": "app/artifacts/bc4-fourwindow/cable",
+        "vectors": 17561,
+        "bank_npy_sha256": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89"
+      },
+      "transistor": {
+        "group_dir": "app/artifacts/bc4-fourwindow/transistor",
+        "vectors": 16699,
+        "bank_npy_sha256": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e"
+      },
+      "grid": {
+        "group_dir": "app/artifacts/bc4-fourwindow/grid",
+        "vectors": 20697,
+        "bank_npy_sha256": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376"
+      }
+    }
+  },
+  "archived_banks": {
+    "M0": {
+      "bank_id": "M0",
+      "status": "archived_readonly",
+      "superseded_by": "M0'",
+      "archived_at": "2026-12-07T19:37:00+08:00",
+      "protocol": "center224",
+      "bank_type": "m0_center224",
+      "data_ratio": "100% train/good (1241 images)",
+      "threshold_source": "dev_182 normal (n=60)",
+      "categories": {
+        "metal_nut": {
+          "group_dir": "app/artifacts/m0-metal-nut-20261109-1045/metal_nut",
+          "vectors": 17248,
+          "bank_npy_sha256": "acf411cc91e36a9b804a805db2ba5bc4d715fd4f4ad8003ffd933b43ac0ae51f"
+        },
+        "screw": {
+          "group_dir": "app/artifacts/stage-d-20261109/returned/results/screw",
+          "vectors": 25088,
+          "bank_npy_sha256": "db9159a84bf0c93308b4c9d92ec5d6f46365531f78c09029756ac525c83061e6"
+        },
+        "cable": {
+          "group_dir": "app/artifacts/stage-d-20261109/returned/results/cable",
+          "vectors": 17561,
+          "bank_npy_sha256": "4cdd2859c0e6dfed1851d436eeb40e12e6ef9ce83989b8573216ba7067faea65"
+        },
+        "transistor": {
+          "group_dir": "app/artifacts/stage-d-20261109/returned/results/transistor",
+          "vectors": 16699,
+          "bank_npy_sha256": "39931ae3c0331b129da8ae95ac70574abfa34b505316cde5b6fd5b498059b8c9"
+        },
+        "grid": {
+          "group_dir": "app/artifacts/stage-d-20261109/returned/results/grid",
+          "vectors": 20697,
+          "bank_npy_sha256": "e89ee387c7f9d4401a0510abb60c42fe11df7db48492ce0e36a280813c7c7605"
+        }
+      }
+    }
+  }
+}

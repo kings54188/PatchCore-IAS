@@ -1,0 +1,46 @@
+{
+  "schema": "exp16-e5-category-calibration-v1",
+  "generated_at": "2026-12-08T11:51:15+08:00",
+  "category": "leather",
+  "calibration_source": "train_good_holdout20_seed42",
+  "split_seed": 42,
+  "calibration_normal_count": 49,
+  "backend": "onnx",
+  "elapsed_seconds": 101.1907660500001,
+  "center224": {
+    "bank_type": "m0prime_center224",
+    "bank_vectors": 19208,
+    "bank_sha256": "6901a135da1f9dd27876c368fcf3a50b8df8184da185f837402f2121968b7e9b",
+    "n": 49,
+    "t_p95": 1.24594669342041,
+    "t_max": 1.3620319366455078,
+    "min": 0.9407682418823242,
+    "median": 1.061945915222168,
+    "mean": 1.0781254865685288,
+    "std": 0.08759955216957903
+  },
+  "four_window_agg2": {
+    "bank_type": "bc4_four_window",
+    "bank_vectors": 19208,
+    "bank_sha256": "e63a5e7f3fd2a05ddc5e39f7024fc8ffcf511b01ef764ae68fa967d2832f3745",
+    "n": 49,
+    "t_p95": 1.1075176824815571,
+    "t_max": 1.189327557105571,
+    "min": 0.839791510719806,
+    "median": 0.9516411984805018,
+    "mean": 0.9715671213723871,
+    "std": 0.07448415956227074
+  },
+  "four_window_agg0_diagnostic": {
+    "bank_type": "bc4_four_window",
+    "bank_vectors": 19208,
+    "bank_sha256": "e63a5e7f3fd2a05ddc5e39f7024fc8ffcf511b01ef764ae68fa967d2832f3745",
+    "n": 49,
+    "t_p95": 1.2698034286499018,
+    "t_max": 1.3966336250305176,
+    "min": 0.9813165664672852,
+    "median": 1.101318359375,
+    "mean": 1.124946000624676,
+    "std": 0.07956037925701541
+  }
+}

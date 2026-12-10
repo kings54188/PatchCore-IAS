@@ -1,0 +1,25 @@
+# Datasets (obtain separately; not distributed). Root-anchored on purpose:
+# the vendored PatchCore code has its own datasets/ package, which must stay tracked.
+/datasets/
+/datasets-mvtec/
+/data/
+/mvtec/
+
+# Model files (downloaded / converted; not distributed)
+*.pth
+*.onnx
+*.pt
+*.bin
+/app/weights/
+/app/system/models/
+
+# Runtime state
+/runtime/
+*.db
+*.sqlite
+__pycache__/
+*.pyc
+*.pyo
+*.log
+/.venv/
+/venv/

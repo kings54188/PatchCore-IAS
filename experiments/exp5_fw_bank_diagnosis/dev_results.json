@@ -1,0 +1,480 @@
+{
+  "schema": "exp5-online-fourwindow-dev182-v1",
+  "started_at": "2026-12-07T13:53:09+08:00",
+  "finished_at": "2026-12-07T14:10:06+08:00",
+  "total_seconds": 1016.9785404119993,
+  "config": {
+    "inference_module": "app/src/adrepro/system_inference.py",
+    "four_window_method": "FullShotPredictor.predict_four_window",
+    "backend": "onnx",
+    "tiles": [
+      [
+        0,
+        0
+      ],
+      [
+        32,
+        0
+      ],
+      [
+        0,
+        32
+      ],
+      [
+        32,
+        32
+      ]
+    ],
+    "canvas_size": [
+      256,
+      256
+    ],
+    "tile_size": [
+      224,
+      224
+    ],
+    "agg2_top_k": 256,
+    "split_file": "splits/dev_182.json",
+    "data_root": "/home/k/projects/patchcore-thesis/datasets-mvtec",
+    "categories": [
+      "metal_nut",
+      "screw",
+      "cable",
+      "transistor",
+      "grid"
+    ],
+    "m0_banks": {
+      "metal_nut": {
+        "artifacts_present": true,
+        "bank_vectors": 17248,
+        "bank_dim": 1024,
+        "bank_bytes": 70647936,
+        "bank_sha256": "acf411cc91e36a9b804a805db2ba5bc4d715fd4f4ad8003ffd933b43ac0ae51f",
+        "bank_path": "app/artifacts/m0-metal-nut-20261109-1045/metal_nut/bank/bank.npy",
+        "file_sha256_runtime": "acf411cc91e36a9b804a805db2ba5bc4d715fd4f4ad8003ffd933b43ac0ae51f"
+      },
+      "screw": {
+        "artifacts_present": true,
+        "bank_vectors": 25088,
+        "bank_dim": 1024,
+        "bank_bytes": 102760576,
+        "bank_sha256": "db9159a84bf0c93308b4c9d92ec5d6f46365531f78c09029756ac525c83061e6",
+        "bank_path": "app/artifacts/stage-d-20261109/returned/results/screw/bank/bank.npy",
+        "file_sha256_runtime": "db9159a84bf0c93308b4c9d92ec5d6f46365531f78c09029756ac525c83061e6"
+      },
+      "cable": {
+        "artifacts_present": true,
+        "bank_vectors": 17561,
+        "bank_dim": 1024,
+        "bank_bytes": 71929984,
+        "bank_sha256": "4cdd2859c0e6dfed1851d436eeb40e12e6ef9ce83989b8573216ba7067faea65",
+        "bank_path": "app/artifacts/stage-d-20261109/returned/results/cable/bank/bank.npy",
+        "file_sha256_runtime": "4cdd2859c0e6dfed1851d436eeb40e12e6ef9ce83989b8573216ba7067faea65"
+      },
+      "transistor": {
+        "artifacts_present": true,
+        "bank_vectors": 16699,
+        "bank_dim": 1024,
+        "bank_bytes": 68399232,
+        "bank_sha256": "39931ae3c0331b129da8ae95ac70574abfa34b505316cde5b6fd5b498059b8c9",
+        "bank_path": "app/artifacts/stage-d-20261109/returned/results/transistor/bank/bank.npy",
+        "file_sha256_runtime": "39931ae3c0331b129da8ae95ac70574abfa34b505316cde5b6fd5b498059b8c9"
+      },
+      "grid": {
+        "artifacts_present": true,
+        "bank_vectors": 20697,
+        "bank_dim": 1024,
+        "bank_bytes": 84775040,
+        "bank_sha256": "e89ee387c7f9d4401a0510abb60c42fe11df7db48492ce0e36a280813c7c7605",
+        "bank_path": "app/artifacts/stage-d-20261109/returned/results/grid/bank/bank.npy",
+        "file_sha256_runtime": "e89ee387c7f9d4401a0510abb60c42fe11df7db48492ce0e36a280813c7c7605"
+      }
+    },
+    "m0_banks_unchanged": true
+  },
+  "counts": {
+    "total": 182,
+    "normal": 60,
+    "anomaly": 122,
+    "per_category": {
+      "metal_nut": {
+        "total": 36,
+        "normal": 7,
+        "anomaly": 29
+      },
+      "screw": {
+        "total": 48,
+        "normal": 12,
+        "anomaly": 36
+      },
+      "cable": {
+        "total": 45,
+        "normal": 17,
+        "anomaly": 28
+      },
+      "transistor": {
+        "total": 30,
+        "normal": 18,
+        "anomaly": 12
+      },
+      "grid": {
+        "total": 23,
+        "normal": 6,
+        "anomaly": 17
+      }
+    }
+  },
+  "online_four_window_m0_agg2": {
+    "per_category": {
+      "metal_nut": {
+        "image_auroc": 0.9310344827586208,
+        "image_ap": 0.9840176220598911,
+        "normal_max": 3.821166100911796,
+        "min_anomaly": 3.3374976282939315,
+        "margin": -0.4836684726178646,
+        "fpr_at_tpr1_float": 0.5714285714285714,
+        "fpr_at_tpr1_count": {
+          "fp": 4,
+          "n_norm": 7
+        }
+      },
+      "screw": {
+        "image_auroc": 0.7106481481481481,
+        "image_ap": 0.8821181006182597,
+        "normal_max": 2.7947554429993033,
+        "min_anomaly": 1.3883979944512248,
+        "margin": -1.4063574485480785,
+        "fpr_at_tpr1_float": 0.8333333333333334,
+        "fpr_at_tpr1_count": {
+          "fp": 10,
+          "n_norm": 12
+        }
+      },
+      "cable": {
+        "image_auroc": 0.9957983193277311,
+        "image_ap": 0.9974929627023222,
+        "normal_max": 3.9581079157069325,
+        "min_anomaly": 3.8020257772877812,
+        "margin": -0.1560821384191513,
+        "fpr_at_tpr1_float": 0.058823529411764705,
+        "fpr_at_tpr1_count": {
+          "fp": 1,
+          "n_norm": 17
+        }
+      },
+      "transistor": {
+        "image_auroc": 1.0,
+        "image_ap": 1.0,
+        "normal_max": 3.1670067021623254,
+        "min_anomaly": 3.4702049624174833,
+        "margin": 0.30319826025515795,
+        "fpr_at_tpr1_float": 0.0,
+        "fpr_at_tpr1_count": {
+          "fp": 0,
+          "n_norm": 18
+        }
+      },
+      "grid": {
+        "image_auroc": 1.0,
+        "image_ap": 1.0,
+        "normal_max": 1.3942339336499572,
+        "min_anomaly": 1.4203058355487883,
+        "margin": 0.02607190189883113,
+        "fpr_at_tpr1_float": 0.0,
+        "fpr_at_tpr1_count": {
+          "fp": 0,
+          "n_norm": 6
+        }
+      }
+    },
+    "macro": {
+      "image_auroc": 0.9274961900469,
+      "image_ap": 0.9727257370760946,
+      "fpr_at_tpr1_float": 0.29271708683473385,
+      "margin": -0.3433675794862211,
+      "normal_max": 3.027054019086063,
+      "min_anomaly": 2.6836864395998417
+    }
+  },
+  "online_four_window_m0_diagnostics": {
+    "agg0": {
+      "per_category": {
+        "metal_nut": {
+          "image_auroc": 0.8817733990147784,
+          "image_ap": 0.9743232637882738,
+          "normal_max": 4.536275863647461,
+          "min_anomaly": 3.838470458984375,
+          "margin": -0.6978054046630859,
+          "fpr_at_tpr1_float": 0.8571428571428571,
+          "fpr_at_tpr1_count": {
+            "fp": 6,
+            "n_norm": 7
+          }
+        },
+        "screw": {
+          "image_auroc": 0.7453703703703703,
+          "image_ap": 0.9064234152481505,
+          "normal_max": 3.497054100036621,
+          "min_anomaly": 1.983170509338379,
+          "margin": -1.5138835906982422,
+          "fpr_at_tpr1_float": 1.0,
+          "fpr_at_tpr1_count": {
+            "fp": 12,
+            "n_norm": 12
+          }
+        },
+        "cable": {
+          "image_auroc": 0.9915966386554622,
+          "image_ap": 0.9951559934318555,
+          "normal_max": 4.645003318786621,
+          "min_anomaly": 4.549315452575684,
+          "margin": -0.0956878662109375,
+          "fpr_at_tpr1_float": 0.11764705882352941,
+          "fpr_at_tpr1_count": {
+            "fp": 2,
+            "n_norm": 17
+          }
+        },
+        "transistor": {
+          "image_auroc": 0.962962962962963,
+          "image_ap": 0.9569444444444447,
+          "normal_max": 4.263893127441406,
+          "min_anomaly": 4.031953811645508,
+          "margin": -0.23193931579589844,
+          "fpr_at_tpr1_float": 0.2222222222222222,
+          "fpr_at_tpr1_count": {
+            "fp": 4,
+            "n_norm": 18
+          }
+        },
+        "grid": {
+          "image_auroc": 0.9803921568627452,
+          "image_ap": 0.9938080495356039,
+          "normal_max": 1.9448585510253906,
+          "min_anomaly": 1.8955001831054688,
+          "margin": -0.049358367919921875,
+          "fpr_at_tpr1_float": 0.3333333333333333,
+          "fpr_at_tpr1_count": {
+            "fp": 2,
+            "n_norm": 6
+          }
+        }
+      },
+      "macro": {
+        "image_auroc": 0.9124191055732638,
+        "image_ap": 0.9653310332896657,
+        "fpr_at_tpr1_float": 0.5060690943043885,
+        "margin": -0.5177349090576172,
+        "normal_max": 3.7774169921875,
+        "min_anomaly": 3.2596820831298827
+      }
+    },
+    "agg1": {
+      "per_category": {
+        "metal_nut": {
+          "image_auroc": 0.9014778325123153,
+          "image_ap": 0.9781029779132244,
+          "normal_max": 4.0854902267456055,
+          "min_anomaly": 3.418517589569092,
+          "margin": -0.6669726371765137,
+          "fpr_at_tpr1_float": 0.7142857142857143,
+          "fpr_at_tpr1_count": {
+            "fp": 5,
+            "n_norm": 7
+          }
+        },
+        "screw": {
+          "image_auroc": 0.7222222222222222,
+          "image_ap": 0.8867779960994112,
+          "normal_max": 3.0372698307037354,
+          "min_anomaly": 1.4793710708618164,
+          "margin": -1.557898759841919,
+          "fpr_at_tpr1_float": 0.8333333333333334,
+          "fpr_at_tpr1_count": {
+            "fp": 10,
+            "n_norm": 12
+          }
+        },
+        "cable": {
+          "image_auroc": 0.9894957983193278,
+          "image_ap": 0.9940807246146511,
+          "normal_max": 4.125484466552734,
+          "min_anomaly": 3.894000768661499,
+          "margin": -0.23148369789123535,
+          "fpr_at_tpr1_float": 0.17647058823529413,
+          "fpr_at_tpr1_count": {
+            "fp": 3,
+            "n_norm": 17
+          }
+        },
+        "transistor": {
+          "image_auroc": 1.0,
+          "image_ap": 1.0,
+          "normal_max": 3.3740644454956055,
+          "min_anomaly": 3.560713052749634,
+          "margin": 0.18664860725402832,
+          "fpr_at_tpr1_float": 0.0,
+          "fpr_at_tpr1_count": {
+            "fp": 0,
+            "n_norm": 18
+          }
+        },
+        "grid": {
+          "image_auroc": 1.0,
+          "image_ap": 1.0,
+          "normal_max": 1.466192603111267,
+          "min_anomaly": 1.5377998352050781,
+          "margin": 0.07160723209381104,
+          "fpr_at_tpr1_float": 0.0,
+          "fpr_at_tpr1_count": {
+            "fp": 0,
+            "n_norm": 6
+          }
+        }
+      },
+      "macro": {
+        "image_auroc": 0.922639170610773,
+        "image_ap": 0.9717923397254573,
+        "fpr_at_tpr1_float": 0.34481792717086834,
+        "margin": -0.43961985111236573,
+        "normal_max": 3.2177003145217897,
+        "min_anomaly": 2.778080463409424
+      }
+    },
+    "center_only_agg2": {
+      "per_category": {
+        "metal_nut": {
+          "image_auroc": 0.9507389162561577,
+          "image_ap": 0.9880810014330016,
+          "normal_max": 3.5959670543670654,
+          "min_anomaly": 3.325943946838379,
+          "margin": -0.2700231075286865,
+          "fpr_at_tpr1_float": 0.2857142857142857,
+          "fpr_at_tpr1_count": {
+            "fp": 2,
+            "n_norm": 7
+          }
+        },
+        "screw": {
+          "image_auroc": 0.8009259259259259,
+          "image_ap": 0.9281088205856511,
+          "normal_max": 2.467261791229248,
+          "min_anomaly": 1.3883979320526123,
+          "margin": -1.0788638591766357,
+          "fpr_at_tpr1_float": 0.8333333333333334,
+          "fpr_at_tpr1_count": {
+            "fp": 10,
+            "n_norm": 12
+          }
+        },
+        "cable": {
+          "image_auroc": 1.0,
+          "image_ap": 0.9999999999999999,
+          "normal_max": 3.482926368713379,
+          "min_anomaly": 3.7879998683929443,
+          "margin": 0.30507349967956543,
+          "fpr_at_tpr1_float": 0.0,
+          "fpr_at_tpr1_count": {
+            "fp": 0,
+            "n_norm": 17
+          }
+        },
+        "transistor": {
+          "image_auroc": 1.0,
+          "image_ap": 1.0,
+          "normal_max": 2.882455825805664,
+          "min_anomaly": 3.4702048301696777,
+          "margin": 0.5877490043640137,
+          "fpr_at_tpr1_float": 0.0,
+          "fpr_at_tpr1_count": {
+            "fp": 0,
+            "n_norm": 18
+          }
+        },
+        "grid": {
+          "image_auroc": 0.9705882352941176,
+          "image_ap": 0.9911764705882353,
+          "normal_max": 1.3942339420318604,
+          "min_anomaly": 1.1597862243652344,
+          "margin": -0.23444771766662598,
+          "fpr_at_tpr1_float": 0.5,
+          "fpr_at_tpr1_count": {
+            "fp": 3,
+            "n_norm": 6
+          }
+        }
+      },
+      "macro": {
+        "image_auroc": 0.9444506154952401,
+        "image_ap": 0.9814732585213776,
+        "fpr_at_tpr1_float": 0.3238095238095238,
+        "margin": -0.13810243606567382,
+        "normal_max": 2.7645689964294435,
+        "min_anomaly": 2.6264665603637694
+      }
+    }
+  },
+  "timing": {
+    "total_seconds": 1016.9785404119993,
+    "holdout_wall_seconds_total": 701.1397489749925,
+    "dev_wall_seconds_total": 301.3008381109885,
+    "per_category": {
+      "metal_nut": {
+        "load_seconds": 0.6614075239995145,
+        "holdout_wall_seconds": 105.273257947003,
+        "holdout_model_seconds": 103.86298708297909,
+        "holdout_mean_ms_per_image": 1332.5728854051013,
+        "dev_wall_seconds": 47.7719274889987,
+        "dev_model_seconds": 47.120392966997315,
+        "dev_mean_ms_per_image": 1326.9979858055194,
+        "category_total_seconds": 155.77698557300027
+      },
+      "screw": {
+        "load_seconds": 0.3143279209998582,
+        "holdout_wall_seconds": 224.80565395999656,
+        "holdout_model_seconds": 223.06214305399226,
+        "holdout_mean_ms_per_image": 2007.1933389285407,
+        "dev_wall_seconds": 96.1010397509981,
+        "dev_model_seconds": 95.33332684500965,
+        "dev_mean_ms_per_image": 2002.1049948124603,
+        "category_total_seconds": 322.9519573740017
+      },
+      "cable": {
+        "load_seconds": 0.247516875000656,
+        "holdout_wall_seconds": 167.73845125799744,
+        "holdout_model_seconds": 166.08099954002137,
+        "holdout_mean_ms_per_image": 1597.5090595999754,
+        "dev_wall_seconds": 70.84714617799546,
+        "dev_model_seconds": 70.13904218002062,
+        "dev_mean_ms_per_image": 1574.3810261776769,
+        "category_total_seconds": 242.85922556300102
+      },
+      "transistor": {
+        "load_seconds": 0.2407027860008384,
+        "holdout_wall_seconds": 107.67420607800159,
+        "holdout_model_seconds": 106.55479609098984,
+        "holdout_mean_ms_per_image": 1538.2029439714513,
+        "dev_wall_seconds": 46.37227207999422,
+        "dev_model_seconds": 45.886173583006894,
+        "dev_mean_ms_per_image": 1545.742402666474,
+        "category_total_seconds": 157.0995829349995
+      },
+      "grid": {
+        "load_seconds": 0.2772883860016009,
+        "holdout_wall_seconds": 95.64817973199388,
+        "holdout_model_seconds": 94.81550358301138,
+        "holdout_mean_ms_per_image": 1739.0578133089796,
+        "dev_wall_seconds": 40.20845261300201,
+        "dev_model_seconds": 39.854848646984465,
+        "dev_mean_ms_per_image": 1748.1935918696527,
+        "category_total_seconds": 137.00423808699998
+      }
+    }
+  },
+  "artifacts": {
+    "dev_results_json": "experiments/exp5_fw_bank_diagnosis/dev_results.json",
+    "dev_per_image_scores_csv": "experiments/exp5_fw_bank_diagnosis/dev_per_image_scores.csv",
+    "argmax_locations_csv": "experiments/exp5_fw_bank_diagnosis/argmax_locations.csv",
+    "argmax_summary_json": "experiments/exp5_fw_bank_diagnosis/argmax_summary.json"
+  }
+}

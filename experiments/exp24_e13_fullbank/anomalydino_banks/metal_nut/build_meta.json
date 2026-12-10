@@ -1,0 +1,25 @@
+{
+  "category": "metal_nut",
+  "build_images_count": 176,
+  "rotation": true,
+  "rotation_count": 8,
+  "reused_existing": false,
+  "started_at": "2026-12-09T20:01:39+08:00",
+  "finished_at": "2026-12-09T20:07:48+08:00",
+  "build_seconds": 368.417,
+  "build_vmhwm_mib": 6809.562,
+  "references_json": "experiments/exp24_e13_fullbank/anomalydino_banks/metal_nut/references.json",
+  "references_sha256": "bda1ece726985af085914b151a74a05ea808cfe3f00905c9f0b1636a9c0403cc",
+  "identity_json": "experiments/exp24_e13_fullbank/anomalydino_banks/metal_nut/identity.json",
+  "bank_dir": "experiments/exp24_e13_fullbank/anomalydino_banks/metal_nut/bank",
+  "bank_npy_path": "experiments/exp24_e13_fullbank/anomalydino_banks/metal_nut/bank/bank.npy",
+  "bank_json_path": "experiments/exp24_e13_fullbank/anomalydino_banks/metal_nut/bank/bank.json",
+  "bank_npy_bytes": 2214592640,
+  "bank_npy_mib": 2112.0001,
+  "bank_npy_gib": 2.0625,
+  "bank_shape": [
+    1441792,
+    384
+  ],
+  "bank_sha256": "b049acd31de460842eb7c5445e7d3bde2d13528773ee3cf431a3eeae1cec7ee9"
+}

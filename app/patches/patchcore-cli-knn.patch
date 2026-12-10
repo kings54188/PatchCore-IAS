@@ -1,0 +1,13 @@
+diff --git a/bin/run_patchcore.py b/bin/run_patchcore.py
+index 8666b2b..417d53a 100644
+--- a/bin/run_patchcore.py
++++ b/bin/run_patchcore.py
+@@ -306,7 +306,7 @@ def patch_core(
+                 target_embed_dimension=target_embed_dimension,
+                 patchsize=patchsize,
+                 featuresampler=sampler,
+-                anomaly_scorer_num_nn=anomaly_scorer_num_nn,
++                anomaly_score_num_nn=anomaly_scorer_num_nn,
+                 nn_method=nn_method,
+             )
+             loaded_patchcores.append(patchcore_instance)

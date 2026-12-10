@@ -1,0 +1,25 @@
+{
+  "category": "screw",
+  "build_images_count": 256,
+  "rotation": true,
+  "rotation_count": 8,
+  "reused_existing": false,
+  "started_at": "2026-12-09T19:52:47+08:00",
+  "finished_at": "2026-12-09T20:01:31+08:00",
+  "build_seconds": 523.728,
+  "build_vmhwm_mib": 9682.703,
+  "references_json": "experiments/exp24_e13_fullbank/anomalydino_banks/screw/references.json",
+  "references_sha256": "01cfec18bb537e45c1a07f1e0f06992f6d05e96d286135d4fe1d347ff727acfc",
+  "identity_json": "experiments/exp24_e13_fullbank/anomalydino_banks/screw/identity.json",
+  "bank_dir": "experiments/exp24_e13_fullbank/anomalydino_banks/screw/bank",
+  "bank_npy_path": "experiments/exp24_e13_fullbank/anomalydino_banks/screw/bank/bank.npy",
+  "bank_json_path": "experiments/exp24_e13_fullbank/anomalydino_banks/screw/bank/bank.json",
+  "bank_npy_bytes": 3221225600,
+  "bank_npy_mib": 3072.0001,
+  "bank_npy_gib": 3.0,
+  "bank_shape": [
+    2097152,
+    384
+  ],
+  "bank_sha256": "e6b62030a4af59772cedd884e232891353b2dfccb0b08044a1306256d627ec5b"
+}

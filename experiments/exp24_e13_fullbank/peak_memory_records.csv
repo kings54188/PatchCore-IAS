@@ -1,0 +1,8 @@
+scope,method,runtime,category,trial,warmup,cold_init_ms,vmrss_after_init_mib,vmhwm_after_init_mib,ru_maxrss_after_init_mib,vmrss_after_infer_mib,vmhwm_after_infer_mib,ru_maxrss_after_infer_mib,probe_wall_seconds
+single_category_isolated,AnomalyDINO,pytorch,screw,1,2,9041.299,6597.867,6597.867,6597.465,6642.363,6642.363,6641.918,56.19
+single_category_isolated,AnomalyDINO,pytorch,screw,2,2,7442.919,6598.148,6598.148,6597.652,6647.453,6647.453,6646.785,53.884
+single_category_isolated,AnomalyDINO,pytorch,screw,3,2,7211.277,6598.109,6598.109,6597.656,6644.324,6644.324,6643.668,54.495
+single_category_isolated,AnomalyDINO,pytorch,metal_nut,1,2,5243.456,4678.047,4678.047,4677.68,4720.219,4720.219,4719.641,38.464
+single_category_isolated,AnomalyDINO,pytorch,metal_nut,2,2,4993.443,4678.141,4678.141,4677.73,4714.809,4714.809,4714.402,38.232
+single_category_isolated,AnomalyDINO,pytorch,metal_nut,3,2,5003.921,4678.016,4678.016,4677.176,4714.656,4714.656,4713.824,38.029
+full_dev182_3rounds_process,AnomalyDINO,pytorch,metal_nut,1,2,5023.0,,,,4730.086,4730.086,4729.301,5516.884

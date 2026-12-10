@@ -1,0 +1,4207 @@
+{
+  "schema": "exp11-e11-split-stability-v1",
+  "generated_at": "2026-12-07T22:30:09+08:00",
+  "policy": "stability_report_only_no_seed_selection_no_delivery_replacement",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "seed42_reference_sources": {
+    "thresholds": "app/system/reference_thresholds.json",
+    "thresholds_sha256": "2b4947b1f59ccebf1f45524316e37c13d747358ee84bcf4c1ac39a2ee18fd4ab",
+    "center_calib_csv": "experiments/exp10_m0prime_e1e2/calibration_m0prime_per_image_scores.csv",
+    "fw_calib_csv": "experiments/exp8_pb_bank_thresholds/calibration_per_image_scores.csv",
+    "eval_results": "experiments/exp10_m0prime_e1e2/results_e1e2.json"
+  },
+  "threshold_bootstrap_meta": {
+    "method": "nonparametric_bootstrap_resampling_calibration_scores_with_replacement",
+    "n_boot": 2000,
+    "quantile": 0.95,
+    "ci_level": 0.95,
+    "ci_method": "percentile [q0.025, q0.975]",
+    "seed_formula": "20461207 + split_seed * 100000 + mode_offset (center224=0, four_window_agg2=50000) + cat_idx * 1009"
+  },
+  "per_seed": {
+    "42": {
+      "seed": 42,
+      "source_role": "delivered_reference_cited",
+      "split_lists_path": "experiments/exp8_pb_bank_thresholds/split_lists.json",
+      "split_lists_sha256": "d452b55ce410583faef35a7a6ba4e393778f59c329c25a7878329f0ed858eab3",
+      "banks": {
+        "m0prime_center224": {
+          "out_root": "app/artifacts/m0prime-centre",
+          "vectors": {
+            "metal_nut": 17248,
+            "screw": 25088,
+            "cable": 17561,
+            "transistor": 16699,
+            "grid": 20697
+          },
+          "bank_npy_sha256": {
+            "metal_nut": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7",
+            "screw": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+            "cable": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8",
+            "transistor": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988",
+            "grid": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a"
+          },
+          "capacity_matches_delivered": true
+        },
+        "bc4_fourwindow": {
+          "out_root": "app/artifacts/bc4-fourwindow",
+          "vectors": {
+            "metal_nut": 17248,
+            "screw": 25088,
+            "cable": 17561,
+            "transistor": 16699,
+            "grid": 20697
+          },
+          "bank_npy_sha256": {
+            "metal_nut": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+            "screw": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+            "cable": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+            "transistor": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+            "grid": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376"
+          },
+          "capacity_matches_delivered": true
+        }
+      },
+      "thresholds_with_bootstrap": {
+        "center224": {
+          "metal_nut": {
+            "n": 44,
+            "point": 2.974275636672974,
+            "ci95_lo": 2.807992124557495,
+            "ci95_hi": 3.369965171813965,
+            "ci95_width": 0.5619730472564699,
+            "boot_mean": 3.0076517174959183,
+            "boot_std": 0.1565588751963228,
+            "bootstrap_seed": 24661207,
+            "n_boot": 2000,
+            "t_max": 3.4011898040771484
+          },
+          "screw": {
+            "n": 64,
+            "point": 1.671320629119873,
+            "ci95_lo": 1.5753560066223145,
+            "ci95_hi": 1.7281789779663086,
+            "ci95_width": 0.15282297134399414,
+            "boot_mean": 1.6666539739847184,
+            "boot_std": 0.04571514162101873,
+            "bootstrap_seed": 24662216,
+            "n_boot": 2000,
+            "t_max": 1.89288330078125
+          },
+          "cable": {
+            "n": 45,
+            "point": 4.296206283569335,
+            "ci95_lo": 3.8683229160308836,
+            "ci95_hi": 4.508992767333984,
+            "ci95_width": 0.6406698513031004,
+            "boot_mean": 4.2314299736976615,
+            "boot_std": 0.19811412439649193,
+            "bootstrap_seed": 24663225,
+            "n_boot": 2000,
+            "t_max": 4.526300430297852
+          },
+          "transistor": {
+            "n": 43,
+            "point": 2.9428297996520993,
+            "ci95_lo": 2.6532388687133786,
+            "ci95_hi": 3.0501149177551268,
+            "ci95_width": 0.3968760490417482,
+            "boot_mean": 2.9229220176696775,
+            "boot_std": 0.09366072787831166,
+            "bootstrap_seed": 24664234,
+            "n_boot": 2000,
+            "t_max": 3.0550079345703125
+          },
+          "grid": {
+            "n": 53,
+            "point": 1.9681854248046875,
+            "ci95_lo": 1.8618617439270018,
+            "ci95_hi": 2.038528060913086,
+            "ci95_width": 0.17666631698608426,
+            "boot_mean": 1.9686269762039186,
+            "boot_std": 0.04066912030874833,
+            "bootstrap_seed": 24665243,
+            "n_boot": 2000,
+            "t_max": 2.0810165405273438
+          }
+        },
+        "four_window_agg2": {
+          "metal_nut": {
+            "n": 44,
+            "point": 2.6891232448630036,
+            "ci95_lo": 2.6076251642615533,
+            "ci95_hi": 3.034604323701933,
+            "ci95_width": 0.4269791594403798,
+            "boot_mean": 2.755064536568895,
+            "boot_std": 0.13043040895394065,
+            "bootstrap_seed": 24711207,
+            "n_boot": 2000,
+            "t_max": 3.056654837913811
+          },
+          "screw": {
+            "n": 64,
+            "point": 1.439637160208076,
+            "ci95_lo": 1.339920560386963,
+            "ci95_hi": 1.7556506670080125,
+            "ci95_width": 0.4157301066210495,
+            "boot_mean": 1.4817415251485768,
+            "boot_std": 0.1247992753767194,
+            "bootstrap_seed": 24712216,
+            "n_boot": 2000,
+            "t_max": 2.081349754240364
+          },
+          "cable": {
+            "n": 45,
+            "point": 3.618092254735529,
+            "ci95_lo": 3.412815967192873,
+            "ci95_hi": 3.992902880162,
+            "ci95_width": 0.5800869129691271,
+            "boot_mean": 3.6405739951789378,
+            "boot_std": 0.1599407602786867,
+            "bootstrap_seed": 24713225,
+            "n_boot": 2000,
+            "t_max": 4.034274316392839
+          },
+          "transistor": {
+            "n": 43,
+            "point": 2.4490110498853026,
+            "ci95_lo": 2.3203822507523,
+            "ci95_hi": 2.86685173512436,
+            "ci95_width": 0.5464694843720599,
+            "boot_mean": 2.4878043787515485,
+            "boot_std": 0.14728999307858276,
+            "bootstrap_seed": 24714234,
+            "n_boot": 2000,
+            "t_max": 2.8957611927762628
+          },
+          "grid": {
+            "n": 53,
+            "point": 1.4619956459850072,
+            "ci95_lo": 1.4172877579927445,
+            "ci95_hi": 1.5231433184817433,
+            "ci95_width": 0.1058555604889988,
+            "boot_mean": 1.464781779035134,
+            "boot_std": 0.028485217700747592,
+            "bootstrap_seed": 24715243,
+            "n_boot": 2000,
+            "t_max": 1.56799160502851
+          }
+        }
+      },
+      "dev_182": {
+        "center224": {
+          "per_category": {
+            "metal_nut": {
+              "image_auroc": 1.0,
+              "fpr_at_tpr1_float": 0.0,
+              "t_p95": {
+                "threshold": 2.974275636672974,
+                "tp": 29,
+                "fp": 0,
+                "fn": 0,
+                "tn": 7,
+                "tpr": 1.0,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 1.0
+              },
+              "t_max": {
+                "threshold": 3.4011898040771484,
+                "tp": 28,
+                "fp": 0,
+                "fn": 1,
+                "tn": 7,
+                "tpr": 0.9655172413793104,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9824561403508771
+              }
+            },
+            "screw": {
+              "image_auroc": 0.9791666666666667,
+              "fpr_at_tpr1_float": 0.16666666666666666,
+              "t_p95": {
+                "threshold": 1.671320629119873,
+                "tp": 36,
+                "fp": 2,
+                "fn": 0,
+                "tn": 10,
+                "tpr": 1.0,
+                "fpr": 0.16666666666666666,
+                "precision": 0.9473684210526315,
+                "f1": 0.972972972972973
+              },
+              "t_max": {
+                "threshold": 1.89288330078125,
+                "tp": 33,
+                "fp": 1,
+                "fn": 3,
+                "tn": 11,
+                "tpr": 0.9166666666666666,
+                "fpr": 0.08333333333333333,
+                "precision": 0.9705882352941176,
+                "f1": 0.9428571428571428
+              }
+            },
+            "cable": {
+              "image_auroc": 0.9978991596638656,
+              "fpr_at_tpr1_float": 0.058823529411764705,
+              "t_p95": {
+                "threshold": 4.296206283569335,
+                "tp": 27,
+                "fp": 0,
+                "fn": 1,
+                "tn": 17,
+                "tpr": 0.9642857142857143,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9818181818181818
+              },
+              "t_max": {
+                "threshold": 4.526300430297852,
+                "tp": 25,
+                "fp": 0,
+                "fn": 3,
+                "tn": 17,
+                "tpr": 0.8928571428571429,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9433962264150944
+              }
+            },
+            "transistor": {
+              "image_auroc": 1.0,
+              "fpr_at_tpr1_float": 0.0,
+              "t_p95": {
+                "threshold": 2.9428297996520993,
+                "tp": 12,
+                "fp": 1,
+                "fn": 0,
+                "tn": 17,
+                "tpr": 1.0,
+                "fpr": 0.05555555555555555,
+                "precision": 0.9230769230769231,
+                "f1": 0.96
+              },
+              "t_max": {
+                "threshold": 3.0550079345703125,
+                "tp": 12,
+                "fp": 0,
+                "fn": 0,
+                "tn": 18,
+                "tpr": 1.0,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 1.0
+              }
+            },
+            "grid": {
+              "image_auroc": 0.9705882352941176,
+              "fpr_at_tpr1_float": 0.5,
+              "t_p95": {
+                "threshold": 1.9681854248046875,
+                "tp": 16,
+                "fp": 0,
+                "fn": 1,
+                "tn": 6,
+                "tpr": 0.9411764705882353,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9696969696969697
+              },
+              "t_max": {
+                "threshold": 2.0810165405273438,
+                "tp": 16,
+                "fp": 0,
+                "fn": 1,
+                "tn": 6,
+                "tpr": 0.9411764705882353,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9696969696969697
+              }
+            }
+          },
+          "macro": {
+            "image_auroc": 0.98953081232493,
+            "fpr_at_tpr1_float": 0.14509803921568626,
+            "t_p95": {
+              "tpr": 0.98109243697479,
+              "fpr": 0.04444444444444444,
+              "precision": 0.9740890688259108,
+              "f1": 0.9768976248976248,
+              "tp_total": 120,
+              "fp_total": 3,
+              "fn_total": 2,
+              "tn_total": 57
+            },
+            "t_max": {
+              "tpr": 0.9432435042982711,
+              "fpr": 0.016666666666666666,
+              "precision": 0.9941176470588236,
+              "f1": 0.9676812958640169,
+              "tp_total": 114,
+              "fp_total": 1,
+              "fn_total": 8,
+              "tn_total": 59
+            }
+          }
+        },
+        "four_window_agg2": {
+          "per_category": {
+            "metal_nut": {
+              "image_auroc": 1.0,
+              "fpr_at_tpr1_float": 0.0,
+              "t_p95": {
+                "threshold": 2.6891232448630036,
+                "tp": 29,
+                "fp": 0,
+                "fn": 0,
+                "tn": 7,
+                "tpr": 1.0,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 1.0
+              },
+              "t_max": {
+                "threshold": 3.056654837913811,
+                "tp": 28,
+                "fp": 0,
+                "fn": 1,
+                "tn": 7,
+                "tpr": 0.9655172413793104,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9824561403508771
+              }
+            },
+            "screw": {
+              "image_auroc": 0.9768518518518519,
+              "fpr_at_tpr1_float": 0.25,
+              "t_p95": {
+                "threshold": 1.439637160208076,
+                "tp": 35,
+                "fp": 1,
+                "fn": 1,
+                "tn": 11,
+                "tpr": 0.9722222222222222,
+                "fpr": 0.08333333333333333,
+                "precision": 0.9722222222222222,
+                "f1": 0.9722222222222222
+              },
+              "t_max": {
+                "threshold": 2.081349754240364,
+                "tp": 15,
+                "fp": 0,
+                "fn": 21,
+                "tn": 12,
+                "tpr": 0.4166666666666667,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.5882352941176471
+              }
+            },
+            "cable": {
+              "image_auroc": 1.0,
+              "fpr_at_tpr1_float": 0.0,
+              "t_p95": {
+                "threshold": 3.618092254735529,
+                "tp": 28,
+                "fp": 1,
+                "fn": 0,
+                "tn": 16,
+                "tpr": 1.0,
+                "fpr": 0.058823529411764705,
+                "precision": 0.9655172413793104,
+                "f1": 0.9824561403508771
+              },
+              "t_max": {
+                "threshold": 4.034274316392839,
+                "tp": 26,
+                "fp": 0,
+                "fn": 2,
+                "tn": 17,
+                "tpr": 0.9285714285714286,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9629629629629629
+              }
+            },
+            "transistor": {
+              "image_auroc": 1.0,
+              "fpr_at_tpr1_float": 0.0,
+              "t_p95": {
+                "threshold": 2.4490110498853026,
+                "tp": 12,
+                "fp": 1,
+                "fn": 0,
+                "tn": 17,
+                "tpr": 1.0,
+                "fpr": 0.05555555555555555,
+                "precision": 0.9230769230769231,
+                "f1": 0.96
+              },
+              "t_max": {
+                "threshold": 2.8957611927762628,
+                "tp": 12,
+                "fp": 0,
+                "fn": 0,
+                "tn": 18,
+                "tpr": 1.0,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 1.0
+              }
+            },
+            "grid": {
+              "image_auroc": 1.0,
+              "fpr_at_tpr1_float": 0.0,
+              "t_p95": {
+                "threshold": 1.4619956459850072,
+                "tp": 17,
+                "fp": 0,
+                "fn": 0,
+                "tn": 6,
+                "tpr": 1.0,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 1.0
+              },
+              "t_max": {
+                "threshold": 1.56799160502851,
+                "tp": 16,
+                "fp": 0,
+                "fn": 1,
+                "tn": 6,
+                "tpr": 0.9411764705882353,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9696969696969697
+              }
+            }
+          },
+          "macro": {
+            "image_auroc": 0.9953703703703705,
+            "fpr_at_tpr1_float": 0.05,
+            "t_p95": {
+              "tpr": 0.9944444444444445,
+              "fpr": 0.03954248366013072,
+              "precision": 0.9721632773356912,
+              "f1": 0.9829356725146198,
+              "tp_total": 121,
+              "fp_total": 3,
+              "fn_total": 1,
+              "tn_total": 57
+            },
+            "t_max": {
+              "tpr": 0.8503863614411282,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 0.9006702734256914,
+              "tp_total": 97,
+              "fp_total": 0,
+              "fn_total": 25,
+              "tn_total": 60
+            }
+          }
+        }
+      },
+      "holdout_421": {
+        "center224": {
+          "per_category": {
+            "metal_nut": {
+              "image_auroc": 1.0,
+              "fpr_at_tpr1_float": 0.0,
+              "t_p95": {
+                "threshold": 2.974275636672974,
+                "tp": 64,
+                "fp": 2,
+                "fn": 0,
+                "tn": 13,
+                "tpr": 1.0,
+                "fpr": 0.13333333333333333,
+                "precision": 0.9696969696969697,
+                "f1": 0.9846153846153847
+              },
+              "t_max": {
+                "threshold": 3.4011898040771484,
+                "tp": 64,
+                "fp": 1,
+                "fn": 0,
+                "tn": 14,
+                "tpr": 1.0,
+                "fpr": 0.06666666666666667,
+                "precision": 0.9846153846153847,
+                "f1": 0.9922480620155039
+              }
+            },
+            "screw": {
+              "image_auroc": 0.9705027004570004,
+              "fpr_at_tpr1_float": 0.2413793103448276,
+              "t_p95": {
+                "threshold": 1.671320629119873,
+                "tp": 80,
+                "fp": 4,
+                "fn": 3,
+                "tn": 25,
+                "tpr": 0.963855421686747,
+                "fpr": 0.13793103448275862,
+                "precision": 0.9523809523809523,
+                "f1": 0.9580838323353293
+              },
+              "t_max": {
+                "threshold": 1.89288330078125,
+                "tp": 73,
+                "fp": 1,
+                "fn": 10,
+                "tn": 28,
+                "tpr": 0.8795180722891566,
+                "fpr": 0.034482758620689655,
+                "precision": 0.9864864864864865,
+                "f1": 0.9299363057324841
+              }
+            },
+            "cable": {
+              "image_auroc": 0.9927591463414633,
+              "fpr_at_tpr1_float": 0.17073170731707318,
+              "t_p95": {
+                "threshold": 4.296206283569335,
+                "tp": 59,
+                "fp": 2,
+                "fn": 5,
+                "tn": 39,
+                "tpr": 0.921875,
+                "fpr": 0.04878048780487805,
+                "precision": 0.9672131147540983,
+                "f1": 0.944
+              },
+              "t_max": {
+                "threshold": 4.526300430297852,
+                "tp": 56,
+                "fp": 1,
+                "fn": 8,
+                "tn": 40,
+                "tpr": 0.875,
+                "fpr": 0.024390243902439025,
+                "precision": 0.9824561403508771,
+                "f1": 0.9256198347107438
+              }
+            },
+            "transistor": {
+              "image_auroc": 0.9991496598639455,
+              "fpr_at_tpr1_float": 0.023809523809523808,
+              "t_p95": {
+                "threshold": 2.9428297996520993,
+                "tp": 28,
+                "fp": 1,
+                "fn": 0,
+                "tn": 41,
+                "tpr": 1.0,
+                "fpr": 0.023809523809523808,
+                "precision": 0.9655172413793104,
+                "f1": 0.9824561403508771
+              },
+              "t_max": {
+                "threshold": 3.0550079345703125,
+                "tp": 27,
+                "fp": 1,
+                "fn": 1,
+                "tn": 41,
+                "tpr": 0.9642857142857143,
+                "fpr": 0.023809523809523808,
+                "precision": 0.9642857142857143,
+                "f1": 0.9642857142857143
+              }
+            },
+            "grid": {
+              "image_auroc": 0.9866666666666667,
+              "fpr_at_tpr1_float": 0.06666666666666667,
+              "t_p95": {
+                "threshold": 1.9681854248046875,
+                "tp": 40,
+                "fp": 1,
+                "fn": 0,
+                "tn": 14,
+                "tpr": 1.0,
+                "fpr": 0.06666666666666667,
+                "precision": 0.975609756097561,
+                "f1": 0.9876543209876543
+              },
+              "t_max": {
+                "threshold": 2.0810165405273438,
+                "tp": 40,
+                "fp": 1,
+                "fn": 0,
+                "tn": 14,
+                "tpr": 1.0,
+                "fpr": 0.06666666666666667,
+                "precision": 0.975609756097561,
+                "f1": 0.9876543209876543
+              }
+            }
+          },
+          "macro": {
+            "image_auroc": 0.9898156346658151,
+            "fpr_at_tpr1_float": 0.10051744162761825,
+            "t_p95": {
+              "tpr": 0.9771460843373493,
+              "fpr": 0.0821042092194321,
+              "precision": 0.9660836068617783,
+              "f1": 0.9713619356578491,
+              "tp_total": 271,
+              "fp_total": 10,
+              "fn_total": 8,
+              "tn_total": 132
+            },
+            "t_max": {
+              "tpr": 0.9437607573149741,
+              "fpr": 0.04320317193319716,
+              "precision": 0.9786906963672047,
+              "f1": 0.9599488475464201,
+              "tp_total": 260,
+              "fp_total": 5,
+              "fn_total": 19,
+              "tn_total": 137
+            }
+          }
+        },
+        "four_window_agg2": {
+          "per_category": {
+            "metal_nut": {
+              "image_auroc": 1.0,
+              "fpr_at_tpr1_float": 0.0,
+              "t_p95": {
+                "threshold": 2.6891232448630036,
+                "tp": 64,
+                "fp": 3,
+                "fn": 0,
+                "tn": 12,
+                "tpr": 1.0,
+                "fpr": 0.2,
+                "precision": 0.9552238805970149,
+                "f1": 0.9770992366412213
+              },
+              "t_max": {
+                "threshold": 3.056654837913811,
+                "tp": 64,
+                "fp": 0,
+                "fn": 0,
+                "tn": 15,
+                "tpr": 1.0,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 1.0
+              }
+            },
+            "screw": {
+              "image_auroc": 0.9721645201495638,
+              "fpr_at_tpr1_float": 0.3793103448275862,
+              "t_p95": {
+                "threshold": 1.439637160208076,
+                "tp": 80,
+                "fp": 3,
+                "fn": 3,
+                "tn": 26,
+                "tpr": 0.963855421686747,
+                "fpr": 0.10344827586206896,
+                "precision": 0.963855421686747,
+                "f1": 0.963855421686747
+              },
+              "t_max": {
+                "threshold": 2.081349754240364,
+                "tp": 33,
+                "fp": 0,
+                "fn": 50,
+                "tn": 29,
+                "tpr": 0.39759036144578314,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.5689655172413793
+              }
+            },
+            "cable": {
+              "image_auroc": 0.9961890243902439,
+              "fpr_at_tpr1_float": 0.07317073170731707,
+              "t_p95": {
+                "threshold": 3.618092254735529,
+                "tp": 63,
+                "fp": 3,
+                "fn": 1,
+                "tn": 38,
+                "tpr": 0.984375,
+                "fpr": 0.07317073170731707,
+                "precision": 0.9545454545454546,
+                "f1": 0.9692307692307692
+              },
+              "t_max": {
+                "threshold": 4.034274316392839,
+                "tp": 55,
+                "fp": 0,
+                "fn": 9,
+                "tn": 41,
+                "tpr": 0.859375,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9243697478991597
+              }
+            },
+            "transistor": {
+              "image_auroc": 0.9974489795918366,
+              "fpr_at_tpr1_float": 0.047619047619047616,
+              "t_p95": {
+                "threshold": 2.4490110498853026,
+                "tp": 28,
+                "fp": 3,
+                "fn": 0,
+                "tn": 39,
+                "tpr": 1.0,
+                "fpr": 0.07142857142857142,
+                "precision": 0.9032258064516129,
+                "f1": 0.9491525423728814
+              },
+              "t_max": {
+                "threshold": 2.8957611927762628,
+                "tp": 26,
+                "fp": 0,
+                "fn": 2,
+                "tn": 42,
+                "tpr": 0.9285714285714286,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9629629629629629
+              }
+            },
+            "grid": {
+              "image_auroc": 0.9983333333333333,
+              "fpr_at_tpr1_float": 0.06666666666666667,
+              "t_p95": {
+                "threshold": 1.4619956459850072,
+                "tp": 40,
+                "fp": 3,
+                "fn": 0,
+                "tn": 12,
+                "tpr": 1.0,
+                "fpr": 0.2,
+                "precision": 0.9302325581395349,
+                "f1": 0.963855421686747
+              },
+              "t_max": {
+                "threshold": 1.56799160502851,
+                "tp": 40,
+                "fp": 2,
+                "fn": 0,
+                "tn": 13,
+                "tpr": 1.0,
+                "fpr": 0.13333333333333333,
+                "precision": 0.9523809523809523,
+                "f1": 0.975609756097561
+              }
+            }
+          },
+          "macro": {
+            "image_auroc": 0.9928271714929954,
+            "fpr_at_tpr1_float": 0.11335335816412351,
+            "t_p95": {
+              "tpr": 0.9896460843373494,
+              "fpr": 0.12960951579959148,
+              "precision": 0.9414166242840729,
+              "f1": 0.9646386783236732,
+              "tp_total": 275,
+              "fp_total": 15,
+              "fn_total": 4,
+              "tn_total": 127
+            },
+            "t_max": {
+              "tpr": 0.8371073580034423,
+              "fpr": 0.026666666666666665,
+              "precision": 0.9904761904761905,
+              "f1": 0.8863815968402126,
+              "tp_total": 218,
+              "fp_total": 2,
+              "fn_total": 61,
+              "tn_total": 140
+            }
+          }
+        }
+      }
+    },
+    "43": {
+      "seed": 43,
+      "source_role": "e11_stability_rebuilt",
+      "split_lists_path": "experiments/exp11_e3e11/split_lists_seed43.json",
+      "split_lists_sha256": "ab56fafd277092d4116abc5ea6e76baa851e1502b07a38733cb86da1841dc1bd",
+      "banks": {
+        "m0prime_center224": {
+          "out_root": "experiments/exp11_e3e11/banks_seed43/m0prime-centre",
+          "vectors": {
+            "metal_nut": 17248,
+            "screw": 25088,
+            "cable": 17561,
+            "transistor": 16699,
+            "grid": 20697
+          },
+          "bank_npy_sha256": {
+            "metal_nut": "d1f10e2b4d556bf7a80a7688980e4b9f5d18213bd6fd9bdeafb2ba8a6a7e0ede",
+            "screw": "afda67e5c110dfc075eaed2b7d596d46008ad598046fc5d41c364ea6b32bf4ac",
+            "cable": "e4a4e3f2126aeaeb1eda63c74c7f3b7a862f573219f2594b707256f53453f1fc",
+            "transistor": "373b1c7b4c80dd381964ab8879856fe147338c20974d06a3e2702faf8e55c342",
+            "grid": "e36fa669a15c0808f15d377e0f78b4e09040e0f7355d6268467f416bfe82386f"
+          },
+          "capacity_matches_delivered": true
+        },
+        "bc4_fourwindow": {
+          "out_root": "experiments/exp11_e3e11/banks_seed43/bc4-fourwindow",
+          "vectors": {
+            "metal_nut": 17248,
+            "screw": 25088,
+            "cable": 17561,
+            "transistor": 16699,
+            "grid": 20697
+          },
+          "bank_npy_sha256": {
+            "metal_nut": "12bbd53a2d78dd74543a73a78a4256dc4bf3f90e39aded14af889f8444d1991b",
+            "screw": "551b463cdc32f514a3b34a8eebcab8d181fdacb9cf737e1e4f1adfec814f786d",
+            "cable": "71bc3725a77d37f5c78d77b4b19c009027299eca836e09cff254456fd8ced521",
+            "transistor": "e38975158f490f59cec371cbe2b2846262b4a983ce9d9ad54f1c13dfcfa80844",
+            "grid": "8424d1d61a538a85882dbe5691888f91e238f37b2f9c2a91c710390f83fe13c3"
+          },
+          "capacity_matches_delivered": true
+        }
+      },
+      "thresholds_with_bootstrap": {
+        "center224": {
+          "metal_nut": {
+            "n": 44,
+            "point": 2.910615968704224,
+            "ci95_lo": 2.7961310863494875,
+            "ci95_hi": 3.0465599536895756,
+            "ci95_width": 0.25042886734008807,
+            "boot_mean": 2.8961479616642,
+            "boot_std": 0.06913807084462732,
+            "bootstrap_seed": 24761207,
+            "n_boot": 2000,
+            "t_max": 3.062840461730957
+          },
+          "screw": {
+            "n": 64,
+            "point": 1.6366617202758789,
+            "ci95_lo": 1.5779495239257812,
+            "ci95_hi": 1.7360944747924805,
+            "ci95_width": 0.15814495086669922,
+            "boot_mean": 1.6531653538227078,
+            "boot_std": 0.04577908604826645,
+            "bootstrap_seed": 24762216,
+            "n_boot": 2000,
+            "t_max": 1.8293123245239258
+          },
+          "cable": {
+            "n": 45,
+            "point": 4.307588958740234,
+            "ci95_lo": 3.8915554046630856,
+            "ci95_hi": 4.581161499023437,
+            "ci95_width": 0.689606094360351,
+            "boot_mean": 4.236222532272339,
+            "boot_std": 0.18470280882881338,
+            "bootstrap_seed": 24763225,
+            "n_boot": 2000,
+            "t_max": 4.630769729614258
+          },
+          "transistor": {
+            "n": 43,
+            "point": 2.852312088012695,
+            "ci95_lo": 2.539160871505737,
+            "ci95_hi": 3.200394535064697,
+            "ci95_width": 0.66123366355896,
+            "boot_mean": 2.8466678212165832,
+            "boot_std": 0.21535298003921252,
+            "bootstrap_seed": 24764234,
+            "n_boot": 2000,
+            "t_max": 3.211629867553711
+          },
+          "grid": {
+            "n": 53,
+            "point": 2.0536861419677734,
+            "ci95_lo": 1.8041896820068357,
+            "ci95_hi": 2.175811767578125,
+            "ci95_width": 0.3716220855712893,
+            "boot_mean": 2.0034387239456177,
+            "boot_std": 0.10149005320038611,
+            "bootstrap_seed": 24765243,
+            "n_boot": 2000,
+            "t_max": 2.175811767578125
+          }
+        },
+        "four_window_agg2": {
+          "metal_nut": {
+            "n": 44,
+            "point": 2.6299313054420055,
+            "ci95_lo": 2.5649091394618155,
+            "ci95_hi": 2.66275869528763,
+            "ci95_width": 0.09784955582581434,
+            "boot_mean": 2.625783396405028,
+            "boot_std": 0.023630105524708594,
+            "bootstrap_seed": 24811207,
+            "n_boot": 2000,
+            "t_max": 2.666371962055564
+          },
+          "screw": {
+            "n": 64,
+            "point": 1.428008808218874,
+            "ci95_lo": 1.3879919921030524,
+            "ci95_hi": 1.5314774285070598,
+            "ci95_width": 0.14348543640400746,
+            "boot_mean": 1.44002386381221,
+            "boot_std": 0.053769326972125504,
+            "bootstrap_seed": 24812216,
+            "n_boot": 2000,
+            "t_max": 1.8248950140550733
+          },
+          "cable": {
+            "n": 45,
+            "point": 3.5767340641468763,
+            "ci95_lo": 3.4077962990850206,
+            "ci95_hi": 3.766317899525165,
+            "ci95_width": 0.35852160044014436,
+            "boot_mean": 3.5780202042351474,
+            "boot_std": 0.08383033075172798,
+            "bootstrap_seed": 24813225,
+            "n_boot": 2000,
+            "t_max": 3.7993897274136543
+          },
+          "transistor": {
+            "n": 43,
+            "point": 2.347356803715229,
+            "ci95_lo": 2.2213717431924307,
+            "ci95_hi": 2.7655311360955235,
+            "ci95_width": 0.5441593929030928,
+            "boot_mean": 2.423928524798504,
+            "boot_std": 0.17651474976284687,
+            "bootstrap_seed": 24814234,
+            "n_boot": 2000,
+            "t_max": 2.775928364135325
+          },
+          "grid": {
+            "n": 53,
+            "point": 1.55320079755038,
+            "ci95_lo": 1.3866768402978775,
+            "ci95_hi": 1.611190675664693,
+            "ci95_width": 0.22451383536681546,
+            "boot_mean": 1.5275460661400575,
+            "boot_std": 0.06388668234412366,
+            "bootstrap_seed": 24815243,
+            "n_boot": 2000,
+            "t_max": 1.6270958655513823
+          }
+        }
+      },
+      "dev_182": {
+        "center224": {
+          "per_category": {
+            "metal_nut": {
+              "image_auroc": 1.0,
+              "fpr_at_tpr1_float": 0.0,
+              "t_p95": {
+                "threshold": 2.910615968704224,
+                "tp": 29,
+                "fp": 0,
+                "fn": 0,
+                "tn": 7,
+                "tpr": 1.0,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 1.0
+              },
+              "t_max": {
+                "threshold": 3.062840461730957,
+                "tp": 28,
+                "fp": 0,
+                "fn": 1,
+                "tn": 7,
+                "tpr": 0.9655172413793104,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9824561403508771
+              }
+            },
+            "screw": {
+              "image_auroc": 0.986111111111111,
+              "fpr_at_tpr1_float": 0.08333333333333333,
+              "t_p95": {
+                "threshold": 1.6366617202758789,
+                "tp": 36,
+                "fp": 3,
+                "fn": 0,
+                "tn": 9,
+                "tpr": 1.0,
+                "fpr": 0.25,
+                "precision": 0.9230769230769231,
+                "f1": 0.96
+              },
+              "t_max": {
+                "threshold": 1.8293123245239258,
+                "tp": 34,
+                "fp": 1,
+                "fn": 2,
+                "tn": 11,
+                "tpr": 0.9444444444444444,
+                "fpr": 0.08333333333333333,
+                "precision": 0.9714285714285714,
+                "f1": 0.9577464788732394
+              }
+            },
+            "cable": {
+              "image_auroc": 0.9936974789915967,
+              "fpr_at_tpr1_float": 0.17647058823529413,
+              "t_p95": {
+                "threshold": 4.307588958740234,
+                "tp": 27,
+                "fp": 0,
+                "fn": 1,
+                "tn": 17,
+                "tpr": 0.9642857142857143,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9818181818181818
+              },
+              "t_max": {
+                "threshold": 4.630769729614258,
+                "tp": 24,
+                "fp": 0,
+                "fn": 4,
+                "tn": 17,
+                "tpr": 0.8571428571428571,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9230769230769231
+              }
+            },
+            "transistor": {
+              "image_auroc": 1.0,
+              "fpr_at_tpr1_float": 0.0,
+              "t_p95": {
+                "threshold": 2.852312088012695,
+                "tp": 12,
+                "fp": 0,
+                "fn": 0,
+                "tn": 18,
+                "tpr": 1.0,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 1.0
+              },
+              "t_max": {
+                "threshold": 3.211629867553711,
+                "tp": 12,
+                "fp": 0,
+                "fn": 0,
+                "tn": 18,
+                "tpr": 1.0,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 1.0
+              }
+            },
+            "grid": {
+              "image_auroc": 0.9803921568627452,
+              "fpr_at_tpr1_float": 0.3333333333333333,
+              "t_p95": {
+                "threshold": 2.0536861419677734,
+                "tp": 16,
+                "fp": 0,
+                "fn": 1,
+                "tn": 6,
+                "tpr": 0.9411764705882353,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9696969696969697
+              },
+              "t_max": {
+                "threshold": 2.175811767578125,
+                "tp": 16,
+                "fp": 0,
+                "fn": 1,
+                "tn": 6,
+                "tpr": 0.9411764705882353,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9696969696969697
+              }
+            }
+          },
+          "macro": {
+            "image_auroc": 0.9920401493930907,
+            "fpr_at_tpr1_float": 0.11862745098039215,
+            "t_p95": {
+              "tpr": 0.98109243697479,
+              "fpr": 0.05,
+              "precision": 0.9846153846153847,
+              "f1": 0.9823030303030305,
+              "tp_total": 120,
+              "fp_total": 3,
+              "fn_total": 2,
+              "tn_total": 57
+            },
+            "t_max": {
+              "tpr": 0.9416562027109695,
+              "fpr": 0.016666666666666666,
+              "precision": 0.9942857142857143,
+              "f1": 0.9665953023996019,
+              "tp_total": 114,
+              "fp_total": 1,
+              "fn_total": 8,
+              "tn_total": 59
+            }
+          }
+        },
+        "four_window_agg2": {
+          "per_category": {
+            "metal_nut": {
+              "image_auroc": 1.0,
+              "fpr_at_tpr1_float": 0.0,
+              "t_p95": {
+                "threshold": 2.6299313054420055,
+                "tp": 29,
+                "fp": 0,
+                "fn": 0,
+                "tn": 7,
+                "tpr": 1.0,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 1.0
+              },
+              "t_max": {
+                "threshold": 2.666371962055564,
+                "tp": 29,
+                "fp": 0,
+                "fn": 0,
+                "tn": 7,
+                "tpr": 1.0,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 1.0
+              }
+            },
+            "screw": {
+              "image_auroc": 0.9652777777777779,
+              "fpr_at_tpr1_float": 0.3333333333333333,
+              "t_p95": {
+                "threshold": 1.428008808218874,
+                "tp": 35,
+                "fp": 2,
+                "fn": 1,
+                "tn": 10,
+                "tpr": 0.9722222222222222,
+                "fpr": 0.16666666666666666,
+                "precision": 0.9459459459459459,
+                "f1": 0.958904109589041
+              },
+              "t_max": {
+                "threshold": 1.8248950140550733,
+                "tp": 23,
+                "fp": 0,
+                "fn": 13,
+                "tn": 12,
+                "tpr": 0.6388888888888888,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.7796610169491526
+              }
+            },
+            "cable": {
+              "image_auroc": 1.0,
+              "fpr_at_tpr1_float": 0.0,
+              "t_p95": {
+                "threshold": 3.5767340641468763,
+                "tp": 28,
+                "fp": 1,
+                "fn": 0,
+                "tn": 16,
+                "tpr": 1.0,
+                "fpr": 0.058823529411764705,
+                "precision": 0.9655172413793104,
+                "f1": 0.9824561403508771
+              },
+              "t_max": {
+                "threshold": 3.7993897274136543,
+                "tp": 27,
+                "fp": 0,
+                "fn": 1,
+                "tn": 17,
+                "tpr": 0.9642857142857143,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9818181818181818
+              }
+            },
+            "transistor": {
+              "image_auroc": 1.0,
+              "fpr_at_tpr1_float": 0.0,
+              "t_p95": {
+                "threshold": 2.347356803715229,
+                "tp": 12,
+                "fp": 2,
+                "fn": 0,
+                "tn": 16,
+                "tpr": 1.0,
+                "fpr": 0.1111111111111111,
+                "precision": 0.8571428571428571,
+                "f1": 0.9230769230769231
+              },
+              "t_max": {
+                "threshold": 2.775928364135325,
+                "tp": 12,
+                "fp": 0,
+                "fn": 0,
+                "tn": 18,
+                "tpr": 1.0,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 1.0
+              }
+            },
+            "grid": {
+              "image_auroc": 1.0,
+              "fpr_at_tpr1_float": 0.0,
+              "t_p95": {
+                "threshold": 1.55320079755038,
+                "tp": 17,
+                "fp": 0,
+                "fn": 0,
+                "tn": 6,
+                "tpr": 1.0,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 1.0
+              },
+              "t_max": {
+                "threshold": 1.6270958655513823,
+                "tp": 16,
+                "fp": 0,
+                "fn": 1,
+                "tn": 6,
+                "tpr": 0.9411764705882353,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9696969696969697
+              }
+            }
+          },
+          "macro": {
+            "image_auroc": 0.9930555555555556,
+            "fpr_at_tpr1_float": 0.06666666666666667,
+            "t_p95": {
+              "tpr": 0.9944444444444445,
+              "fpr": 0.0673202614379085,
+              "precision": 0.9537212088936228,
+              "f1": 0.9728874346033682,
+              "tp_total": 121,
+              "fp_total": 5,
+              "fn_total": 1,
+              "tn_total": 55
+            },
+            "t_max": {
+              "tpr": 0.9088702147525677,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 0.9462352336928609,
+              "tp_total": 107,
+              "fp_total": 0,
+              "fn_total": 15,
+              "tn_total": 60
+            }
+          }
+        }
+      },
+      "holdout_421": {
+        "center224": {
+          "per_category": {
+            "metal_nut": {
+              "image_auroc": 1.0,
+              "fpr_at_tpr1_float": 0.0,
+              "t_p95": {
+                "threshold": 2.910615968704224,
+                "tp": 64,
+                "fp": 2,
+                "fn": 0,
+                "tn": 13,
+                "tpr": 1.0,
+                "fpr": 0.13333333333333333,
+                "precision": 0.9696969696969697,
+                "f1": 0.9846153846153847
+              },
+              "t_max": {
+                "threshold": 3.062840461730957,
+                "tp": 64,
+                "fp": 2,
+                "fn": 0,
+                "tn": 13,
+                "tpr": 1.0,
+                "fpr": 0.13333333333333333,
+                "precision": 0.9696969696969697,
+                "f1": 0.9846153846153847
+              }
+            },
+            "screw": {
+              "image_auroc": 0.9825508932280848,
+              "fpr_at_tpr1_float": 0.2413793103448276,
+              "t_p95": {
+                "threshold": 1.6366617202758789,
+                "tp": 78,
+                "fp": 3,
+                "fn": 5,
+                "tn": 26,
+                "tpr": 0.9397590361445783,
+                "fpr": 0.10344827586206896,
+                "precision": 0.9629629629629629,
+                "f1": 0.9512195121951219
+              },
+              "t_max": {
+                "threshold": 1.8293123245239258,
+                "tp": 75,
+                "fp": 1,
+                "fn": 8,
+                "tn": 28,
+                "tpr": 0.9036144578313253,
+                "fpr": 0.034482758620689655,
+                "precision": 0.9868421052631579,
+                "f1": 0.9433962264150944
+              }
+            },
+            "cable": {
+              "image_auroc": 0.989329268292683,
+              "fpr_at_tpr1_float": 0.1951219512195122,
+              "t_p95": {
+                "threshold": 4.307588958740234,
+                "tp": 59,
+                "fp": 1,
+                "fn": 5,
+                "tn": 40,
+                "tpr": 0.921875,
+                "fpr": 0.024390243902439025,
+                "precision": 0.9833333333333333,
+                "f1": 0.9516129032258065
+              },
+              "t_max": {
+                "threshold": 4.630769729614258,
+                "tp": 55,
+                "fp": 0,
+                "fn": 9,
+                "tn": 41,
+                "tpr": 0.859375,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9243697478991597
+              }
+            },
+            "transistor": {
+              "image_auroc": 1.0,
+              "fpr_at_tpr1_float": 0.0,
+              "t_p95": {
+                "threshold": 2.852312088012695,
+                "tp": 28,
+                "fp": 1,
+                "fn": 0,
+                "tn": 41,
+                "tpr": 1.0,
+                "fpr": 0.023809523809523808,
+                "precision": 0.9655172413793104,
+                "f1": 0.9824561403508771
+              },
+              "t_max": {
+                "threshold": 3.211629867553711,
+                "tp": 26,
+                "fp": 0,
+                "fn": 2,
+                "tn": 42,
+                "tpr": 0.9285714285714286,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9629629629629629
+              }
+            },
+            "grid": {
+              "image_auroc": 0.9883333333333333,
+              "fpr_at_tpr1_float": 0.06666666666666667,
+              "t_p95": {
+                "threshold": 2.0536861419677734,
+                "tp": 40,
+                "fp": 1,
+                "fn": 0,
+                "tn": 14,
+                "tpr": 1.0,
+                "fpr": 0.06666666666666667,
+                "precision": 0.975609756097561,
+                "f1": 0.9876543209876543
+              },
+              "t_max": {
+                "threshold": 2.175811767578125,
+                "tp": 39,
+                "fp": 1,
+                "fn": 1,
+                "tn": 14,
+                "tpr": 0.975,
+                "fpr": 0.06666666666666667,
+                "precision": 0.975,
+                "f1": 0.975
+              }
+            }
+          },
+          "macro": {
+            "image_auroc": 0.9920426989708201,
+            "fpr_at_tpr1_float": 0.10063358564620128,
+            "t_p95": {
+              "tpr": 0.9723268072289157,
+              "fpr": 0.07032960871480635,
+              "precision": 0.9714240526940274,
+              "f1": 0.9715116522749689,
+              "tp_total": 269,
+              "fp_total": 8,
+              "fn_total": 10,
+              "tn_total": 134
+            },
+            "t_max": {
+              "tpr": 0.9333121772805507,
+              "fpr": 0.046896551724137925,
+              "precision": 0.9863078149920256,
+              "f1": 0.9580688643785203,
+              "tp_total": 259,
+              "fp_total": 4,
+              "fn_total": 20,
+              "tn_total": 138
+            }
+          }
+        },
+        "four_window_agg2": {
+          "per_category": {
+            "metal_nut": {
+              "image_auroc": 1.0,
+              "fpr_at_tpr1_float": 0.0,
+              "t_p95": {
+                "threshold": 2.6299313054420055,
+                "tp": 64,
+                "fp": 3,
+                "fn": 0,
+                "tn": 12,
+                "tpr": 1.0,
+                "fpr": 0.2,
+                "precision": 0.9552238805970149,
+                "f1": 0.9770992366412213
+              },
+              "t_max": {
+                "threshold": 2.666371962055564,
+                "tp": 64,
+                "fp": 2,
+                "fn": 0,
+                "tn": 13,
+                "tpr": 1.0,
+                "fpr": 0.13333333333333333,
+                "precision": 0.9696969696969697,
+                "f1": 0.9846153846153847
+              }
+            },
+            "screw": {
+              "image_auroc": 0.9804736186123806,
+              "fpr_at_tpr1_float": 0.3448275862068966,
+              "t_p95": {
+                "threshold": 1.428008808218874,
+                "tp": 79,
+                "fp": 4,
+                "fn": 4,
+                "tn": 25,
+                "tpr": 0.9518072289156626,
+                "fpr": 0.13793103448275862,
+                "precision": 0.9518072289156626,
+                "f1": 0.9518072289156626
+              },
+              "t_max": {
+                "threshold": 1.8248950140550733,
+                "tp": 50,
+                "fp": 0,
+                "fn": 33,
+                "tn": 29,
+                "tpr": 0.6024096385542169,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.7518796992481203
+              }
+            },
+            "cable": {
+              "image_auroc": 0.9977134146341463,
+              "fpr_at_tpr1_float": 0.04878048780487805,
+              "t_p95": {
+                "threshold": 3.5767340641468763,
+                "tp": 64,
+                "fp": 4,
+                "fn": 0,
+                "tn": 37,
+                "tpr": 1.0,
+                "fpr": 0.0975609756097561,
+                "precision": 0.9411764705882353,
+                "f1": 0.9696969696969697
+              },
+              "t_max": {
+                "threshold": 3.7993897274136543,
+                "tp": 61,
+                "fp": 1,
+                "fn": 3,
+                "tn": 40,
+                "tpr": 0.953125,
+                "fpr": 0.024390243902439025,
+                "precision": 0.9838709677419355,
+                "f1": 0.9682539682539683
+              }
+            },
+            "transistor": {
+              "image_auroc": 0.9965986394557823,
+              "fpr_at_tpr1_float": 0.047619047619047616,
+              "t_p95": {
+                "threshold": 2.347356803715229,
+                "tp": 28,
+                "fp": 4,
+                "fn": 0,
+                "tn": 38,
+                "tpr": 1.0,
+                "fpr": 0.09523809523809523,
+                "precision": 0.875,
+                "f1": 0.9333333333333333
+              },
+              "t_max": {
+                "threshold": 2.775928364135325,
+                "tp": 26,
+                "fp": 0,
+                "fn": 2,
+                "tn": 42,
+                "tpr": 0.9285714285714286,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9629629629629629
+              }
+            },
+            "grid": {
+              "image_auroc": 1.0,
+              "fpr_at_tpr1_float": 0.0,
+              "t_p95": {
+                "threshold": 1.55320079755038,
+                "tp": 40,
+                "fp": 1,
+                "fn": 0,
+                "tn": 14,
+                "tpr": 1.0,
+                "fpr": 0.06666666666666667,
+                "precision": 0.975609756097561,
+                "f1": 0.9876543209876543
+              },
+              "t_max": {
+                "threshold": 1.6270958655513823,
+                "tp": 40,
+                "fp": 1,
+                "fn": 0,
+                "tn": 14,
+                "tpr": 1.0,
+                "fpr": 0.06666666666666667,
+                "precision": 0.975609756097561,
+                "f1": 0.9876543209876543
+              }
+            }
+          },
+          "macro": {
+            "image_auroc": 0.9949571345404618,
+            "fpr_at_tpr1_float": 0.08824542432616445,
+            "t_p95": {
+              "tpr": 0.9903614457831325,
+              "fpr": 0.11947935439945531,
+              "precision": 0.9397634672396947,
+              "f1": 0.9639182179149683,
+              "tp_total": 275,
+              "fp_total": 16,
+              "fn_total": 4,
+              "tn_total": 126
+            },
+            "t_max": {
+              "tpr": 0.896821213425129,
+              "fpr": 0.0448780487804878,
+              "precision": 0.9858355387072933,
+              "f1": 0.9310732672136179,
+              "tp_total": 241,
+              "fp_total": 4,
+              "fn_total": 38,
+              "tn_total": 138
+            }
+          }
+        }
+      }
+    },
+    "44": {
+      "seed": 44,
+      "source_role": "e11_stability_rebuilt",
+      "split_lists_path": "experiments/exp11_e3e11/split_lists_seed44.json",
+      "split_lists_sha256": "4998a2de15015b5661382b4c18b722f8e01c1a447bacdcbf1767da9ddc14da34",
+      "banks": {
+        "m0prime_center224": {
+          "out_root": "experiments/exp11_e3e11/banks_seed44/m0prime-centre",
+          "vectors": {
+            "metal_nut": 17248,
+            "screw": 25088,
+            "cable": 17561,
+            "transistor": 16699,
+            "grid": 20697
+          },
+          "bank_npy_sha256": {
+            "metal_nut": "395d320c33f425336710551e741e908cd227b89178cff18eda20ef2b8496e500",
+            "screw": "d1fbf623aee92a280c1f0641c4b60af1f136f5679af77ae03c41f0323b93cc42",
+            "cable": "47ea88df88d49cd813468082a4cf2957649b6dc363c548681fb22297256825dc",
+            "transistor": "3e1f2b234daa3d4f2c505e5a2c3db0e8c68f9171848e8a342bbf57de8a5ce492",
+            "grid": "7d323034e8bfc4ad24c044605675e67b27cb760d86ab9f798dc79422eef7a4d6"
+          },
+          "capacity_matches_delivered": true
+        },
+        "bc4_fourwindow": {
+          "out_root": "experiments/exp11_e3e11/banks_seed44/bc4-fourwindow",
+          "vectors": {
+            "metal_nut": 17248,
+            "screw": 25088,
+            "cable": 17561,
+            "transistor": 16699,
+            "grid": 20697
+          },
+          "bank_npy_sha256": {
+            "metal_nut": "af7c485ebae000d31904a2b80733a8051f52ce3afd9f05aa8bc15532535cfdc1",
+            "screw": "31d0cf74d0b3892aed4b5fad1bd860a14c993e7fc4b2af94dc9526225efa26e1",
+            "cable": "0e93aebe825c2919c3e514726556d7a0657ef23c44d07dd7438da6b4b715da1d",
+            "transistor": "43ab093a12f1cf7dfd8d19a02ea3e62343db50b7e8c3a8f6487ef3427c421b1d",
+            "grid": "cbc5bb94c0f43512ce7e491d57cc18bd2943882f85a9378d40c668b516adcd97"
+          },
+          "capacity_matches_delivered": true
+        }
+      },
+      "thresholds_with_bootstrap": {
+        "center224": {
+          "metal_nut": {
+            "n": 44,
+            "point": 3.21545090675354,
+            "ci95_lo": 2.8482885360717773,
+            "ci95_hi": 3.3120848178863525,
+            "ci95_width": 0.4637962818145751,
+            "boot_mean": 3.1250353055477142,
+            "boot_std": 0.15366128298689458,
+            "bootstrap_seed": 24861207,
+            "n_boot": 2000,
+            "t_max": 3.3255844116210938
+          },
+          "screw": {
+            "n": 64,
+            "point": 1.742737293243408,
+            "ci95_lo": 1.5960140228271484,
+            "ci95_hi": 1.8703670501708984,
+            "ci95_width": 0.27435302734375,
+            "boot_mean": 1.7335845766305922,
+            "boot_std": 0.0670034150669256,
+            "bootstrap_seed": 24862216,
+            "n_boot": 2000,
+            "t_max": 1.8731193542480469
+          },
+          "cable": {
+            "n": 45,
+            "point": 3.965922164916992,
+            "ci95_lo": 3.8749622344970702,
+            "ci95_hi": 4.211762619018555,
+            "ci95_width": 0.33680038452148464,
+            "boot_mean": 4.020004351997375,
+            "boot_std": 0.11847076992210942,
+            "bootstrap_seed": 24863225,
+            "n_boot": 2000,
+            "t_max": 4.212515830993652
+          },
+          "transistor": {
+            "n": 43,
+            "point": 2.924648094177246,
+            "ci95_lo": 2.578663635253906,
+            "ci95_hi": 3.1133566856384274,
+            "ci95_width": 0.5346930503845213,
+            "boot_mean": 2.8651451109886166,
+            "boot_std": 0.15591164575460253,
+            "bootstrap_seed": 24864234,
+            "n_boot": 2000,
+            "t_max": 3.125276565551758
+          },
+          "grid": {
+            "n": 53,
+            "point": 2.048926544189453,
+            "ci95_lo": 1.8795532035827638,
+            "ci95_hi": 2.1555866241455077,
+            "ci95_width": 0.27603342056274394,
+            "boot_mean": 2.0410541704177856,
+            "boot_std": 0.09051625411153012,
+            "bootstrap_seed": 24865243,
+            "n_boot": 2000,
+            "t_max": 2.1596012115478516
+          }
+        },
+        "four_window_agg2": {
+          "metal_nut": {
+            "n": 44,
+            "point": 2.784621990751475,
+            "ci95_lo": 2.637242388026789,
+            "ci95_hi": 2.9582485293969514,
+            "ci95_width": 0.32100614137016237,
+            "boot_mean": 2.7676685892967043,
+            "boot_std": 0.0849871571749066,
+            "bootstrap_seed": 24911207,
+            "n_boot": 2000,
+            "t_max": 2.982993923127651
+          },
+          "screw": {
+            "n": 64,
+            "point": 1.533237644145265,
+            "ci95_lo": 1.4111503380350767,
+            "ci95_hi": 1.7533363164402544,
+            "ci95_width": 0.3421859784051777,
+            "boot_mean": 1.570496989020705,
+            "boot_std": 0.11826298676079924,
+            "bootstrap_seed": 24912216,
+            "n_boot": 2000,
+            "t_max": 1.777819381095469
+          },
+          "cable": {
+            "n": 45,
+            "point": 3.565284609980881,
+            "ci95_lo": 3.4433054441586135,
+            "ci95_hi": 3.714476802758872,
+            "ci95_width": 0.27117135860025865,
+            "boot_mean": 3.5740368639212097,
+            "boot_std": 0.06339188013082256,
+            "bootstrap_seed": 24913225,
+            "n_boot": 2000,
+            "t_max": 3.7340519400313497
+          },
+          "transistor": {
+            "n": 43,
+            "point": 2.519272147677839,
+            "ci95_lo": 2.2618247430771588,
+            "ci95_hi": 2.785155427176505,
+            "ci95_width": 0.5233306840993461,
+            "boot_mean": 2.4892889644963896,
+            "boot_std": 0.13072097140324931,
+            "bootstrap_seed": 24914234,
+            "n_boot": 2000,
+            "t_max": 2.810168475843966
+          },
+          "grid": {
+            "n": 53,
+            "point": 1.6525518926791847,
+            "ci95_lo": 1.5587115639587863,
+            "ci95_hi": 1.7659417781978843,
+            "ci95_width": 0.20723021423909804,
+            "boot_mean": 1.6528935501785487,
+            "boot_std": 0.06129335984377551,
+            "bootstrap_seed": 24915243,
+            "n_boot": 2000,
+            "t_max": 1.832540747243911
+          }
+        }
+      },
+      "dev_182": {
+        "center224": {
+          "per_category": {
+            "metal_nut": {
+              "image_auroc": 1.0,
+              "fpr_at_tpr1_float": 0.0,
+              "t_p95": {
+                "threshold": 3.21545090675354,
+                "tp": 28,
+                "fp": 0,
+                "fn": 1,
+                "tn": 7,
+                "tpr": 0.9655172413793104,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9824561403508771
+              },
+              "t_max": {
+                "threshold": 3.3255844116210938,
+                "tp": 28,
+                "fp": 0,
+                "fn": 1,
+                "tn": 7,
+                "tpr": 0.9655172413793104,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9824561403508771
+              }
+            },
+            "screw": {
+              "image_auroc": 0.9583333333333334,
+              "fpr_at_tpr1_float": 0.16666666666666666,
+              "t_p95": {
+                "threshold": 1.742737293243408,
+                "tp": 35,
+                "fp": 1,
+                "fn": 1,
+                "tn": 11,
+                "tpr": 0.9722222222222222,
+                "fpr": 0.08333333333333333,
+                "precision": 0.9722222222222222,
+                "f1": 0.9722222222222222
+              },
+              "t_max": {
+                "threshold": 1.8731193542480469,
+                "tp": 31,
+                "fp": 1,
+                "fn": 5,
+                "tn": 11,
+                "tpr": 0.8611111111111112,
+                "fpr": 0.08333333333333333,
+                "precision": 0.96875,
+                "f1": 0.9117647058823529
+              }
+            },
+            "cable": {
+              "image_auroc": 0.9978991596638656,
+              "fpr_at_tpr1_float": 0.058823529411764705,
+              "t_p95": {
+                "threshold": 3.965922164916992,
+                "tp": 28,
+                "fp": 2,
+                "fn": 0,
+                "tn": 15,
+                "tpr": 1.0,
+                "fpr": 0.11764705882352941,
+                "precision": 0.9333333333333333,
+                "f1": 0.9655172413793104
+              },
+              "t_max": {
+                "threshold": 4.212515830993652,
+                "tp": 27,
+                "fp": 0,
+                "fn": 1,
+                "tn": 17,
+                "tpr": 0.9642857142857143,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9818181818181818
+              }
+            },
+            "transistor": {
+              "image_auroc": 1.0,
+              "fpr_at_tpr1_float": 0.0,
+              "t_p95": {
+                "threshold": 2.924648094177246,
+                "tp": 12,
+                "fp": 2,
+                "fn": 0,
+                "tn": 16,
+                "tpr": 1.0,
+                "fpr": 0.1111111111111111,
+                "precision": 0.8571428571428571,
+                "f1": 0.9230769230769231
+              },
+              "t_max": {
+                "threshold": 3.125276565551758,
+                "tp": 12,
+                "fp": 0,
+                "fn": 0,
+                "tn": 18,
+                "tpr": 1.0,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 1.0
+              }
+            },
+            "grid": {
+              "image_auroc": 0.9803921568627452,
+              "fpr_at_tpr1_float": 0.3333333333333333,
+              "t_p95": {
+                "threshold": 2.048926544189453,
+                "tp": 16,
+                "fp": 0,
+                "fn": 1,
+                "tn": 6,
+                "tpr": 0.9411764705882353,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9696969696969697
+              },
+              "t_max": {
+                "threshold": 2.1596012115478516,
+                "tp": 15,
+                "fp": 0,
+                "fn": 2,
+                "tn": 6,
+                "tpr": 0.8823529411764706,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9375
+              }
+            }
+          },
+          "macro": {
+            "image_auroc": 0.9873249299719887,
+            "fpr_at_tpr1_float": 0.11176470588235295,
+            "t_p95": {
+              "tpr": 0.9757831868379536,
+              "fpr": 0.06241830065359477,
+              "precision": 0.9525396825396826,
+              "f1": 0.9625938993452605,
+              "tp_total": 119,
+              "fp_total": 5,
+              "fn_total": 3,
+              "tn_total": 55
+            },
+            "t_max": {
+              "tpr": 0.9346534015905213,
+              "fpr": 0.016666666666666666,
+              "precision": 0.99375,
+              "f1": 0.9627078056102825,
+              "tp_total": 113,
+              "fp_total": 1,
+              "fn_total": 9,
+              "tn_total": 59
+            }
+          }
+        },
+        "four_window_agg2": {
+          "per_category": {
+            "metal_nut": {
+              "image_auroc": 1.0,
+              "fpr_at_tpr1_float": 0.0,
+              "t_p95": {
+                "threshold": 2.784621990751475,
+                "tp": 29,
+                "fp": 0,
+                "fn": 0,
+                "tn": 7,
+                "tpr": 1.0,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 1.0
+              },
+              "t_max": {
+                "threshold": 2.982993923127651,
+                "tp": 28,
+                "fp": 0,
+                "fn": 1,
+                "tn": 7,
+                "tpr": 0.9655172413793104,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9824561403508771
+              }
+            },
+            "screw": {
+              "image_auroc": 0.9490740740740741,
+              "fpr_at_tpr1_float": 0.25,
+              "t_p95": {
+                "threshold": 1.533237644145265,
+                "tp": 33,
+                "fp": 2,
+                "fn": 3,
+                "tn": 10,
+                "tpr": 0.9166666666666666,
+                "fpr": 0.16666666666666666,
+                "precision": 0.9428571428571428,
+                "f1": 0.9295774647887324
+              },
+              "t_max": {
+                "threshold": 1.777819381095469,
+                "tp": 24,
+                "fp": 0,
+                "fn": 12,
+                "tn": 12,
+                "tpr": 0.6666666666666666,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.8
+              }
+            },
+            "cable": {
+              "image_auroc": 1.0,
+              "fpr_at_tpr1_float": 0.0,
+              "t_p95": {
+                "threshold": 3.565284609980881,
+                "tp": 28,
+                "fp": 2,
+                "fn": 0,
+                "tn": 15,
+                "tpr": 1.0,
+                "fpr": 0.11764705882352941,
+                "precision": 0.9333333333333333,
+                "f1": 0.9655172413793104
+              },
+              "t_max": {
+                "threshold": 3.7340519400313497,
+                "tp": 28,
+                "fp": 0,
+                "fn": 0,
+                "tn": 17,
+                "tpr": 1.0,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 1.0
+              }
+            },
+            "transistor": {
+              "image_auroc": 1.0,
+              "fpr_at_tpr1_float": 0.0,
+              "t_p95": {
+                "threshold": 2.519272147677839,
+                "tp": 12,
+                "fp": 2,
+                "fn": 0,
+                "tn": 16,
+                "tpr": 1.0,
+                "fpr": 0.1111111111111111,
+                "precision": 0.8571428571428571,
+                "f1": 0.9230769230769231
+              },
+              "t_max": {
+                "threshold": 2.810168475843966,
+                "tp": 12,
+                "fp": 0,
+                "fn": 0,
+                "tn": 18,
+                "tpr": 1.0,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 1.0
+              }
+            },
+            "grid": {
+              "image_auroc": 1.0,
+              "fpr_at_tpr1_float": 0.0,
+              "t_p95": {
+                "threshold": 1.6525518926791847,
+                "tp": 16,
+                "fp": 0,
+                "fn": 1,
+                "tn": 6,
+                "tpr": 0.9411764705882353,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9696969696969697
+              },
+              "t_max": {
+                "threshold": 1.832540747243911,
+                "tp": 16,
+                "fp": 0,
+                "fn": 1,
+                "tn": 6,
+                "tpr": 0.9411764705882353,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9696969696969697
+              }
+            }
+          },
+          "macro": {
+            "image_auroc": 0.9898148148148149,
+            "fpr_at_tpr1_float": 0.05,
+            "t_p95": {
+              "tpr": 0.9715686274509803,
+              "fpr": 0.07908496732026143,
+              "precision": 0.9466666666666667,
+              "f1": 0.9575737197883871,
+              "tp_total": 118,
+              "fp_total": 6,
+              "fn_total": 4,
+              "tn_total": 54
+            },
+            "t_max": {
+              "tpr": 0.9146720757268424,
+              "fpr": 0.0,
+              "precision": 1.0,
+              "f1": 0.9504306220095694,
+              "tp_total": 108,
+              "fp_total": 0,
+              "fn_total": 14,
+              "tn_total": 60
+            }
+          }
+        }
+      },
+      "holdout_421": {
+        "center224": {
+          "per_category": {
+            "metal_nut": {
+              "image_auroc": 1.0,
+              "fpr_at_tpr1_float": 0.0,
+              "t_p95": {
+                "threshold": 3.21545090675354,
+                "tp": 64,
+                "fp": 2,
+                "fn": 0,
+                "tn": 13,
+                "tpr": 1.0,
+                "fpr": 0.13333333333333333,
+                "precision": 0.9696969696969697,
+                "f1": 0.9846153846153847
+              },
+              "t_max": {
+                "threshold": 3.3255844116210938,
+                "tp": 64,
+                "fp": 1,
+                "fn": 0,
+                "tn": 14,
+                "tpr": 1.0,
+                "fpr": 0.06666666666666667,
+                "precision": 0.9846153846153847,
+                "f1": 0.9922480620155039
+              }
+            },
+            "screw": {
+              "image_auroc": 0.966348151225592,
+              "fpr_at_tpr1_float": 0.27586206896551724,
+              "t_p95": {
+                "threshold": 1.742737293243408,
+                "tp": 78,
+                "fp": 2,
+                "fn": 5,
+                "tn": 27,
+                "tpr": 0.9397590361445783,
+                "fpr": 0.06896551724137931,
+                "precision": 0.975,
+                "f1": 0.9570552147239264
+              },
+              "t_max": {
+                "threshold": 1.8731193542480469,
+                "tp": 74,
+                "fp": 2,
+                "fn": 9,
+                "tn": 27,
+                "tpr": 0.891566265060241,
+                "fpr": 0.06896551724137931,
+                "precision": 0.9736842105263158,
+                "f1": 0.9308176100628931
+              }
+            },
+            "cable": {
+              "image_auroc": 0.9946646341463414,
+              "fpr_at_tpr1_float": 0.12195121951219512,
+              "t_p95": {
+                "threshold": 3.965922164916992,
+                "tp": 64,
+                "fp": 6,
+                "fn": 0,
+                "tn": 35,
+                "tpr": 1.0,
+                "fpr": 0.14634146341463414,
+                "precision": 0.9142857142857143,
+                "f1": 0.9552238805970149
+              },
+              "t_max": {
+                "threshold": 4.212515830993652,
+                "tp": 62,
+                "fp": 2,
+                "fn": 2,
+                "tn": 39,
+                "tpr": 0.96875,
+                "fpr": 0.04878048780487805,
+                "precision": 0.96875,
+                "f1": 0.96875
+              }
+            },
+            "transistor": {
+              "image_auroc": 0.9982993197278911,
+              "fpr_at_tpr1_float": 0.023809523809523808,
+              "t_p95": {
+                "threshold": 2.924648094177246,
+                "tp": 28,
+                "fp": 1,
+                "fn": 0,
+                "tn": 41,
+                "tpr": 1.0,
+                "fpr": 0.023809523809523808,
+                "precision": 0.9655172413793104,
+                "f1": 0.9824561403508771
+              },
+              "t_max": {
+                "threshold": 3.125276565551758,
+                "tp": 26,
+                "fp": 0,
+                "fn": 2,
+                "tn": 42,
+                "tpr": 0.9285714285714286,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 0.9629629629629629
+              }
+            },
+            "grid": {
+              "image_auroc": 0.99,
+              "fpr_at_tpr1_float": 0.13333333333333333,
+              "t_p95": {
+                "threshold": 2.048926544189453,
+                "tp": 40,
+                "fp": 2,
+                "fn": 0,
+                "tn": 13,
+                "tpr": 1.0,
+                "fpr": 0.13333333333333333,
+                "precision": 0.9523809523809523,
+                "f1": 0.975609756097561
+              },
+              "t_max": {
+                "threshold": 2.1596012115478516,
+                "tp": 39,
+                "fp": 2,
+                "fn": 1,
+                "tn": 13,
+                "tpr": 0.975,
+                "fpr": 0.13333333333333333,
+                "precision": 0.9512195121951219,
+                "f1": 0.9629629629629629
+              }
+            }
+          },
+          "macro": {
+            "image_auroc": 0.9898624210199649,
+            "fpr_at_tpr1_float": 0.1109912291241139,
+            "t_p95": {
+              "tpr": 0.9879518072289157,
+              "fpr": 0.10115663422644079,
+              "precision": 0.9553761755485894,
+              "f1": 0.9709920752769527,
+              "tp_total": 274,
+              "fp_total": 13,
+              "fn_total": 5,
+              "tn_total": 129
+            },
+            "t_max": {
+              "tpr": 0.9527775387263338,
+              "fpr": 0.06354920100925147,
+              "precision": 0.9756538214673645,
+              "f1": 0.9635483196008645,
+              "tp_total": 265,
+              "fp_total": 7,
+              "fn_total": 14,
+              "tn_total": 135
+            }
+          }
+        },
+        "four_window_agg2": {
+          "per_category": {
+            "metal_nut": {
+              "image_auroc": 1.0,
+              "fpr_at_tpr1_float": 0.0,
+              "t_p95": {
+                "threshold": 2.784621990751475,
+                "tp": 64,
+                "fp": 2,
+                "fn": 0,
+                "tn": 13,
+                "tpr": 1.0,
+                "fpr": 0.13333333333333333,
+                "precision": 0.9696969696969697,
+                "f1": 0.9846153846153847
+              },
+              "t_max": {
+                "threshold": 2.982993923127651,
+                "tp": 64,
+                "fp": 0,
+                "fn": 0,
+                "tn": 15,
+                "tpr": 1.0,
+                "fpr": 0.0,
+                "precision": 1.0,
+                "f1": 1.0
+              }
+            },
+            "screw": {
+              "image_auroc": 0.9563772330702119,
+              "fpr_at_tpr1_float": 0.27586206896551724,
+              "t_p95": {
+                "threshold": 1.533237644145265,
+                "tp": 72,
+                "fp": 3,
+                "fn": 11,
+                "tn": 26,
+                "tpr": 0.8674698795180723,
+                "fpr": 0.10344827586206896,
+                "precision": 0.96,
+                "f1": 0.9113924050632911
+              },
+              "t_max": {
+                "threshold": 1.777819381095469,
+                "tp": 55,
+                "fp": 1,
+                "fn": 28,
+                "tn": 28,
+                "tpr": 0.6626506024096386,
+                "fpr": 0.034482758620689655,
+                "precision": 0.9821428571428571,
+                "f1": 0.7913669064748201
+              }
+            },
+            "cable": {
+              "image_auroc": 0.9954268292682926,
+              "fpr_at_tpr1_float": 0.12195121951219512,
+              "t_p95": {
+                "threshold": 3.565284609980881,
+                "tp": 63,
+                "fp": 3,
+                "fn": 1,
+                "tn": 38,
+                "tpr": 0.984375,
+                "fpr": 0.07317073170731707,
+                "precision": 0.9545454545454546,
+                "f1": 0.9692307692307692
+              },
+              "t_max": {
+                "threshold": 3.7340519400313497,
+                "tp": 61,
+                "fp": 1,
+                "fn": 3,
+                "tn": 40,
+                "tpr": 0.953125,
+                "fpr": 0.024390243902439025,
+                "precision": 0.9838709677419355,
+                "f1": 0.9682539682539683
+              }
+            },
+            "transistor": {
+              "image_auroc": 0.9940476190476191,
+              "fpr_at_tpr1_float": 0.07142857142857142,
+              "t_p95": {
+                "threshold": 2.519272147677839,
+                "tp": 26,
+                "fp": 2,
+                "fn": 2,
+                "tn": 40,
+                "tpr": 0.9285714285714286,
+                "fpr": 0.047619047619047616,
+                "precision": 0.9285714285714286,
+                "f1": 0.9285714285714286
+              },
+              "t_max": {
+                "threshold": 2.810168475843966,
+                "tp": 25,
+                "fp": 1,
+                "fn": 3,
+                "tn": 41,
+                "tpr": 0.8928571428571429,
+                "fpr": 0.023809523809523808,
+                "precision": 0.9615384615384616,
+                "f1": 0.9259259259259259
+              }
+            },
+            "grid": {
+              "image_auroc": 0.9983333333333333,
+              "fpr_at_tpr1_float": 0.06666666666666667,
+              "t_p95": {
+                "threshold": 1.6525518926791847,
+                "tp": 40,
+                "fp": 2,
+                "fn": 0,
+                "tn": 13,
+                "tpr": 1.0,
+                "fpr": 0.13333333333333333,
+                "precision": 0.9523809523809523,
+                "f1": 0.975609756097561
+              },
+              "t_max": {
+                "threshold": 1.832540747243911,
+                "tp": 40,
+                "fp": 1,
+                "fn": 0,
+                "tn": 14,
+                "tpr": 1.0,
+                "fpr": 0.06666666666666667,
+                "precision": 0.975609756097561,
+                "f1": 0.9876543209876543
+              }
+            }
+          },
+          "macro": {
+            "image_auroc": 0.9888370029438913,
+            "fpr_at_tpr1_float": 0.10718170531459008,
+            "t_p95": {
+              "tpr": 0.9560832616179002,
+              "fpr": 0.09818094437102007,
+              "precision": 0.953038961038961,
+              "f1": 0.9538839487156869,
+              "tp_total": 265,
+              "fp_total": 12,
+              "fn_total": 14,
+              "tn_total": 130
+            },
+            "t_max": {
+              "tpr": 0.9017265490533564,
+              "fpr": 0.029869838599863828,
+              "precision": 0.9806324085041631,
+              "f1": 0.9346402243284737,
+              "tp_total": 245,
+              "fp_total": 4,
+              "fn_total": 34,
+              "tn_total": 138
+            }
+          }
+        }
+      }
+    }
+  },
+  "stability_3seed": {
+    "thresholds_t_p95": {
+      "center224": {
+        "metal_nut": {
+          "values_by_seed": {
+            "42": 2.974275636672974,
+            "43": 2.910615968704224,
+            "44": 3.21545090675354
+          },
+          "mean": 3.033447504043579,
+          "min": 2.910615968704224,
+          "max": 3.21545090675354,
+          "range_span": 0.30483493804931605,
+          "std_ddof1": 0.1608013286014017
+        },
+        "screw": {
+          "values_by_seed": {
+            "42": 1.671320629119873,
+            "43": 1.6366617202758789,
+            "44": 1.742737293243408
+          },
+          "mean": 1.6835732142130533,
+          "min": 1.6366617202758789,
+          "max": 1.742737293243408,
+          "range_span": 0.10607557296752912,
+          "std_ddof1": 0.05408882672231499
+        },
+        "cable": {
+          "values_by_seed": {
+            "42": 4.296206283569335,
+            "43": 4.307588958740234,
+            "44": 3.965922164916992
+          },
+          "mean": 4.1899058024088545,
+          "min": 3.965922164916992,
+          "max": 4.307588958740234,
+          "range_span": 0.34166679382324183,
+          "std_ddof1": 0.19405899546678013
+        },
+        "transistor": {
+          "values_by_seed": {
+            "42": 2.9428297996520993,
+            "43": 2.852312088012695,
+            "44": 2.924648094177246
+          },
+          "mean": 2.9065966606140137,
+          "min": 2.852312088012695,
+          "max": 2.9428297996520993,
+          "range_span": 0.09051771163940447,
+          "std_ddof1": 0.0478827183895656
+        },
+        "grid": {
+          "values_by_seed": {
+            "42": 1.9681854248046875,
+            "43": 2.0536861419677734,
+            "44": 2.048926544189453
+          },
+          "mean": 2.0235993703206376,
+          "min": 1.9681854248046875,
+          "max": 2.0536861419677734,
+          "range_span": 0.08550071716308594,
+          "std_ddof1": 0.048048854939388416
+        }
+      },
+      "four_window_agg2": {
+        "metal_nut": {
+          "values_by_seed": {
+            "42": 2.6891232448630036,
+            "43": 2.6299313054420055,
+            "44": 2.784621990751475
+          },
+          "mean": 2.7012255136854946,
+          "min": 2.6299313054420055,
+          "max": 2.784621990751475,
+          "range_span": 0.1546906853094696,
+          "std_ddof1": 0.07805223067515252
+        },
+        "screw": {
+          "values_by_seed": {
+            "42": 1.439637160208076,
+            "43": 1.428008808218874,
+            "44": 1.533237644145265
+          },
+          "mean": 1.4669612041907383,
+          "min": 1.428008808218874,
+          "max": 1.533237644145265,
+          "range_span": 0.1052288359263911,
+          "std_ddof1": 0.05769080959980268
+        },
+        "cable": {
+          "values_by_seed": {
+            "42": 3.618092254735529,
+            "43": 3.5767340641468763,
+            "44": 3.565284609980881
+          },
+          "mean": 3.5867036429544292,
+          "min": 3.565284609980881,
+          "max": 3.618092254735529,
+          "range_span": 0.05280764475464794,
+          "std_ddof1": 0.0277796006510762
+        },
+        "transistor": {
+          "values_by_seed": {
+            "42": 2.4490110498853026,
+            "43": 2.347356803715229,
+            "44": 2.519272147677839
+          },
+          "mean": 2.43854666709279,
+          "min": 2.347356803715229,
+          "max": 2.519272147677839,
+          "range_span": 0.17191534396260977,
+          "std_ddof1": 0.08643407229135268
+        },
+        "grid": {
+          "values_by_seed": {
+            "42": 1.4619956459850072,
+            "43": 1.55320079755038,
+            "44": 1.6525518926791847
+          },
+          "mean": 1.5559161120715241,
+          "min": 1.4619956459850072,
+          "max": 1.6525518926791847,
+          "range_span": 0.19055624669417748,
+          "std_ddof1": 0.0953071376563928
+        }
+      }
+    },
+    "thresholds_t_max": {
+      "center224": {
+        "metal_nut": {
+          "values_by_seed": {
+            "42": 3.4011898040771484,
+            "43": 3.062840461730957,
+            "44": 3.3255844116210938
+          },
+          "mean": 3.2632048924764,
+          "min": 3.062840461730957,
+          "max": 3.4011898040771484,
+          "range_span": 0.3383493423461914,
+          "std_ddof1": 0.1775907448969892
+        },
+        "screw": {
+          "values_by_seed": {
+            "42": 1.89288330078125,
+            "43": 1.8293123245239258,
+            "44": 1.8731193542480469
+          },
+          "mean": 1.8651049931844075,
+          "min": 1.8293123245239258,
+          "max": 1.89288330078125,
+          "range_span": 0.06357097625732422,
+          "std_ddof1": 0.0325344393377403
+        },
+        "cable": {
+          "values_by_seed": {
+            "42": 4.526300430297852,
+            "43": 4.630769729614258,
+            "44": 4.212515830993652
+          },
+          "mean": 4.456528663635254,
+          "min": 4.212515830993652,
+          "max": 4.630769729614258,
+          "range_span": 0.41825389862060547,
+          "std_ddof1": 0.21768131636695168
+        },
+        "transistor": {
+          "values_by_seed": {
+            "42": 3.0550079345703125,
+            "43": 3.211629867553711,
+            "44": 3.125276565551758
+          },
+          "mean": 3.1306381225585938,
+          "min": 3.0550079345703125,
+          "max": 3.211629867553711,
+          "range_span": 0.15662193298339844,
+          "std_ddof1": 0.07844850025983417
+        },
+        "grid": {
+          "values_by_seed": {
+            "42": 2.0810165405273438,
+            "43": 2.175811767578125,
+            "44": 2.1596012115478516
+          },
+          "mean": 2.13880983988444,
+          "min": 2.0810165405273438,
+          "max": 2.175811767578125,
+          "range_span": 0.09479522705078125,
+          "std_ddof1": 0.0507025109796041
+        }
+      },
+      "four_window_agg2": {
+        "metal_nut": {
+          "values_by_seed": {
+            "42": 3.056654837913811,
+            "43": 2.666371962055564,
+            "44": 2.982993923127651
+          },
+          "mean": 2.902006907699009,
+          "min": 2.666371962055564,
+          "max": 3.056654837913811,
+          "range_span": 0.3902828758582473,
+          "std_ddof1": 0.2073628541906081
+        },
+        "screw": {
+          "values_by_seed": {
+            "42": 2.081349754240364,
+            "43": 1.8248950140550733,
+            "44": 1.777819381095469
+          },
+          "mean": 1.8946880497969687,
+          "min": 1.777819381095469,
+          "max": 2.081349754240364,
+          "range_span": 0.30353037314489484,
+          "std_ddof1": 0.16335841800752693
+        },
+        "cable": {
+          "values_by_seed": {
+            "42": 4.034274316392839,
+            "43": 3.7993897274136543,
+            "44": 3.7340519400313497
+          },
+          "mean": 3.8559053279459476,
+          "min": 3.7340519400313497,
+          "max": 4.034274316392839,
+          "range_span": 0.3002223763614893,
+          "std_ddof1": 0.15788881735157576
+        },
+        "transistor": {
+          "values_by_seed": {
+            "42": 2.8957611927762628,
+            "43": 2.775928364135325,
+            "44": 2.810168475843966
+          },
+          "mean": 2.827286010918518,
+          "min": 2.775928364135325,
+          "max": 2.8957611927762628,
+          "range_span": 0.1198328286409378,
+          "std_ddof1": 0.061723044402341956
+        },
+        "grid": {
+          "values_by_seed": {
+            "42": 1.56799160502851,
+            "43": 1.6270958655513823,
+            "44": 1.832540747243911
+          },
+          "mean": 1.6758760726079345,
+          "min": 1.56799160502851,
+          "max": 1.832540747243911,
+          "range_span": 0.26454914221540093,
+          "std_ddof1": 0.13885673772664467
+        }
+      }
+    },
+    "dev_182": {
+      "center224": {
+        "per_category": {
+          "metal_nut": {
+            "t_p95_tpr": {
+              "values_by_seed": {
+                "42": 1.0,
+                "43": 1.0,
+                "44": 0.9655172413793104
+              },
+              "mean": 0.9885057471264368,
+              "min": 0.9655172413793104,
+              "max": 1.0,
+              "range_span": 0.03448275862068961,
+              "std_ddof1": 0.019908629972056037
+            },
+            "t_p95_fpr": {
+              "values_by_seed": {
+                "42": 0.0,
+                "43": 0.0,
+                "44": 0.0
+              },
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "t_p95_f1": {
+              "values_by_seed": {
+                "42": 1.0,
+                "43": 1.0,
+                "44": 0.9824561403508771
+              },
+              "mean": 0.9941520467836257,
+              "min": 0.9824561403508771,
+              "max": 1.0,
+              "range_span": 0.01754385964912286,
+              "std_ddof1": 0.010128952091046098
+            },
+            "image_auroc": {
+              "values_by_seed": {
+                "42": 1.0,
+                "43": 1.0,
+                "44": 1.0
+              },
+              "mean": 1.0,
+              "min": 1.0,
+              "max": 1.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "fpr_at_tpr1_float": {
+              "values_by_seed": {
+                "42": 0.0,
+                "43": 0.0,
+                "44": 0.0
+              },
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            }
+          },
+          "screw": {
+            "t_p95_tpr": {
+              "values_by_seed": {
+                "42": 1.0,
+                "43": 1.0,
+                "44": 0.9722222222222222
+              },
+              "mean": 0.9907407407407408,
+              "min": 0.9722222222222222,
+              "max": 1.0,
+              "range_span": 0.02777777777777779,
+              "std_ddof1": 0.016037507477489613
+            },
+            "t_p95_fpr": {
+              "values_by_seed": {
+                "42": 0.16666666666666666,
+                "43": 0.25,
+                "44": 0.08333333333333333
+              },
+              "mean": 0.16666666666666666,
+              "min": 0.08333333333333333,
+              "max": 0.25,
+              "range_span": 0.16666666666666669,
+              "std_ddof1": 0.08333333333333334
+            },
+            "t_p95_f1": {
+              "values_by_seed": {
+                "42": 0.972972972972973,
+                "43": 0.96,
+                "44": 0.9722222222222222
+              },
+              "mean": 0.9683983983983984,
+              "min": 0.96,
+              "max": 0.972972972972973,
+              "range_span": 0.012972972972973063,
+              "std_ddof1": 0.007282906591197245
+            },
+            "image_auroc": {
+              "values_by_seed": {
+                "42": 0.9791666666666667,
+                "43": 0.986111111111111,
+                "44": 0.9583333333333334
+              },
+              "mean": 0.9745370370370371,
+              "min": 0.9583333333333334,
+              "max": 0.986111111111111,
+              "range_span": 0.02777777777777768,
+              "std_ddof1": 0.014456013885181444
+            },
+            "fpr_at_tpr1_float": {
+              "values_by_seed": {
+                "42": 0.16666666666666666,
+                "43": 0.08333333333333333,
+                "44": 0.16666666666666666
+              },
+              "mean": 0.13888888888888887,
+              "min": 0.08333333333333333,
+              "max": 0.16666666666666666,
+              "range_span": 0.08333333333333333,
+              "std_ddof1": 0.048112522432468816
+            }
+          },
+          "cable": {
+            "t_p95_tpr": {
+              "values_by_seed": {
+                "42": 0.9642857142857143,
+                "43": 0.9642857142857143,
+                "44": 1.0
+              },
+              "mean": 0.9761904761904763,
+              "min": 0.9642857142857143,
+              "max": 1.0,
+              "range_span": 0.0357142857142857,
+              "std_ddof1": 0.020619652471058052
+            },
+            "t_p95_fpr": {
+              "values_by_seed": {
+                "42": 0.0,
+                "43": 0.0,
+                "44": 0.11764705882352941
+              },
+              "mean": 0.0392156862745098,
+              "min": 0.0,
+              "max": 0.11764705882352941,
+              "range_span": 0.11764705882352941,
+              "std_ddof1": 0.06792356108113244
+            },
+            "t_p95_f1": {
+              "values_by_seed": {
+                "42": 0.9818181818181818,
+                "43": 0.9818181818181818,
+                "44": 0.9655172413793104
+              },
+              "mean": 0.9763845350052246,
+              "min": 0.9655172413793104,
+              "max": 0.9818181818181818,
+              "range_span": 0.016300940438871425,
+              "std_ddof1": 0.009411352350426474
+            },
+            "image_auroc": {
+              "values_by_seed": {
+                "42": 0.9978991596638656,
+                "43": 0.9936974789915967,
+                "44": 0.9978991596638656
+              },
+              "mean": 0.9964985994397759,
+              "min": 0.9936974789915967,
+              "max": 0.9978991596638656,
+              "range_span": 0.004201680672268893,
+              "std_ddof1": 0.002425841467183293
+            },
+            "fpr_at_tpr1_float": {
+              "values_by_seed": {
+                "42": 0.058823529411764705,
+                "43": 0.17647058823529413,
+                "44": 0.058823529411764705
+              },
+              "mean": 0.09803921568627451,
+              "min": 0.058823529411764705,
+              "max": 0.17647058823529413,
+              "range_span": 0.11764705882352942,
+              "std_ddof1": 0.06792356108113246
+            }
+          },
+          "transistor": {
+            "t_p95_tpr": {
+              "values_by_seed": {
+                "42": 1.0,
+                "43": 1.0,
+                "44": 1.0
+              },
+              "mean": 1.0,
+              "min": 1.0,
+              "max": 1.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "t_p95_fpr": {
+              "values_by_seed": {
+                "42": 0.05555555555555555,
+                "43": 0.0,
+                "44": 0.1111111111111111
+              },
+              "mean": 0.05555555555555555,
+              "min": 0.0,
+              "max": 0.1111111111111111,
+              "range_span": 0.1111111111111111,
+              "std_ddof1": 0.05555555555555555
+            },
+            "t_p95_f1": {
+              "values_by_seed": {
+                "42": 0.96,
+                "43": 1.0,
+                "44": 0.9230769230769231
+              },
+              "mean": 0.9610256410256411,
+              "min": 0.9230769230769231,
+              "max": 1.0,
+              "range_span": 0.07692307692307687,
+              "std_ddof1": 0.03847179350463803
+            },
+            "image_auroc": {
+              "values_by_seed": {
+                "42": 1.0,
+                "43": 1.0,
+                "44": 1.0
+              },
+              "mean": 1.0,
+              "min": 1.0,
+              "max": 1.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "fpr_at_tpr1_float": {
+              "values_by_seed": {
+                "42": 0.0,
+                "43": 0.0,
+                "44": 0.0
+              },
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            }
+          },
+          "grid": {
+            "t_p95_tpr": {
+              "values_by_seed": {
+                "42": 0.9411764705882353,
+                "43": 0.9411764705882353,
+                "44": 0.9411764705882353
+              },
+              "mean": 0.9411764705882352,
+              "min": 0.9411764705882353,
+              "max": 0.9411764705882353,
+              "range_span": 0.0,
+              "std_ddof1": 1.3597399555105182e-16
+            },
+            "t_p95_fpr": {
+              "values_by_seed": {
+                "42": 0.0,
+                "43": 0.0,
+                "44": 0.0
+              },
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "t_p95_f1": {
+              "values_by_seed": {
+                "42": 0.9696969696969697,
+                "43": 0.9696969696969697,
+                "44": 0.9696969696969697
+              },
+              "mean": 0.9696969696969697,
+              "min": 0.9696969696969697,
+              "max": 0.9696969696969697,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "image_auroc": {
+              "values_by_seed": {
+                "42": 0.9705882352941176,
+                "43": 0.9803921568627452,
+                "44": 0.9803921568627452
+              },
+              "mean": 0.977124183006536,
+              "min": 0.9705882352941176,
+              "max": 0.9803921568627452,
+              "range_span": 0.009803921568627527,
+              "std_ddof1": 0.005660296756761081
+            },
+            "fpr_at_tpr1_float": {
+              "values_by_seed": {
+                "42": 0.5,
+                "43": 0.3333333333333333,
+                "44": 0.3333333333333333
+              },
+              "mean": 0.38888888888888884,
+              "min": 0.3333333333333333,
+              "max": 0.5,
+              "range_span": 0.16666666666666669,
+              "std_ddof1": 0.09622504486493764
+            }
+          }
+        },
+        "macro": {
+          "t_p95_tpr": {
+            "values_by_seed": {
+              "42": 0.98109243697479,
+              "43": 0.98109243697479,
+              "44": 0.9757831868379536
+            },
+            "mean": 0.9793226869291779,
+            "min": 0.9757831868379536,
+            "max": 0.98109243697479,
+            "range_span": 0.005309250136836363,
+            "std_ddof1": 0.0030652969956975317
+          },
+          "t_p95_fpr": {
+            "values_by_seed": {
+              "42": 0.04444444444444444,
+              "43": 0.05,
+              "44": 0.06241830065359477
+            },
+            "mean": 0.05228758169934641,
+            "min": 0.04444444444444444,
+            "max": 0.06241830065359477,
+            "range_span": 0.017973856209150332,
+            "std_ddof1": 0.009202697934855376
+          },
+          "t_p95_f1": {
+            "values_by_seed": {
+              "42": 0.9768976248976248,
+              "43": 0.9823030303030305,
+              "44": 0.9625938993452605
+            },
+            "mean": 0.9739315181819719,
+            "min": 0.9625938993452605,
+            "max": 0.9823030303030305,
+            "range_span": 0.019709130957769938,
+            "std_ddof1": 0.010183850085508529
+          },
+          "image_auroc": {
+            "values_by_seed": {
+              "42": 0.98953081232493,
+              "43": 0.9920401493930907,
+              "44": 0.9873249299719887
+            },
+            "mean": 0.9896319638966699,
+            "min": 0.9873249299719887,
+            "max": 0.9920401493930907,
+            "range_span": 0.004715219421101979,
+            "std_ddof1": 0.002359236587888844
+          },
+          "fpr_at_tpr1_float": {
+            "values_by_seed": {
+              "42": 0.14509803921568626,
+              "43": 0.11862745098039215,
+              "44": 0.11176470588235295
+            },
+            "mean": 0.12516339869281043,
+            "min": 0.11176470588235295,
+            "max": 0.14509803921568626,
+            "range_span": 0.03333333333333331,
+            "std_ddof1": 0.01760161177711794
+          }
+        }
+      },
+      "four_window_agg2": {
+        "per_category": {
+          "metal_nut": {
+            "t_p95_tpr": {
+              "values_by_seed": {
+                "42": 1.0,
+                "43": 1.0,
+                "44": 1.0
+              },
+              "mean": 1.0,
+              "min": 1.0,
+              "max": 1.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "t_p95_fpr": {
+              "values_by_seed": {
+                "42": 0.0,
+                "43": 0.0,
+                "44": 0.0
+              },
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "t_p95_f1": {
+              "values_by_seed": {
+                "42": 1.0,
+                "43": 1.0,
+                "44": 1.0
+              },
+              "mean": 1.0,
+              "min": 1.0,
+              "max": 1.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "image_auroc": {
+              "values_by_seed": {
+                "42": 1.0,
+                "43": 1.0,
+                "44": 1.0
+              },
+              "mean": 1.0,
+              "min": 1.0,
+              "max": 1.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "fpr_at_tpr1_float": {
+              "values_by_seed": {
+                "42": 0.0,
+                "43": 0.0,
+                "44": 0.0
+              },
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            }
+          },
+          "screw": {
+            "t_p95_tpr": {
+              "values_by_seed": {
+                "42": 0.9722222222222222,
+                "43": 0.9722222222222222,
+                "44": 0.9166666666666666
+              },
+              "mean": 0.9537037037037037,
+              "min": 0.9166666666666666,
+              "max": 0.9722222222222222,
+              "range_span": 0.05555555555555558,
+              "std_ddof1": 0.03207501495497923
+            },
+            "t_p95_fpr": {
+              "values_by_seed": {
+                "42": 0.08333333333333333,
+                "43": 0.16666666666666666,
+                "44": 0.16666666666666666
+              },
+              "mean": 0.13888888888888887,
+              "min": 0.08333333333333333,
+              "max": 0.16666666666666666,
+              "range_span": 0.08333333333333333,
+              "std_ddof1": 0.048112522432468816
+            },
+            "t_p95_f1": {
+              "values_by_seed": {
+                "42": 0.9722222222222222,
+                "43": 0.958904109589041,
+                "44": 0.9295774647887324
+              },
+              "mean": 0.9535679321999986,
+              "min": 0.9295774647887324,
+              "max": 0.9722222222222222,
+              "range_span": 0.04264475743348983,
+              "std_ddof1": 0.021817422533053552
+            },
+            "image_auroc": {
+              "values_by_seed": {
+                "42": 0.9768518518518519,
+                "43": 0.9652777777777779,
+                "44": 0.9490740740740741
+              },
+              "mean": 0.9637345679012346,
+              "min": 0.9490740740740741,
+              "max": 0.9768518518518519,
+              "range_span": 0.02777777777777779,
+              "std_ddof1": 0.013953041141994707
+            },
+            "fpr_at_tpr1_float": {
+              "values_by_seed": {
+                "42": 0.25,
+                "43": 0.3333333333333333,
+                "44": 0.25
+              },
+              "mean": 0.27777777777777773,
+              "min": 0.25,
+              "max": 0.3333333333333333,
+              "range_span": 0.08333333333333331,
+              "std_ddof1": 0.0481125224324688
+            }
+          },
+          "cable": {
+            "t_p95_tpr": {
+              "values_by_seed": {
+                "42": 1.0,
+                "43": 1.0,
+                "44": 1.0
+              },
+              "mean": 1.0,
+              "min": 1.0,
+              "max": 1.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "t_p95_fpr": {
+              "values_by_seed": {
+                "42": 0.058823529411764705,
+                "43": 0.058823529411764705,
+                "44": 0.11764705882352941
+              },
+              "mean": 0.0784313725490196,
+              "min": 0.058823529411764705,
+              "max": 0.11764705882352941,
+              "range_span": 0.058823529411764705,
+              "std_ddof1": 0.03396178054056622
+            },
+            "t_p95_f1": {
+              "values_by_seed": {
+                "42": 0.9824561403508771,
+                "43": 0.9824561403508771,
+                "44": 0.9655172413793104
+              },
+              "mean": 0.9768098406936883,
+              "min": 0.9655172413793104,
+              "max": 0.9824561403508771,
+              "range_span": 0.01693889897156675,
+              "std_ddof1": 0.009779677881009939
+            },
+            "image_auroc": {
+              "values_by_seed": {
+                "42": 1.0,
+                "43": 1.0,
+                "44": 1.0
+              },
+              "mean": 1.0,
+              "min": 1.0,
+              "max": 1.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "fpr_at_tpr1_float": {
+              "values_by_seed": {
+                "42": 0.0,
+                "43": 0.0,
+                "44": 0.0
+              },
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            }
+          },
+          "transistor": {
+            "t_p95_tpr": {
+              "values_by_seed": {
+                "42": 1.0,
+                "43": 1.0,
+                "44": 1.0
+              },
+              "mean": 1.0,
+              "min": 1.0,
+              "max": 1.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "t_p95_fpr": {
+              "values_by_seed": {
+                "42": 0.05555555555555555,
+                "43": 0.1111111111111111,
+                "44": 0.1111111111111111
+              },
+              "mean": 0.0925925925925926,
+              "min": 0.05555555555555555,
+              "max": 0.1111111111111111,
+              "range_span": 0.05555555555555555,
+              "std_ddof1": 0.032075014954979206
+            },
+            "t_p95_f1": {
+              "values_by_seed": {
+                "42": 0.96,
+                "43": 0.9230769230769231,
+                "44": 0.9230769230769231
+              },
+              "mean": 0.9353846153846154,
+              "min": 0.9230769230769231,
+              "max": 0.96,
+              "range_span": 0.036923076923076836,
+              "std_ddof1": 0.02131754840084767
+            },
+            "image_auroc": {
+              "values_by_seed": {
+                "42": 1.0,
+                "43": 1.0,
+                "44": 1.0
+              },
+              "mean": 1.0,
+              "min": 1.0,
+              "max": 1.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "fpr_at_tpr1_float": {
+              "values_by_seed": {
+                "42": 0.0,
+                "43": 0.0,
+                "44": 0.0
+              },
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            }
+          },
+          "grid": {
+            "t_p95_tpr": {
+              "values_by_seed": {
+                "42": 1.0,
+                "43": 1.0,
+                "44": 0.9411764705882353
+              },
+              "mean": 0.9803921568627452,
+              "min": 0.9411764705882353,
+              "max": 1.0,
+              "range_span": 0.05882352941176472,
+              "std_ddof1": 0.03396178054056623
+            },
+            "t_p95_fpr": {
+              "values_by_seed": {
+                "42": 0.0,
+                "43": 0.0,
+                "44": 0.0
+              },
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "t_p95_f1": {
+              "values_by_seed": {
+                "42": 1.0,
+                "43": 1.0,
+                "44": 0.9696969696969697
+              },
+              "mean": 0.98989898989899,
+              "min": 0.9696969696969697,
+              "max": 1.0,
+              "range_span": 0.030303030303030276,
+              "std_ddof1": 0.017495462702715917
+            },
+            "image_auroc": {
+              "values_by_seed": {
+                "42": 1.0,
+                "43": 1.0,
+                "44": 1.0
+              },
+              "mean": 1.0,
+              "min": 1.0,
+              "max": 1.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "fpr_at_tpr1_float": {
+              "values_by_seed": {
+                "42": 0.0,
+                "43": 0.0,
+                "44": 0.0
+              },
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            }
+          }
+        },
+        "macro": {
+          "t_p95_tpr": {
+            "values_by_seed": {
+              "42": 0.9944444444444445,
+              "43": 0.9944444444444445,
+              "44": 0.9715686274509803
+            },
+            "mean": 0.9868191721132898,
+            "min": 0.9715686274509803,
+            "max": 0.9944444444444445,
+            "range_span": 0.022875816993464193,
+            "std_ddof1": 0.013207359099109167
+          },
+          "t_p95_fpr": {
+            "values_by_seed": {
+              "42": 0.03954248366013072,
+              "43": 0.0673202614379085,
+              "44": 0.07908496732026143
+            },
+            "mean": 0.06198257080610022,
+            "min": 0.03954248366013072,
+            "max": 0.07908496732026143,
+            "range_span": 0.03954248366013072,
+            "std_ddof1": 0.02030443817158201
+          },
+          "t_p95_f1": {
+            "values_by_seed": {
+              "42": 0.9829356725146198,
+              "43": 0.9728874346033682,
+              "44": 0.9575737197883871
+            },
+            "mean": 0.9711322756354583,
+            "min": 0.9575737197883871,
+            "max": 0.9829356725146198,
+            "range_span": 0.02536195272623265,
+            "std_ddof1": 0.012771750027850167
+          },
+          "image_auroc": {
+            "values_by_seed": {
+              "42": 0.9953703703703705,
+              "43": 0.9930555555555556,
+              "44": 0.9898148148148149
+            },
+            "mean": 0.992746913580247,
+            "min": 0.9898148148148149,
+            "max": 0.9953703703703705,
+            "range_span": 0.005555555555555536,
+            "std_ddof1": 0.002790608228398925
+          },
+          "fpr_at_tpr1_float": {
+            "values_by_seed": {
+              "42": 0.05,
+              "43": 0.06666666666666667,
+              "44": 0.05
+            },
+            "mean": 0.05555555555555556,
+            "min": 0.05,
+            "max": 0.06666666666666667,
+            "range_span": 0.016666666666666663,
+            "std_ddof1": 0.00962250448649376
+          }
+        }
+      }
+    },
+    "holdout_421": {
+      "center224": {
+        "per_category": {
+          "metal_nut": {
+            "t_p95_tpr": {
+              "values_by_seed": {
+                "42": 1.0,
+                "43": 1.0,
+                "44": 1.0
+              },
+              "mean": 1.0,
+              "min": 1.0,
+              "max": 1.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "t_p95_fpr": {
+              "values_by_seed": {
+                "42": 0.13333333333333333,
+                "43": 0.13333333333333333,
+                "44": 0.13333333333333333
+              },
+              "mean": 0.13333333333333333,
+              "min": 0.13333333333333333,
+              "max": 0.13333333333333333,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "t_p95_f1": {
+              "values_by_seed": {
+                "42": 0.9846153846153847,
+                "43": 0.9846153846153847,
+                "44": 0.9846153846153847
+              },
+              "mean": 0.9846153846153847,
+              "min": 0.9846153846153847,
+              "max": 0.9846153846153847,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "image_auroc": {
+              "values_by_seed": {
+                "42": 1.0,
+                "43": 1.0,
+                "44": 1.0
+              },
+              "mean": 1.0,
+              "min": 1.0,
+              "max": 1.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "fpr_at_tpr1_float": {
+              "values_by_seed": {
+                "42": 0.0,
+                "43": 0.0,
+                "44": 0.0
+              },
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            }
+          },
+          "screw": {
+            "t_p95_tpr": {
+              "values_by_seed": {
+                "42": 0.963855421686747,
+                "43": 0.9397590361445783,
+                "44": 0.9397590361445783
+              },
+              "mean": 0.9477911646586347,
+              "min": 0.9397590361445783,
+              "max": 0.963855421686747,
+              "range_span": 0.02409638554216864,
+              "std_ddof1": 0.01391205467926807
+            },
+            "t_p95_fpr": {
+              "values_by_seed": {
+                "42": 0.13793103448275862,
+                "43": 0.10344827586206896,
+                "44": 0.06896551724137931
+              },
+              "mean": 0.10344827586206895,
+              "min": 0.06896551724137931,
+              "max": 0.13793103448275862,
+              "range_span": 0.06896551724137931,
+              "std_ddof1": 0.034482758620689655
+            },
+            "t_p95_f1": {
+              "values_by_seed": {
+                "42": 0.9580838323353293,
+                "43": 0.9512195121951219,
+                "44": 0.9570552147239264
+              },
+              "mean": 0.9554528530847927,
+              "min": 0.9512195121951219,
+              "max": 0.9580838323353293,
+              "range_span": 0.006864320140207436,
+              "std_ddof1": 0.003702079802454312
+            },
+            "image_auroc": {
+              "values_by_seed": {
+                "42": 0.9705027004570004,
+                "43": 0.9825508932280848,
+                "44": 0.966348151225592
+              },
+              "mean": 0.9731339149702257,
+              "min": 0.966348151225592,
+              "max": 0.9825508932280848,
+              "range_span": 0.01620274200249272,
+              "std_ddof1": 0.00841573998295998
+            },
+            "fpr_at_tpr1_float": {
+              "values_by_seed": {
+                "42": 0.2413793103448276,
+                "43": 0.2413793103448276,
+                "44": 0.27586206896551724
+              },
+              "mean": 0.2528735632183908,
+              "min": 0.2413793103448276,
+              "max": 0.27586206896551724,
+              "range_span": 0.03448275862068964,
+              "std_ddof1": 0.01990862997205605
+            }
+          },
+          "cable": {
+            "t_p95_tpr": {
+              "values_by_seed": {
+                "42": 0.921875,
+                "43": 0.921875,
+                "44": 1.0
+              },
+              "mean": 0.9479166666666666,
+              "min": 0.921875,
+              "max": 1.0,
+              "range_span": 0.078125,
+              "std_ddof1": 0.04510548978043951
+            },
+            "t_p95_fpr": {
+              "values_by_seed": {
+                "42": 0.04878048780487805,
+                "43": 0.024390243902439025,
+                "44": 0.14634146341463414
+              },
+              "mean": 0.07317073170731707,
+              "min": 0.024390243902439025,
+              "max": 0.14634146341463414,
+              "range_span": 0.12195121951219512,
+              "std_ddof1": 0.06453051978206317
+            },
+            "t_p95_f1": {
+              "values_by_seed": {
+                "42": 0.944,
+                "43": 0.9516129032258065,
+                "44": 0.9552238805970149
+              },
+              "mean": 0.9502789279409405,
+              "min": 0.944,
+              "max": 0.9552238805970149,
+              "range_span": 0.011223880597014957,
+              "std_ddof1": 0.00572961529768686
+            },
+            "image_auroc": {
+              "values_by_seed": {
+                "42": 0.9927591463414633,
+                "43": 0.989329268292683,
+                "44": 0.9946646341463414
+              },
+              "mean": 0.9922510162601625,
+              "min": 0.989329268292683,
+              "max": 0.9946646341463414,
+              "range_span": 0.005335365853658458,
+              "std_ddof1": 0.0027037343310203753
+            },
+            "fpr_at_tpr1_float": {
+              "values_by_seed": {
+                "42": 0.17073170731707318,
+                "43": 0.1951219512195122,
+                "44": 0.12195121951219512
+              },
+              "mean": 0.16260162601626016,
+              "min": 0.12195121951219512,
+              "max": 0.1951219512195122,
+              "range_span": 0.07317073170731708,
+              "std_ddof1": 0.03725671296712066
+            }
+          },
+          "transistor": {
+            "t_p95_tpr": {
+              "values_by_seed": {
+                "42": 1.0,
+                "43": 1.0,
+                "44": 1.0
+              },
+              "mean": 1.0,
+              "min": 1.0,
+              "max": 1.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "t_p95_fpr": {
+              "values_by_seed": {
+                "42": 0.023809523809523808,
+                "43": 0.023809523809523808,
+                "44": 0.023809523809523808
+              },
+              "mean": 0.023809523809523808,
+              "min": 0.023809523809523808,
+              "max": 0.023809523809523808,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "t_p95_f1": {
+              "values_by_seed": {
+                "42": 0.9824561403508771,
+                "43": 0.9824561403508771,
+                "44": 0.9824561403508771
+              },
+              "mean": 0.9824561403508771,
+              "min": 0.9824561403508771,
+              "max": 0.9824561403508771,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "image_auroc": {
+              "values_by_seed": {
+                "42": 0.9991496598639455,
+                "43": 1.0,
+                "44": 0.9982993197278911
+              },
+              "mean": 0.9991496598639454,
+              "min": 0.9982993197278911,
+              "max": 1.0,
+              "range_span": 0.001700680272108901,
+              "std_ddof1": 0.0008503401360544505
+            },
+            "fpr_at_tpr1_float": {
+              "values_by_seed": {
+                "42": 0.023809523809523808,
+                "43": 0.0,
+                "44": 0.023809523809523808
+              },
+              "mean": 0.015873015873015872,
+              "min": 0.0,
+              "max": 0.023809523809523808,
+              "range_span": 0.023809523809523808,
+              "std_ddof1": 0.013746434980705373
+            }
+          },
+          "grid": {
+            "t_p95_tpr": {
+              "values_by_seed": {
+                "42": 1.0,
+                "43": 1.0,
+                "44": 1.0
+              },
+              "mean": 1.0,
+              "min": 1.0,
+              "max": 1.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "t_p95_fpr": {
+              "values_by_seed": {
+                "42": 0.06666666666666667,
+                "43": 0.06666666666666667,
+                "44": 0.13333333333333333
+              },
+              "mean": 0.08888888888888889,
+              "min": 0.06666666666666667,
+              "max": 0.13333333333333333,
+              "range_span": 0.06666666666666667,
+              "std_ddof1": 0.03849001794597505
+            },
+            "t_p95_f1": {
+              "values_by_seed": {
+                "42": 0.9876543209876543,
+                "43": 0.9876543209876543,
+                "44": 0.975609756097561
+              },
+              "mean": 0.9836394660242899,
+              "min": 0.975609756097561,
+              "max": 0.9876543209876543,
+              "range_span": 0.012044564890093312,
+              "std_ddof1": 0.0069539327815672895
+            },
+            "image_auroc": {
+              "values_by_seed": {
+                "42": 0.9866666666666667,
+                "43": 0.9883333333333333,
+                "44": 0.99
+              },
+              "mean": 0.9883333333333333,
+              "min": 0.9866666666666667,
+              "max": 0.99,
+              "range_span": 0.0033333333333332993,
+              "std_ddof1": 0.0016666666666666496
+            },
+            "fpr_at_tpr1_float": {
+              "values_by_seed": {
+                "42": 0.06666666666666667,
+                "43": 0.06666666666666667,
+                "44": 0.13333333333333333
+              },
+              "mean": 0.08888888888888889,
+              "min": 0.06666666666666667,
+              "max": 0.13333333333333333,
+              "range_span": 0.06666666666666667,
+              "std_ddof1": 0.03849001794597505
+            }
+          }
+        },
+        "macro": {
+          "t_p95_tpr": {
+            "values_by_seed": {
+              "42": 0.9771460843373493,
+              "43": 0.9723268072289157,
+              "44": 0.9879518072289157
+            },
+            "mean": 0.9791415662650603,
+            "min": 0.9723268072289157,
+            "max": 0.9879518072289157,
+            "range_span": 0.015625,
+            "std_ddof1": 0.00800135096985914
+          },
+          "t_p95_fpr": {
+            "values_by_seed": {
+              "42": 0.0821042092194321,
+              "43": 0.07032960871480635,
+              "44": 0.10115663422644079
+            },
+            "mean": 0.0845301507202264,
+            "min": 0.07032960871480635,
+            "max": 0.10115663422644079,
+            "range_span": 0.030827025511634437,
+            "std_ddof1": 0.015556036435985139
+          },
+          "t_p95_f1": {
+            "values_by_seed": {
+              "42": 0.9713619356578491,
+              "43": 0.9715116522749689,
+              "44": 0.9709920752769527
+            },
+            "mean": 0.971288554403257,
+            "min": 0.9709920752769527,
+            "max": 0.9715116522749689,
+            "range_span": 0.0005195769980161913,
+            "std_ddof1": 0.0002674484447721118
+          },
+          "image_auroc": {
+            "values_by_seed": {
+              "42": 0.9898156346658151,
+              "43": 0.9920426989708201,
+              "44": 0.9898624210199649
+            },
+            "mean": 0.9905735848855333,
+            "min": 0.9898156346658151,
+            "max": 0.9920426989708201,
+            "range_span": 0.0022270643050049665,
+            "std_ddof1": 0.0012725051620423884
+          },
+          "fpr_at_tpr1_float": {
+            "values_by_seed": {
+              "42": 0.10051744162761825,
+              "43": 0.10063358564620128,
+              "44": 0.1109912291241139
+            },
+            "mean": 0.10404741879931113,
+            "min": 0.10051744162761825,
+            "max": 0.1109912291241139,
+            "range_span": 0.010473787496495648,
+            "std_ddof1": 0.006013796532007975
+          }
+        }
+      },
+      "four_window_agg2": {
+        "per_category": {
+          "metal_nut": {
+            "t_p95_tpr": {
+              "values_by_seed": {
+                "42": 1.0,
+                "43": 1.0,
+                "44": 1.0
+              },
+              "mean": 1.0,
+              "min": 1.0,
+              "max": 1.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "t_p95_fpr": {
+              "values_by_seed": {
+                "42": 0.2,
+                "43": 0.2,
+                "44": 0.13333333333333333
+              },
+              "mean": 0.17777777777777778,
+              "min": 0.13333333333333333,
+              "max": 0.2,
+              "range_span": 0.06666666666666668,
+              "std_ddof1": 0.03849001794597506
+            },
+            "t_p95_f1": {
+              "values_by_seed": {
+                "42": 0.9770992366412213,
+                "43": 0.9770992366412213,
+                "44": 0.9846153846153847
+              },
+              "mean": 0.9796046192992757,
+              "min": 0.9770992366412213,
+              "max": 0.9846153846153847,
+              "range_span": 0.007516147974163334,
+              "std_ddof1": 0.0043394500561522616
+            },
+            "image_auroc": {
+              "values_by_seed": {
+                "42": 1.0,
+                "43": 1.0,
+                "44": 1.0
+              },
+              "mean": 1.0,
+              "min": 1.0,
+              "max": 1.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "fpr_at_tpr1_float": {
+              "values_by_seed": {
+                "42": 0.0,
+                "43": 0.0,
+                "44": 0.0
+              },
+              "mean": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            }
+          },
+          "screw": {
+            "t_p95_tpr": {
+              "values_by_seed": {
+                "42": 0.963855421686747,
+                "43": 0.9518072289156626,
+                "44": 0.8674698795180723
+              },
+              "mean": 0.927710843373494,
+              "min": 0.8674698795180723,
+              "max": 0.963855421686747,
+              "range_span": 0.09638554216867468,
+              "std_ddof1": 0.05251685474145387
+            },
+            "t_p95_fpr": {
+              "values_by_seed": {
+                "42": 0.10344827586206896,
+                "43": 0.13793103448275862,
+                "44": 0.10344827586206896
+              },
+              "mean": 0.11494252873563217,
+              "min": 0.10344827586206896,
+              "max": 0.13793103448275862,
+              "range_span": 0.034482758620689655,
+              "std_ddof1": 0.01990862997205606
+            },
+            "t_p95_f1": {
+              "values_by_seed": {
+                "42": 0.963855421686747,
+                "43": 0.9518072289156626,
+                "44": 0.9113924050632911
+              },
+              "mean": 0.9423516852219002,
+              "min": 0.9113924050632911,
+              "max": 0.963855421686747,
+              "range_span": 0.05246301662345587,
+              "std_ddof1": 0.027479947383805867
+            },
+            "image_auroc": {
+              "values_by_seed": {
+                "42": 0.9721645201495638,
+                "43": 0.9804736186123806,
+                "44": 0.9563772330702119
+              },
+              "mean": 0.9696717906107187,
+              "min": 0.9563772330702119,
+              "max": 0.9804736186123806,
+              "range_span": 0.02409638554216864,
+              "std_ddof1": 0.012240066358667397
+            },
+            "fpr_at_tpr1_float": {
+              "values_by_seed": {
+                "42": 0.3793103448275862,
+                "43": 0.3448275862068966,
+                "44": 0.27586206896551724
+              },
+              "mean": 0.3333333333333333,
+              "min": 0.27586206896551724,
+              "max": 0.3793103448275862,
+              "range_span": 0.10344827586206895,
+              "std_ddof1": 0.05267328385006712
+            }
+          },
+          "cable": {
+            "t_p95_tpr": {
+              "values_by_seed": {
+                "42": 0.984375,
+                "43": 1.0,
+                "44": 0.984375
+              },
+              "mean": 0.9895833333333334,
+              "min": 0.984375,
+              "max": 1.0,
+              "range_span": 0.015625,
+              "std_ddof1": 0.009021097956087904
+            },
+            "t_p95_fpr": {
+              "values_by_seed": {
+                "42": 0.07317073170731707,
+                "43": 0.0975609756097561,
+                "44": 0.07317073170731707
+              },
+              "mean": 0.08130081300813008,
+              "min": 0.07317073170731707,
+              "max": 0.0975609756097561,
+              "range_span": 0.024390243902439032,
+              "std_ddof1": 0.014081713882673805
+            },
+            "t_p95_f1": {
+              "values_by_seed": {
+                "42": 0.9692307692307692,
+                "43": 0.9696969696969697,
+                "44": 0.9692307692307692
+              },
+              "mean": 0.9693861693861695,
+              "min": 0.9692307692307692,
+              "max": 0.9696969696969697,
+              "range_span": 0.0004662004662004948,
+              "std_ddof1": 0.0002691609646571847
+            },
+            "image_auroc": {
+              "values_by_seed": {
+                "42": 0.9961890243902439,
+                "43": 0.9977134146341463,
+                "44": 0.9954268292682926
+              },
+              "mean": 0.9964430894308943,
+              "min": 0.9954268292682926,
+              "max": 0.9977134146341463,
+              "range_span": 0.0022865853658536883,
+              "std_ddof1": 0.0011642722802225275
+            },
+            "fpr_at_tpr1_float": {
+              "values_by_seed": {
+                "42": 0.07317073170731707,
+                "43": 0.04878048780487805,
+                "44": 0.12195121951219512
+              },
+              "mean": 0.08130081300813008,
+              "min": 0.04878048780487805,
+              "max": 0.12195121951219512,
+              "range_span": 0.07317073170731707,
+              "std_ddof1": 0.037256712967120645
+            }
+          },
+          "transistor": {
+            "t_p95_tpr": {
+              "values_by_seed": {
+                "42": 1.0,
+                "43": 1.0,
+                "44": 0.9285714285714286
+              },
+              "mean": 0.9761904761904763,
+              "min": 0.9285714285714286,
+              "max": 1.0,
+              "range_span": 0.0714285714285714,
+              "std_ddof1": 0.041239304942116105
+            },
+            "t_p95_fpr": {
+              "values_by_seed": {
+                "42": 0.07142857142857142,
+                "43": 0.09523809523809523,
+                "44": 0.047619047619047616
+              },
+              "mean": 0.07142857142857142,
+              "min": 0.047619047619047616,
+              "max": 0.09523809523809523,
+              "range_span": 0.047619047619047616,
+              "std_ddof1": 0.023809523809523808
+            },
+            "t_p95_f1": {
+              "values_by_seed": {
+                "42": 0.9491525423728814,
+                "43": 0.9333333333333333,
+                "44": 0.9285714285714286
+              },
+              "mean": 0.937019101425881,
+              "min": 0.9285714285714286,
+              "max": 0.9491525423728814,
+              "range_span": 0.020581113801452777,
+              "std_ddof1": 0.010774239005661601
+            },
+            "image_auroc": {
+              "values_by_seed": {
+                "42": 0.9974489795918366,
+                "43": 0.9965986394557823,
+                "44": 0.9940476190476191
+              },
+              "mean": 0.996031746031746,
+              "min": 0.9940476190476191,
+              "max": 0.9974489795918366,
+              "range_span": 0.00340136054421758,
+              "std_ddof1": 0.0017701241492058483
+            },
+            "fpr_at_tpr1_float": {
+              "values_by_seed": {
+                "42": 0.047619047619047616,
+                "43": 0.047619047619047616,
+                "44": 0.07142857142857142
+              },
+              "mean": 0.05555555555555555,
+              "min": 0.047619047619047616,
+              "max": 0.07142857142857142,
+              "range_span": 0.023809523809523808,
+              "std_ddof1": 0.013746434980705375
+            }
+          },
+          "grid": {
+            "t_p95_tpr": {
+              "values_by_seed": {
+                "42": 1.0,
+                "43": 1.0,
+                "44": 1.0
+              },
+              "mean": 1.0,
+              "min": 1.0,
+              "max": 1.0,
+              "range_span": 0.0,
+              "std_ddof1": 0.0
+            },
+            "t_p95_fpr": {
+              "values_by_seed": {
+                "42": 0.2,
+                "43": 0.06666666666666667,
+                "44": 0.13333333333333333
+              },
+              "mean": 0.13333333333333333,
+              "min": 0.06666666666666667,
+              "max": 0.2,
+              "range_span": 0.13333333333333336,
+              "std_ddof1": 0.06666666666666668
+            },
+            "t_p95_f1": {
+              "values_by_seed": {
+                "42": 0.963855421686747,
+                "43": 0.9876543209876543,
+                "44": 0.975609756097561
+              },
+              "mean": 0.975706499590654,
+              "min": 0.963855421686747,
+              "max": 0.9876543209876543,
+              "range_span": 0.023798899300907284,
+              "std_ddof1": 0.011899744596472363
+            },
+            "image_auroc": {
+              "values_by_seed": {
+                "42": 0.9983333333333333,
+                "43": 1.0,
+                "44": 0.9983333333333333
+              },
+              "mean": 0.9988888888888888,
+              "min": 0.9983333333333333,
+              "max": 1.0,
+              "range_span": 0.0016666666666667052,
+              "std_ddof1": 0.0009622504486493984
+            },
+            "fpr_at_tpr1_float": {
+              "values_by_seed": {
+                "42": 0.06666666666666667,
+                "43": 0.0,
+                "44": 0.06666666666666667
+              },
+              "mean": 0.044444444444444446,
+              "min": 0.0,
+              "max": 0.06666666666666667,
+              "range_span": 0.06666666666666667,
+              "std_ddof1": 0.03849001794597505
+            }
+          }
+        },
+        "macro": {
+          "t_p95_tpr": {
+            "values_by_seed": {
+              "42": 0.9896460843373494,
+              "43": 0.9903614457831325,
+              "44": 0.9560832616179002
+            },
+            "mean": 0.9786969305794607,
+            "min": 0.9560832616179002,
+            "max": 0.9903614457831325,
+            "range_span": 0.034278184165232206,
+            "std_ddof1": 0.019587277846265662
+          },
+          "t_p95_fpr": {
+            "values_by_seed": {
+              "42": 0.12960951579959148,
+              "43": 0.11947935439945531,
+              "44": 0.09818094437102007
+            },
+            "mean": 0.11575660485668897,
+            "min": 0.09818094437102007,
+            "max": 0.12960951579959148,
+            "range_span": 0.03142857142857142,
+            "std_ddof1": 0.01604159978396261
+          },
+          "t_p95_f1": {
+            "values_by_seed": {
+              "42": 0.9646386783236732,
+              "43": 0.9639182179149683,
+              "44": 0.9538839487156869
+            },
+            "mean": 0.9608136149847762,
+            "min": 0.9538839487156869,
+            "max": 0.9646386783236732,
+            "range_span": 0.01075472960798629,
+            "std_ddof1": 0.00601206884115964
+          },
+          "image_auroc": {
+            "values_by_seed": {
+              "42": 0.9928271714929954,
+              "43": 0.9949571345404618,
+              "44": 0.9888370029438913
+            },
+            "mean": 0.9922071029924494,
+            "min": 0.9888370029438913,
+            "max": 0.9949571345404618,
+            "range_span": 0.006120131596570433,
+            "std_ddof1": 0.003106825775427689
+          },
+          "fpr_at_tpr1_float": {
+            "values_by_seed": {
+              "42": 0.11335335816412351,
+              "43": 0.08824542432616445,
+              "44": 0.10718170531459008
+            },
+            "mean": 0.10292682926829268,
+            "min": 0.08824542432616445,
+            "max": 0.11335335816412351,
+            "range_span": 0.025107933837959062,
+            "std_ddof1": 0.013083579901152779
+          }
+        }
+      }
+    }
+  }
+}

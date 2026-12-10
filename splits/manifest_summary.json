@@ -1,0 +1,72 @@
+{
+  "schema": "v2-3090-manifest-v1",
+  "generated_at": "2026-11-28T22:10:58+08:00",
+  "frozen_manifest": {
+    "path": "/home/k/projects/exeriment/exeriment1/repro/artifacts/stage-d-20261109/returned/train_val_only_manifest.csv",
+    "sha256": "9872f05c1080da92fa8247bbe42de4ccb7fc701d510a42fecce49d6f8bd2f954"
+  },
+  "data_root": "/home/k/projects/exeriment/exeriment2/v2-3090-suite-20261128/bundle/data",
+  "categories": [
+    "metal_nut",
+    "screw",
+    "cable",
+    "transistor",
+    "grid"
+  ],
+  "counts": {
+    "dev": 182,
+    "dev_normal": 60,
+    "dev_anomaly": 122,
+    "holdout": 421,
+    "holdout_normal": 142,
+    "holdout_anomaly": 279,
+    "test_total": 603,
+    "per_category": {
+      "metal_nut": {
+        "test_normal": 22,
+        "test_anomaly": 93,
+        "dev_normal": 7,
+        "dev_anomaly": 29,
+        "holdout_normal": 15,
+        "holdout_anomaly": 64
+      },
+      "screw": {
+        "test_normal": 41,
+        "test_anomaly": 119,
+        "dev_normal": 12,
+        "dev_anomaly": 36,
+        "holdout_normal": 29,
+        "holdout_anomaly": 83
+      },
+      "cable": {
+        "test_normal": 58,
+        "test_anomaly": 92,
+        "dev_normal": 17,
+        "dev_anomaly": 28,
+        "holdout_normal": 41,
+        "holdout_anomaly": 64
+      },
+      "transistor": {
+        "test_normal": 60,
+        "test_anomaly": 40,
+        "dev_normal": 18,
+        "dev_anomaly": 12,
+        "holdout_normal": 42,
+        "holdout_anomaly": 28
+      },
+      "grid": {
+        "test_normal": 21,
+        "test_anomaly": 57,
+        "dev_normal": 6,
+        "dev_anomaly": 17,
+        "holdout_normal": 15,
+        "holdout_anomaly": 40
+      }
+    }
+  },
+  "assertions": {
+    "dev_holdout_disjoint": true,
+    "dev_holdout_union_full_test": true,
+    "dev_image_sha256_matches_frozen_manifest": true
+  }
+}

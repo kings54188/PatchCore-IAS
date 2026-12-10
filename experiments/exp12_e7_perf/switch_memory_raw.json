@@ -1,0 +1,2301 @@
+{
+  "schema": "exp12-e7-switch-memory-v1",
+  "repeats": 3,
+  "machine_memory": {
+    "memtotal_mib": 15259.49,
+    "memtotal_gib": 14.902,
+    "memavailable_mib": 12383.67,
+    "memavailable_gib": 12.093,
+    "swaptotal_mib": 4096.0,
+    "swaptotal_gib": 4.0
+  },
+  "started_at": "2026-12-08T09:22:58+08:00",
+  "finished_at": "2026-12-08T09:26:25+08:00",
+  "wall_seconds": 207.967,
+  "loadavg_start": [
+    1.57861328125,
+    1.62939453125,
+    1.8134765625
+  ],
+  "loadavg_end": [
+    1.8779296875,
+    1.90234375,
+    1.9013671875
+  ],
+  "cold_bank_runs": [
+    {
+      "category": "metal_nut",
+      "protocol": "center224",
+      "bank_vectors": 17248,
+      "bank_bytes": 70647808,
+      "bank_mib": 67.375,
+      "bank_sha256": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7",
+      "bank_read_verify_ms": 123.33286000011867,
+      "faiss_fit_ms": 34.11921200040524,
+      "bank_plus_faiss_ms": 157.4520720005239,
+      "mem_before": {
+        "vmrss_mib": 247.51953125,
+        "vmhwm_mib": 247.51953125,
+        "ru_maxrss_mib": 247.140625
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 315.13671875,
+        "vmhwm_mib": 382.2265625,
+        "ru_maxrss_mib": 382.2265625
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 450.16015625,
+        "vmhwm_mib": 450.16015625,
+        "ru_maxrss_mib": 449.8359375
+      },
+      "repeat": 1
+    },
+    {
+      "category": "metal_nut",
+      "protocol": "center224",
+      "bank_vectors": 17248,
+      "bank_bytes": 70647808,
+      "bank_mib": 67.375,
+      "bank_sha256": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7",
+      "bank_read_verify_ms": 122.66773900046246,
+      "faiss_fit_ms": 33.93937300006655,
+      "bank_plus_faiss_ms": 156.607112000529,
+      "mem_before": {
+        "vmrss_mib": 247.59375,
+        "vmhwm_mib": 247.59375,
+        "ru_maxrss_mib": 247.30078125
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 315.2109375,
+        "vmhwm_mib": 382.19140625,
+        "ru_maxrss_mib": 382.19140625
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 450.234375,
+        "vmhwm_mib": 450.234375,
+        "ru_maxrss_mib": 449.91796875
+      },
+      "repeat": 2
+    },
+    {
+      "category": "metal_nut",
+      "protocol": "center224",
+      "bank_vectors": 17248,
+      "bank_bytes": 70647808,
+      "bank_mib": 67.375,
+      "bank_sha256": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7",
+      "bank_read_verify_ms": 122.445727000013,
+      "faiss_fit_ms": 34.04260000024806,
+      "bank_plus_faiss_ms": 156.48832700026105,
+      "mem_before": {
+        "vmrss_mib": 247.60546875,
+        "vmhwm_mib": 247.60546875,
+        "ru_maxrss_mib": 247.26171875
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 315.22265625,
+        "vmhwm_mib": 382.36328125,
+        "ru_maxrss_mib": 382.36328125
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 450.24609375,
+        "vmhwm_mib": 450.24609375,
+        "ru_maxrss_mib": 449.97265625
+      },
+      "repeat": 3
+    },
+    {
+      "category": "screw",
+      "protocol": "center224",
+      "bank_vectors": 25088,
+      "bank_bytes": 102760448,
+      "bank_mib": 98.0,
+      "bank_sha256": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+      "bank_read_verify_ms": 178.7021480004114,
+      "faiss_fit_ms": 48.88131000006979,
+      "bank_plus_faiss_ms": 227.5834580004812,
+      "mem_before": {
+        "vmrss_mib": 247.6015625,
+        "vmhwm_mib": 247.6015625,
+        "ru_maxrss_mib": 247.28515625
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 345.84765625,
+        "vmhwm_mib": 443.6796875,
+        "ru_maxrss_mib": 443.6796875
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 542.12109375,
+        "vmhwm_mib": 542.12109375,
+        "ru_maxrss_mib": 541.9140625
+      },
+      "repeat": 1
+    },
+    {
+      "category": "screw",
+      "protocol": "center224",
+      "bank_vectors": 25088,
+      "bank_bytes": 102760448,
+      "bank_mib": 98.0,
+      "bank_sha256": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+      "bank_read_verify_ms": 178.6764469998161,
+      "faiss_fit_ms": 48.48545999993803,
+      "bank_plus_faiss_ms": 227.16190699975414,
+      "mem_before": {
+        "vmrss_mib": 247.62109375,
+        "vmhwm_mib": 247.62109375,
+        "ru_maxrss_mib": 247.03125
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 345.8671875,
+        "vmhwm_mib": 443.42578125,
+        "ru_maxrss_mib": 443.42578125
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 542.140625,
+        "vmhwm_mib": 542.140625,
+        "ru_maxrss_mib": 541.66015625
+      },
+      "repeat": 2
+    },
+    {
+      "category": "screw",
+      "protocol": "center224",
+      "bank_vectors": 25088,
+      "bank_bytes": 102760448,
+      "bank_mib": 98.0,
+      "bank_sha256": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+      "bank_read_verify_ms": 178.3253319999858,
+      "faiss_fit_ms": 48.36751199945866,
+      "bank_plus_faiss_ms": 226.69284399944445,
+      "mem_before": {
+        "vmrss_mib": 247.59765625,
+        "vmhwm_mib": 247.59765625,
+        "ru_maxrss_mib": 247.26953125
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 345.84375,
+        "vmhwm_mib": 443.43359375,
+        "ru_maxrss_mib": 443.43359375
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 542.1171875,
+        "vmhwm_mib": 542.1171875,
+        "ru_maxrss_mib": 541.78515625
+      },
+      "repeat": 3
+    },
+    {
+      "category": "cable",
+      "protocol": "center224",
+      "bank_vectors": 17561,
+      "bank_bytes": 71929856,
+      "bank_mib": 68.598,
+      "bank_sha256": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8",
+      "bank_read_verify_ms": 125.14308800018625,
+      "faiss_fit_ms": 34.18542899999011,
+      "bank_plus_faiss_ms": 159.32851700017636,
+      "mem_before": {
+        "vmrss_mib": 247.62109375,
+        "vmhwm_mib": 247.62109375,
+        "ru_maxrss_mib": 247.28515625
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 316.4609375,
+        "vmhwm_mib": 384.54296875,
+        "ru_maxrss_mib": 384.54296875
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 453.9296875,
+        "vmhwm_mib": 453.9296875,
+        "ru_maxrss_mib": 453.58984375
+      },
+      "repeat": 1
+    },
+    {
+      "category": "cable",
+      "protocol": "center224",
+      "bank_vectors": 17561,
+      "bank_bytes": 71929856,
+      "bank_mib": 68.598,
+      "bank_sha256": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8",
+      "bank_read_verify_ms": 125.34263700035808,
+      "faiss_fit_ms": 34.27688499959913,
+      "bank_plus_faiss_ms": 159.61952199995721,
+      "mem_before": {
+        "vmrss_mib": 247.4765625,
+        "vmhwm_mib": 247.4765625,
+        "ru_maxrss_mib": 247.20703125
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 316.31640625,
+        "vmhwm_mib": 384.453125,
+        "ru_maxrss_mib": 384.453125
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 453.78515625,
+        "vmhwm_mib": 453.78515625,
+        "ru_maxrss_mib": 453.5
+      },
+      "repeat": 2
+    },
+    {
+      "category": "cable",
+      "protocol": "center224",
+      "bank_vectors": 17561,
+      "bank_bytes": 71929856,
+      "bank_mib": 68.598,
+      "bank_sha256": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8",
+      "bank_read_verify_ms": 124.76303599942185,
+      "faiss_fit_ms": 34.17196000009426,
+      "bank_plus_faiss_ms": 158.9349959995161,
+      "mem_before": {
+        "vmrss_mib": 247.45703125,
+        "vmhwm_mib": 247.45703125,
+        "ru_maxrss_mib": 247.17578125
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 316.296875,
+        "vmhwm_mib": 384.4375,
+        "ru_maxrss_mib": 384.4375
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 453.765625,
+        "vmhwm_mib": 453.765625,
+        "ru_maxrss_mib": 453.484375
+      },
+      "repeat": 3
+    },
+    {
+      "category": "transistor",
+      "protocol": "center224",
+      "bank_vectors": 16699,
+      "bank_bytes": 68399104,
+      "bank_mib": 65.23,
+      "bank_sha256": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988",
+      "bank_read_verify_ms": 119.82370799978526,
+      "faiss_fit_ms": 33.365283999955864,
+      "bank_plus_faiss_ms": 153.18899199974112,
+      "mem_before": {
+        "vmrss_mib": 247.6328125,
+        "vmhwm_mib": 247.6328125,
+        "ru_maxrss_mib": 247.3515625
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 313.10546875,
+        "vmhwm_mib": 377.875,
+        "ru_maxrss_mib": 377.875
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 443.83984375,
+        "vmhwm_mib": 443.83984375,
+        "ru_maxrss_mib": 443.5625
+      },
+      "repeat": 1
+    },
+    {
+      "category": "transistor",
+      "protocol": "center224",
+      "bank_vectors": 16699,
+      "bank_bytes": 68399104,
+      "bank_mib": 65.23,
+      "bank_sha256": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988",
+      "bank_read_verify_ms": 121.42069499986974,
+      "faiss_fit_ms": 33.199299000443716,
+      "bank_plus_faiss_ms": 154.61999400031345,
+      "mem_before": {
+        "vmrss_mib": 247.5,
+        "vmhwm_mib": 247.5,
+        "ru_maxrss_mib": 247.31640625
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 312.97265625,
+        "vmhwm_mib": 377.8046875,
+        "ru_maxrss_mib": 377.8046875
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 443.70703125,
+        "vmhwm_mib": 443.70703125,
+        "ru_maxrss_mib": 443.4921875
+      },
+      "repeat": 2
+    },
+    {
+      "category": "transistor",
+      "protocol": "center224",
+      "bank_vectors": 16699,
+      "bank_bytes": 68399104,
+      "bank_mib": 65.23,
+      "bank_sha256": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988",
+      "bank_read_verify_ms": 118.6404259997289,
+      "faiss_fit_ms": 32.7744160003931,
+      "bank_plus_faiss_ms": 151.414842000122,
+      "mem_before": {
+        "vmrss_mib": 247.484375,
+        "vmhwm_mib": 247.484375,
+        "ru_maxrss_mib": 247.09765625
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 312.95703125,
+        "vmhwm_mib": 377.61328125,
+        "ru_maxrss_mib": 377.61328125
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 443.69140625,
+        "vmhwm_mib": 443.69140625,
+        "ru_maxrss_mib": 443.30078125
+      },
+      "repeat": 3
+    },
+    {
+      "category": "grid",
+      "protocol": "center224",
+      "bank_vectors": 20697,
+      "bank_bytes": 84774912,
+      "bank_mib": 80.848,
+      "bank_sha256": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a",
+      "bank_read_verify_ms": 146.16523800032155,
+      "faiss_fit_ms": 40.695173000131035,
+      "bank_plus_faiss_ms": 186.8604110004526,
+      "mem_before": {
+        "vmrss_mib": 247.578125,
+        "vmhwm_mib": 247.578125,
+        "ru_maxrss_mib": 247.32421875
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 328.66796875,
+        "vmhwm_mib": 409.08203125,
+        "ru_maxrss_mib": 409.08203125
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 490.63671875,
+        "vmhwm_mib": 490.63671875,
+        "ru_maxrss_mib": 490.37890625
+      },
+      "repeat": 1
+    },
+    {
+      "category": "grid",
+      "protocol": "center224",
+      "bank_vectors": 20697,
+      "bank_bytes": 84774912,
+      "bank_mib": 80.848,
+      "bank_sha256": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a",
+      "bank_read_verify_ms": 146.7259600003672,
+      "faiss_fit_ms": 40.21272699992551,
+      "bank_plus_faiss_ms": 186.9386870002927,
+      "mem_before": {
+        "vmrss_mib": 247.50390625,
+        "vmhwm_mib": 247.50390625,
+        "ru_maxrss_mib": 247.04296875
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 328.59375,
+        "vmhwm_mib": 408.98046875,
+        "ru_maxrss_mib": 408.98046875
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 490.5625,
+        "vmhwm_mib": 490.5625,
+        "ru_maxrss_mib": 490.16015625
+      },
+      "repeat": 2
+    },
+    {
+      "category": "grid",
+      "protocol": "center224",
+      "bank_vectors": 20697,
+      "bank_bytes": 84774912,
+      "bank_mib": 80.848,
+      "bank_sha256": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a",
+      "bank_read_verify_ms": 148.12187299958168,
+      "faiss_fit_ms": 40.52676799983601,
+      "bank_plus_faiss_ms": 188.6486409994177,
+      "mem_before": {
+        "vmrss_mib": 247.55859375,
+        "vmhwm_mib": 247.55859375,
+        "ru_maxrss_mib": 247.3203125
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 328.6484375,
+        "vmhwm_mib": 409.08203125,
+        "ru_maxrss_mib": 409.08203125
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 490.6171875,
+        "vmhwm_mib": 490.6171875,
+        "ru_maxrss_mib": 490.37890625
+      },
+      "repeat": 3
+    },
+    {
+      "category": "metal_nut",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 17248,
+      "bank_bytes": 70647808,
+      "bank_mib": 67.375,
+      "bank_sha256": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+      "bank_read_verify_ms": 122.67422999957489,
+      "faiss_fit_ms": 34.102671000255214,
+      "bank_plus_faiss_ms": 156.7769009998301,
+      "mem_before": {
+        "vmrss_mib": 247.56640625,
+        "vmhwm_mib": 247.56640625,
+        "ru_maxrss_mib": 247.2109375
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 315.18359375,
+        "vmhwm_mib": 382.29296875,
+        "ru_maxrss_mib": 382.29296875
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 450.20703125,
+        "vmhwm_mib": 450.20703125,
+        "ru_maxrss_mib": 449.90234375
+      },
+      "repeat": 1
+    },
+    {
+      "category": "metal_nut",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 17248,
+      "bank_bytes": 70647808,
+      "bank_mib": 67.375,
+      "bank_sha256": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+      "bank_read_verify_ms": 122.53692900048918,
+      "faiss_fit_ms": 34.377261999907205,
+      "bank_plus_faiss_ms": 156.91419100039639,
+      "mem_before": {
+        "vmrss_mib": 247.5546875,
+        "vmhwm_mib": 247.5546875,
+        "ru_maxrss_mib": 247.27734375
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 315.171875,
+        "vmhwm_mib": 382.35546875,
+        "ru_maxrss_mib": 382.35546875
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 450.1953125,
+        "vmhwm_mib": 450.1953125,
+        "ru_maxrss_mib": 449.96484375
+      },
+      "repeat": 2
+    },
+    {
+      "category": "metal_nut",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 17248,
+      "bank_bytes": 70647808,
+      "bank_mib": 67.375,
+      "bank_sha256": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+      "bank_read_verify_ms": 123.59900799947354,
+      "faiss_fit_ms": 34.34950900009426,
+      "bank_plus_faiss_ms": 157.9485169995678,
+      "mem_before": {
+        "vmrss_mib": 247.5078125,
+        "vmhwm_mib": 247.5078125,
+        "ru_maxrss_mib": 247.10546875
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 315.125,
+        "vmhwm_mib": 382.203125,
+        "ru_maxrss_mib": 382.203125
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 450.1484375,
+        "vmhwm_mib": 450.1484375,
+        "ru_maxrss_mib": 449.8125
+      },
+      "repeat": 3
+    },
+    {
+      "category": "screw",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 25088,
+      "bank_bytes": 102760448,
+      "bank_mib": 98.0,
+      "bank_sha256": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+      "bank_read_verify_ms": 178.1900489995678,
+      "faiss_fit_ms": 48.479025999768055,
+      "bank_plus_faiss_ms": 226.66907499933586,
+      "mem_before": {
+        "vmrss_mib": 247.56640625,
+        "vmhwm_mib": 247.56640625,
+        "ru_maxrss_mib": 247.2890625
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 345.81640625,
+        "vmhwm_mib": 443.5234375,
+        "ru_maxrss_mib": 443.5234375
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 542.08984375,
+        "vmhwm_mib": 542.08984375,
+        "ru_maxrss_mib": 541.875
+      },
+      "repeat": 1
+    },
+    {
+      "category": "screw",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 25088,
+      "bank_bytes": 102760448,
+      "bank_mib": 98.0,
+      "bank_sha256": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+      "bank_read_verify_ms": 178.35749999994732,
+      "faiss_fit_ms": 50.073823999809974,
+      "bank_plus_faiss_ms": 228.4313239997573,
+      "mem_before": {
+        "vmrss_mib": 247.5859375,
+        "vmhwm_mib": 247.5859375,
+        "ru_maxrss_mib": 247.29296875
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 345.83203125,
+        "vmhwm_mib": 443.62890625,
+        "ru_maxrss_mib": 443.62890625
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 542.10546875,
+        "vmhwm_mib": 542.10546875,
+        "ru_maxrss_mib": 541.86328125
+      },
+      "repeat": 2
+    },
+    {
+      "category": "screw",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 25088,
+      "bank_bytes": 102760448,
+      "bank_mib": 98.0,
+      "bank_sha256": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+      "bank_read_verify_ms": 185.48386200018285,
+      "faiss_fit_ms": 48.488163000001805,
+      "bank_plus_faiss_ms": 233.97202500018466,
+      "mem_before": {
+        "vmrss_mib": 247.53125,
+        "vmhwm_mib": 247.53125,
+        "ru_maxrss_mib": 247.23828125
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 345.77734375,
+        "vmhwm_mib": 443.484375,
+        "ru_maxrss_mib": 443.484375
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 542.05078125,
+        "vmhwm_mib": 542.05078125,
+        "ru_maxrss_mib": 541.8359375
+      },
+      "repeat": 3
+    },
+    {
+      "category": "cable",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 17561,
+      "bank_bytes": 71929856,
+      "bank_mib": 68.598,
+      "bank_sha256": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+      "bank_read_verify_ms": 125.80016500032798,
+      "faiss_fit_ms": 34.160427999267995,
+      "bank_plus_faiss_ms": 159.96059299959597,
+      "mem_before": {
+        "vmrss_mib": 247.59765625,
+        "vmhwm_mib": 247.59765625,
+        "ru_maxrss_mib": 247.30078125
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 316.4375,
+        "vmhwm_mib": 384.73828125,
+        "ru_maxrss_mib": 384.73828125
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 453.90625,
+        "vmhwm_mib": 453.90625,
+        "ru_maxrss_mib": 453.66796875
+      },
+      "repeat": 1
+    },
+    {
+      "category": "cable",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 17561,
+      "bank_bytes": 71929856,
+      "bank_mib": 68.598,
+      "bank_sha256": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+      "bank_read_verify_ms": 125.82851799925265,
+      "faiss_fit_ms": 34.5331320004334,
+      "bank_plus_faiss_ms": 160.36164999968605,
+      "mem_before": {
+        "vmrss_mib": 247.4921875,
+        "vmhwm_mib": 247.4921875,
+        "ru_maxrss_mib": 247.20703125
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 316.33203125,
+        "vmhwm_mib": 384.453125,
+        "ru_maxrss_mib": 384.453125
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 453.80078125,
+        "vmhwm_mib": 453.80078125,
+        "ru_maxrss_mib": 453.5
+      },
+      "repeat": 2
+    },
+    {
+      "category": "cable",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 17561,
+      "bank_bytes": 71929856,
+      "bank_mib": 68.598,
+      "bank_sha256": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+      "bank_read_verify_ms": 127.3434280001311,
+      "faiss_fit_ms": 33.7720609995813,
+      "bank_plus_faiss_ms": 161.1154889997124,
+      "mem_before": {
+        "vmrss_mib": 247.484375,
+        "vmhwm_mib": 247.484375,
+        "ru_maxrss_mib": 247.22265625
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 316.32421875,
+        "vmhwm_mib": 384.6484375,
+        "ru_maxrss_mib": 384.6484375
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 453.79296875,
+        "vmhwm_mib": 453.79296875,
+        "ru_maxrss_mib": 453.578125
+      },
+      "repeat": 3
+    },
+    {
+      "category": "transistor",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 16699,
+      "bank_bytes": 68399104,
+      "bank_mib": 65.23,
+      "bank_sha256": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+      "bank_read_verify_ms": 119.33429800046724,
+      "faiss_fit_ms": 32.43228500014084,
+      "bank_plus_faiss_ms": 151.76658300060808,
+      "mem_before": {
+        "vmrss_mib": 247.65234375,
+        "vmhwm_mib": 247.65234375,
+        "ru_maxrss_mib": 247.3125
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 313.125,
+        "vmhwm_mib": 378.01953125,
+        "ru_maxrss_mib": 378.01953125
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 443.859375,
+        "vmhwm_mib": 443.859375,
+        "ru_maxrss_mib": 443.58984375
+      },
+      "repeat": 1
+    },
+    {
+      "category": "transistor",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 16699,
+      "bank_bytes": 68399104,
+      "bank_mib": 65.23,
+      "bank_sha256": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+      "bank_read_verify_ms": 118.42997299936542,
+      "faiss_fit_ms": 32.492326000465255,
+      "bank_plus_faiss_ms": 150.92229899983067,
+      "mem_before": {
+        "vmrss_mib": 247.6015625,
+        "vmhwm_mib": 247.6015625,
+        "ru_maxrss_mib": 247.26953125
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 313.07421875,
+        "vmhwm_mib": 377.96875,
+        "ru_maxrss_mib": 377.96875
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 443.80859375,
+        "vmhwm_mib": 443.80859375,
+        "ru_maxrss_mib": 443.5390625
+      },
+      "repeat": 2
+    },
+    {
+      "category": "transistor",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 16699,
+      "bank_bytes": 68399104,
+      "bank_mib": 65.23,
+      "bank_sha256": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+      "bank_read_verify_ms": 119.68509899998026,
+      "faiss_fit_ms": 32.39682100047503,
+      "bank_plus_faiss_ms": 152.08192000045528,
+      "mem_before": {
+        "vmrss_mib": 247.3984375,
+        "vmhwm_mib": 247.3984375,
+        "ru_maxrss_mib": 246.84765625
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 312.87109375,
+        "vmhwm_mib": 377.59765625,
+        "ru_maxrss_mib": 377.59765625
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 443.60546875,
+        "vmhwm_mib": 443.60546875,
+        "ru_maxrss_mib": 443.16796875
+      },
+      "repeat": 3
+    },
+    {
+      "category": "grid",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 20697,
+      "bank_bytes": 84774912,
+      "bank_mib": 80.848,
+      "bank_sha256": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376",
+      "bank_read_verify_ms": 146.07568500014168,
+      "faiss_fit_ms": 40.231593999124016,
+      "bank_plus_faiss_ms": 186.3072789992657,
+      "mem_before": {
+        "vmrss_mib": 247.5234375,
+        "vmhwm_mib": 247.5234375,
+        "ru_maxrss_mib": 247.171875
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 328.61328125,
+        "vmhwm_mib": 409.10546875,
+        "ru_maxrss_mib": 409.10546875
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 490.58203125,
+        "vmhwm_mib": 490.58203125,
+        "ru_maxrss_mib": 490.28515625
+      },
+      "repeat": 1
+    },
+    {
+      "category": "grid",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 20697,
+      "bank_bytes": 84774912,
+      "bank_mib": 80.848,
+      "bank_sha256": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376",
+      "bank_read_verify_ms": 147.6215550001143,
+      "faiss_fit_ms": 40.2866249996805,
+      "bank_plus_faiss_ms": 187.9081799997948,
+      "mem_before": {
+        "vmrss_mib": 247.4765625,
+        "vmhwm_mib": 247.4765625,
+        "ru_maxrss_mib": 247.1875
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 328.56640625,
+        "vmhwm_mib": 408.9453125,
+        "ru_maxrss_mib": 408.9453125
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 490.53515625,
+        "vmhwm_mib": 490.53515625,
+        "ru_maxrss_mib": 490.2421875
+      },
+      "repeat": 2
+    },
+    {
+      "category": "grid",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 20697,
+      "bank_bytes": 84774912,
+      "bank_mib": 80.848,
+      "bank_sha256": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376",
+      "bank_read_verify_ms": 148.1770990003497,
+      "faiss_fit_ms": 40.44103099931817,
+      "bank_plus_faiss_ms": 188.61812999966787,
+      "mem_before": {
+        "vmrss_mib": 247.546875,
+        "vmhwm_mib": 247.546875,
+        "ru_maxrss_mib": 247.2421875
+      },
+      "mem_after_bank": {
+        "vmrss_mib": 328.640625,
+        "vmhwm_mib": 409.1875,
+        "ru_maxrss_mib": 409.1875
+      },
+      "mem_after_faiss": {
+        "vmrss_mib": 490.609375,
+        "vmhwm_mib": 490.609375,
+        "ru_maxrss_mib": 490.3671875
+      },
+      "repeat": 3
+    }
+  ],
+  "cold_full_runs": [
+    {
+      "category": "metal_nut",
+      "protocol": "center224",
+      "bank_vectors": 17248,
+      "bank_bytes": 70647808,
+      "bank_sha256": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7",
+      "full_cold_init_ms": 2045.2894869995362,
+      "predictor_load_seconds_ms": 811.3251200002196,
+      "mem_before": {
+        "vmrss_mib": 34.953125,
+        "vmhwm_mib": 34.953125,
+        "ru_maxrss_mib": 34.78515625
+      },
+      "mem_after_init": {
+        "vmrss_mib": 741.57421875,
+        "vmhwm_mib": 808.625,
+        "ru_maxrss_mib": 808.625
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 765.76171875,
+        "vmhwm_mib": 808.625,
+        "ru_maxrss_mib": 808.625
+      },
+      "repeat": 1
+    },
+    {
+      "category": "metal_nut",
+      "protocol": "center224",
+      "bank_vectors": 17248,
+      "bank_bytes": 70647808,
+      "bank_sha256": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7",
+      "full_cold_init_ms": 2036.945392999769,
+      "predictor_load_seconds_ms": 809.8031580002498,
+      "mem_before": {
+        "vmrss_mib": 34.87109375,
+        "vmhwm_mib": 34.87109375,
+        "ru_maxrss_mib": 34.74609375
+      },
+      "mem_after_init": {
+        "vmrss_mib": 741.453125,
+        "vmhwm_mib": 808.50390625,
+        "ru_maxrss_mib": 808.50390625
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 751.8515625,
+        "vmhwm_mib": 808.50390625,
+        "ru_maxrss_mib": 808.50390625
+      },
+      "repeat": 2
+    },
+    {
+      "category": "metal_nut",
+      "protocol": "center224",
+      "bank_vectors": 17248,
+      "bank_bytes": 70647808,
+      "bank_sha256": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7",
+      "full_cold_init_ms": 2038.573613999688,
+      "predictor_load_seconds_ms": 809.9900529996376,
+      "mem_before": {
+        "vmrss_mib": 34.96875,
+        "vmhwm_mib": 34.96875,
+        "ru_maxrss_mib": 34.80078125
+      },
+      "mem_after_init": {
+        "vmrss_mib": 741.73828125,
+        "vmhwm_mib": 808.72265625,
+        "ru_maxrss_mib": 808.72265625
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 765.84765625,
+        "vmhwm_mib": 816.546875,
+        "ru_maxrss_mib": 816.546875
+      },
+      "repeat": 3
+    },
+    {
+      "category": "screw",
+      "protocol": "center224",
+      "bank_vectors": 25088,
+      "bank_bytes": 102760448,
+      "bank_sha256": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+      "full_cold_init_ms": 2107.901614000184,
+      "predictor_load_seconds_ms": 878.606626999499,
+      "mem_before": {
+        "vmrss_mib": 34.85546875,
+        "vmhwm_mib": 34.85546875,
+        "ru_maxrss_mib": 34.734375
+      },
+      "mem_after_init": {
+        "vmrss_mib": 802.609375,
+        "vmhwm_mib": 900.2734375,
+        "ru_maxrss_mib": 900.2734375
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 813.01953125,
+        "vmhwm_mib": 900.2734375,
+        "ru_maxrss_mib": 900.2734375
+      },
+      "repeat": 1
+    },
+    {
+      "category": "screw",
+      "protocol": "center224",
+      "bank_vectors": 25088,
+      "bank_bytes": 102760448,
+      "bank_sha256": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+      "full_cold_init_ms": 2104.277782000281,
+      "predictor_load_seconds_ms": 881.8145289997119,
+      "mem_before": {
+        "vmrss_mib": 34.84765625,
+        "vmhwm_mib": 34.84765625,
+        "ru_maxrss_mib": 34.72265625
+      },
+      "mem_after_init": {
+        "vmrss_mib": 802.703125,
+        "vmhwm_mib": 900.3671875,
+        "ru_maxrss_mib": 900.3671875
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 813.0703125,
+        "vmhwm_mib": 900.3671875,
+        "ru_maxrss_mib": 900.3671875
+      },
+      "repeat": 2
+    },
+    {
+      "category": "screw",
+      "protocol": "center224",
+      "bank_vectors": 25088,
+      "bank_bytes": 102760448,
+      "bank_sha256": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+      "full_cold_init_ms": 2129.083744000127,
+      "predictor_load_seconds_ms": 903.8761960000556,
+      "mem_before": {
+        "vmrss_mib": 34.88671875,
+        "vmhwm_mib": 34.88671875,
+        "ru_maxrss_mib": 34.71875
+      },
+      "mem_after_init": {
+        "vmrss_mib": 802.87890625,
+        "vmhwm_mib": 900.54296875,
+        "ru_maxrss_mib": 900.54296875
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 813.21484375,
+        "vmhwm_mib": 900.54296875,
+        "ru_maxrss_mib": 900.54296875
+      },
+      "repeat": 3
+    },
+    {
+      "category": "cable",
+      "protocol": "center224",
+      "bank_vectors": 17561,
+      "bank_bytes": 71929856,
+      "bank_sha256": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8",
+      "full_cold_init_ms": 2042.354167000667,
+      "predictor_load_seconds_ms": 815.0275059997512,
+      "mem_before": {
+        "vmrss_mib": 34.84765625,
+        "vmhwm_mib": 34.84765625,
+        "ru_maxrss_mib": 34.72265625
+      },
+      "mem_after_init": {
+        "vmrss_mib": 743.76953125,
+        "vmhwm_mib": 811.87890625,
+        "ru_maxrss_mib": 811.87890625
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 754.17578125,
+        "vmhwm_mib": 811.87890625,
+        "ru_maxrss_mib": 811.87890625
+      },
+      "repeat": 1
+    },
+    {
+      "category": "cable",
+      "protocol": "center224",
+      "bank_vectors": 17561,
+      "bank_bytes": 71929856,
+      "bank_sha256": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8",
+      "full_cold_init_ms": 2059.737110000242,
+      "predictor_load_seconds_ms": 838.9193880002495,
+      "mem_before": {
+        "vmrss_mib": 34.9609375,
+        "vmhwm_mib": 34.9609375,
+        "ru_maxrss_mib": 34.7890625
+      },
+      "mem_after_init": {
+        "vmrss_mib": 744.28515625,
+        "vmhwm_mib": 812.44921875,
+        "ru_maxrss_mib": 812.44921875
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 754.59375,
+        "vmhwm_mib": 812.44921875,
+        "ru_maxrss_mib": 812.44921875
+      },
+      "repeat": 2
+    },
+    {
+      "category": "cable",
+      "protocol": "center224",
+      "bank_vectors": 17561,
+      "bank_bytes": 71929856,
+      "bank_sha256": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8",
+      "full_cold_init_ms": 2065.8179090005433,
+      "predictor_load_seconds_ms": 837.9054740007632,
+      "mem_before": {
+        "vmrss_mib": 34.921875,
+        "vmhwm_mib": 34.921875,
+        "ru_maxrss_mib": 34.75390625
+      },
+      "mem_after_init": {
+        "vmrss_mib": 744.09765625,
+        "vmhwm_mib": 812.26171875,
+        "ru_maxrss_mib": 812.26171875
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 754.42578125,
+        "vmhwm_mib": 812.26171875,
+        "ru_maxrss_mib": 812.26171875
+      },
+      "repeat": 3
+    },
+    {
+      "category": "transistor",
+      "protocol": "center224",
+      "bank_vectors": 16699,
+      "bank_bytes": 68399104,
+      "bank_sha256": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988",
+      "full_cold_init_ms": 2025.3197160000127,
+      "predictor_load_seconds_ms": 801.1764109996875,
+      "mem_before": {
+        "vmrss_mib": 34.9140625,
+        "vmhwm_mib": 34.9140625,
+        "ru_maxrss_mib": 34.78515625
+      },
+      "mem_after_init": {
+        "vmrss_mib": 737.22265625,
+        "vmhwm_mib": 802.01953125,
+        "ru_maxrss_mib": 802.01953125
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 747.62890625,
+        "vmhwm_mib": 802.01953125,
+        "ru_maxrss_mib": 802.01953125
+      },
+      "repeat": 1
+    },
+    {
+      "category": "transistor",
+      "protocol": "center224",
+      "bank_vectors": 16699,
+      "bank_bytes": 68399104,
+      "bank_sha256": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988",
+      "full_cold_init_ms": 2049.1442630000165,
+      "predictor_load_seconds_ms": 810.4592110003068,
+      "mem_before": {
+        "vmrss_mib": 34.80078125,
+        "vmhwm_mib": 34.80078125,
+        "ru_maxrss_mib": 34.67578125
+      },
+      "mem_after_init": {
+        "vmrss_mib": 737.26953125,
+        "vmhwm_mib": 802.06640625,
+        "ru_maxrss_mib": 802.06640625
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 747.6015625,
+        "vmhwm_mib": 802.06640625,
+        "ru_maxrss_mib": 802.06640625
+      },
+      "repeat": 2
+    },
+    {
+      "category": "transistor",
+      "protocol": "center224",
+      "bank_vectors": 16699,
+      "bank_bytes": 68399104,
+      "bank_sha256": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988",
+      "full_cold_init_ms": 2072.1722319995024,
+      "predictor_load_seconds_ms": 841.1640559997977,
+      "mem_before": {
+        "vmrss_mib": 34.94140625,
+        "vmhwm_mib": 34.94140625,
+        "ru_maxrss_mib": 34.81640625
+      },
+      "mem_after_init": {
+        "vmrss_mib": 737.44140625,
+        "vmhwm_mib": 802.23828125,
+        "ru_maxrss_mib": 802.23828125
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 747.76171875,
+        "vmhwm_mib": 802.23828125,
+        "ru_maxrss_mib": 802.23828125
+      },
+      "repeat": 3
+    },
+    {
+      "category": "grid",
+      "protocol": "center224",
+      "bank_vectors": 20697,
+      "bank_bytes": 84774912,
+      "bank_sha256": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a",
+      "full_cold_init_ms": 2067.3031370006356,
+      "predictor_load_seconds_ms": 839.2894680000609,
+      "mem_before": {
+        "vmrss_mib": 34.8828125,
+        "vmhwm_mib": 34.8828125,
+        "ru_maxrss_mib": 34.76171875
+      },
+      "mem_after_init": {
+        "vmrss_mib": 768.48046875,
+        "vmhwm_mib": 848.828125,
+        "ru_maxrss_mib": 848.828125
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 778.87109375,
+        "vmhwm_mib": 848.828125,
+        "ru_maxrss_mib": 848.828125
+      },
+      "repeat": 1
+    },
+    {
+      "category": "grid",
+      "protocol": "center224",
+      "bank_vectors": 20697,
+      "bank_bytes": 84774912,
+      "bank_sha256": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a",
+      "full_cold_init_ms": 2093.646324000474,
+      "predictor_load_seconds_ms": 869.1801099994336,
+      "mem_before": {
+        "vmrss_mib": 34.87890625,
+        "vmhwm_mib": 34.87890625,
+        "ru_maxrss_mib": 34.7109375
+      },
+      "mem_after_init": {
+        "vmrss_mib": 768.3515625,
+        "vmhwm_mib": 848.765625,
+        "ru_maxrss_mib": 848.765625
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 778.74609375,
+        "vmhwm_mib": 848.765625,
+        "ru_maxrss_mib": 848.765625
+      },
+      "repeat": 2
+    },
+    {
+      "category": "grid",
+      "protocol": "center224",
+      "bank_vectors": 20697,
+      "bank_bytes": 84774912,
+      "bank_sha256": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a",
+      "full_cold_init_ms": 2094.3995119996544,
+      "predictor_load_seconds_ms": 870.0776629993925,
+      "mem_before": {
+        "vmrss_mib": 34.8671875,
+        "vmhwm_mib": 34.8671875,
+        "ru_maxrss_mib": 34.7421875
+      },
+      "mem_after_init": {
+        "vmrss_mib": 768.39453125,
+        "vmhwm_mib": 848.7109375,
+        "ru_maxrss_mib": 848.7109375
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 778.796875,
+        "vmhwm_mib": 848.7109375,
+        "ru_maxrss_mib": 848.7109375
+      },
+      "repeat": 3
+    },
+    {
+      "category": "metal_nut",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 17248,
+      "bank_bytes": 70647808,
+      "bank_sha256": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+      "full_cold_init_ms": 2060.3186319995075,
+      "predictor_load_seconds_ms": 834.68450700002,
+      "mem_before": {
+        "vmrss_mib": 34.82421875,
+        "vmhwm_mib": 34.82421875,
+        "ru_maxrss_mib": 34.6953125
+      },
+      "mem_after_init": {
+        "vmrss_mib": 741.51171875,
+        "vmhwm_mib": 808.5625,
+        "ru_maxrss_mib": 808.5625
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 752.234375,
+        "vmhwm_mib": 808.5625,
+        "ru_maxrss_mib": 808.5625
+      },
+      "repeat": 1
+    },
+    {
+      "category": "metal_nut",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 17248,
+      "bank_bytes": 70647808,
+      "bank_sha256": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+      "full_cold_init_ms": 2064.633281999704,
+      "predictor_load_seconds_ms": 835.674812000434,
+      "mem_before": {
+        "vmrss_mib": 34.81640625,
+        "vmhwm_mib": 34.81640625,
+        "ru_maxrss_mib": 34.6875
+      },
+      "mem_after_init": {
+        "vmrss_mib": 741.44921875,
+        "vmhwm_mib": 808.55859375,
+        "ru_maxrss_mib": 808.55859375
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 752.1796875,
+        "vmhwm_mib": 808.55859375,
+        "ru_maxrss_mib": 808.55859375
+      },
+      "repeat": 2
+    },
+    {
+      "category": "metal_nut",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 17248,
+      "bank_bytes": 70647808,
+      "bank_sha256": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+      "full_cold_init_ms": 2025.571463000233,
+      "predictor_load_seconds_ms": 808.711105999464,
+      "mem_before": {
+        "vmrss_mib": 34.9609375,
+        "vmhwm_mib": 34.9609375,
+        "ru_maxrss_mib": 34.7421875
+      },
+      "mem_after_init": {
+        "vmrss_mib": 741.58203125,
+        "vmhwm_mib": 808.4765625,
+        "ru_maxrss_mib": 808.4765625
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 752.32421875,
+        "vmhwm_mib": 808.4765625,
+        "ru_maxrss_mib": 808.4765625
+      },
+      "repeat": 3
+    },
+    {
+      "category": "screw",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 25088,
+      "bank_bytes": 102760448,
+      "bank_sha256": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+      "full_cold_init_ms": 2132.2286419999728,
+      "predictor_load_seconds_ms": 908.3539780003775,
+      "mem_before": {
+        "vmrss_mib": 34.84765625,
+        "vmhwm_mib": 34.84765625,
+        "ru_maxrss_mib": 34.625
+      },
+      "mem_after_init": {
+        "vmrss_mib": 802.984375,
+        "vmhwm_mib": 900.55078125,
+        "ru_maxrss_mib": 900.55078125
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 813.640625,
+        "vmhwm_mib": 900.55078125,
+        "ru_maxrss_mib": 900.55078125
+      },
+      "repeat": 1
+    },
+    {
+      "category": "screw",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 25088,
+      "bank_bytes": 102760448,
+      "bank_sha256": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+      "full_cold_init_ms": 2136.574596000173,
+      "predictor_load_seconds_ms": 902.834761000122,
+      "mem_before": {
+        "vmrss_mib": 34.80859375,
+        "vmhwm_mib": 34.80859375,
+        "ru_maxrss_mib": 34.68359375
+      },
+      "mem_after_init": {
+        "vmrss_mib": 802.84375,
+        "vmhwm_mib": 900.375,
+        "ru_maxrss_mib": 900.375
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 813.5234375,
+        "vmhwm_mib": 900.375,
+        "ru_maxrss_mib": 900.375
+      },
+      "repeat": 2
+    },
+    {
+      "category": "screw",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 25088,
+      "bank_bytes": 102760448,
+      "bank_sha256": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+      "full_cold_init_ms": 2112.8553899998224,
+      "predictor_load_seconds_ms": 882.3859669992089,
+      "mem_before": {
+        "vmrss_mib": 34.87890625,
+        "vmhwm_mib": 34.87890625,
+        "ru_maxrss_mib": 34.75390625
+      },
+      "mem_after_init": {
+        "vmrss_mib": 802.84375,
+        "vmhwm_mib": 900.5078125,
+        "ru_maxrss_mib": 900.5078125
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 813.53125,
+        "vmhwm_mib": 900.5078125,
+        "ru_maxrss_mib": 900.5078125
+      },
+      "repeat": 3
+    },
+    {
+      "category": "cable",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 17561,
+      "bank_bytes": 71929856,
+      "bank_sha256": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+      "full_cold_init_ms": 2043.411519000074,
+      "predictor_load_seconds_ms": 812.7389499995843,
+      "mem_before": {
+        "vmrss_mib": 34.859375,
+        "vmhwm_mib": 34.859375,
+        "ru_maxrss_mib": 34.734375
+      },
+      "mem_after_init": {
+        "vmrss_mib": 744.05859375,
+        "vmhwm_mib": 812.22265625,
+        "ru_maxrss_mib": 812.22265625
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 754.73046875,
+        "vmhwm_mib": 812.22265625,
+        "ru_maxrss_mib": 812.22265625
+      },
+      "repeat": 1
+    },
+    {
+      "category": "cable",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 17561,
+      "bank_bytes": 71929856,
+      "bank_sha256": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+      "full_cold_init_ms": 2064.483608000046,
+      "predictor_load_seconds_ms": 835.9656720003841,
+      "mem_before": {
+        "vmrss_mib": 34.84765625,
+        "vmhwm_mib": 34.84765625,
+        "ru_maxrss_mib": 34.72265625
+      },
+      "mem_after_init": {
+        "vmrss_mib": 743.88671875,
+        "vmhwm_mib": 812.046875,
+        "ru_maxrss_mib": 812.046875
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 754.59765625,
+        "vmhwm_mib": 812.046875,
+        "ru_maxrss_mib": 812.046875
+      },
+      "repeat": 2
+    },
+    {
+      "category": "cable",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 17561,
+      "bank_bytes": 71929856,
+      "bank_sha256": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+      "full_cold_init_ms": 2066.7444840000826,
+      "predictor_load_seconds_ms": 837.6195900000312,
+      "mem_before": {
+        "vmrss_mib": 34.92578125,
+        "vmhwm_mib": 34.92578125,
+        "ru_maxrss_mib": 34.75390625
+      },
+      "mem_after_init": {
+        "vmrss_mib": 744.12890625,
+        "vmhwm_mib": 812.19140625,
+        "ru_maxrss_mib": 812.19140625
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 754.796875,
+        "vmhwm_mib": 812.19140625,
+        "ru_maxrss_mib": 812.19140625
+      },
+      "repeat": 3
+    },
+    {
+      "category": "transistor",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 16699,
+      "bank_bytes": 68399104,
+      "bank_sha256": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+      "full_cold_init_ms": 2040.163133000533,
+      "predictor_load_seconds_ms": 808.5270080000555,
+      "mem_before": {
+        "vmrss_mib": 34.90625,
+        "vmhwm_mib": 34.90625,
+        "ru_maxrss_mib": 34.734375
+      },
+      "mem_after_init": {
+        "vmrss_mib": 737.25390625,
+        "vmhwm_mib": 802.04296875,
+        "ru_maxrss_mib": 802.04296875
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 748.0,
+        "vmhwm_mib": 802.4296875,
+        "ru_maxrss_mib": 802.4296875
+      },
+      "repeat": 1
+    },
+    {
+      "category": "transistor",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 16699,
+      "bank_bytes": 68399104,
+      "bank_sha256": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+      "full_cold_init_ms": 2059.8427249997258,
+      "predictor_load_seconds_ms": 829.5817270000043,
+      "mem_before": {
+        "vmrss_mib": 34.92578125,
+        "vmhwm_mib": 34.92578125,
+        "ru_maxrss_mib": 34.75
+      },
+      "mem_after_init": {
+        "vmrss_mib": 737.47265625,
+        "vmhwm_mib": 802.26171875,
+        "ru_maxrss_mib": 802.26171875
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 748.1328125,
+        "vmhwm_mib": 802.65234375,
+        "ru_maxrss_mib": 802.65234375
+      },
+      "repeat": 2
+    },
+    {
+      "category": "transistor",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 16699,
+      "bank_bytes": 68399104,
+      "bank_sha256": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+      "full_cold_init_ms": 2035.4789109997,
+      "predictor_load_seconds_ms": 806.4780300001075,
+      "mem_before": {
+        "vmrss_mib": 34.86328125,
+        "vmhwm_mib": 34.86328125,
+        "ru_maxrss_mib": 34.734375
+      },
+      "mem_after_init": {
+        "vmrss_mib": 737.16015625,
+        "vmhwm_mib": 801.94921875,
+        "ru_maxrss_mib": 801.94921875
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 747.90625,
+        "vmhwm_mib": 802.484375,
+        "ru_maxrss_mib": 802.484375
+      },
+      "repeat": 3
+    },
+    {
+      "category": "grid",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 20697,
+      "bank_bytes": 84774912,
+      "bank_sha256": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376",
+      "full_cold_init_ms": 2065.9827429999496,
+      "predictor_load_seconds_ms": 840.1993730003596,
+      "mem_before": {
+        "vmrss_mib": 34.76171875,
+        "vmhwm_mib": 34.76171875,
+        "ru_maxrss_mib": 34.62890625
+      },
+      "mem_after_init": {
+        "vmrss_mib": 768.3203125,
+        "vmhwm_mib": 848.734375,
+        "ru_maxrss_mib": 848.734375
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 779.046875,
+        "vmhwm_mib": 848.734375,
+        "ru_maxrss_mib": 848.734375
+      },
+      "repeat": 1
+    },
+    {
+      "category": "grid",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 20697,
+      "bank_bytes": 84774912,
+      "bank_sha256": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376",
+      "full_cold_init_ms": 2082.287862999692,
+      "predictor_load_seconds_ms": 865.2767570001743,
+      "mem_before": {
+        "vmrss_mib": 34.8984375,
+        "vmhwm_mib": 34.8984375,
+        "ru_maxrss_mib": 34.64453125
+      },
+      "mem_after_init": {
+        "vmrss_mib": 768.4609375,
+        "vmhwm_mib": 848.78125,
+        "ru_maxrss_mib": 848.78125
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 779.1875,
+        "vmhwm_mib": 848.78125,
+        "ru_maxrss_mib": 848.78125
+      },
+      "repeat": 2
+    },
+    {
+      "category": "grid",
+      "protocol": "four_window_agg2",
+      "bank_vectors": 20697,
+      "bank_bytes": 84774912,
+      "bank_sha256": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376",
+      "full_cold_init_ms": 2086.561496000286,
+      "predictor_load_seconds_ms": 870.2894819998619,
+      "mem_before": {
+        "vmrss_mib": 34.8671875,
+        "vmhwm_mib": 34.8671875,
+        "ru_maxrss_mib": 34.6796875
+      },
+      "mem_after_init": {
+        "vmrss_mib": 768.72265625,
+        "vmhwm_mib": 849.0859375,
+        "ru_maxrss_mib": 849.0859375
+      },
+      "mem_after_infer": {
+        "vmrss_mib": 779.3671875,
+        "vmhwm_mib": 849.0859375,
+        "ru_maxrss_mib": 849.0859375
+      },
+      "repeat": 3
+    }
+  ],
+  "warm_switch_runs": [
+    {
+      "mem_after_warm_ort": {
+        "vmrss_mib": 606.92578125,
+        "vmhwm_mib": 808.61328125,
+        "ru_maxrss_mib": 808.61328125
+      },
+      "records": [
+        {
+          "category": "metal_nut",
+          "protocol": "center224",
+          "switch_load_ms": 241.63483400025143,
+          "bank_vectors": 17248,
+          "vmrss_mib": 741.6953125,
+          "vmhwm_mib": 808.625,
+          "ru_maxrss_mib": 808.625
+        },
+        {
+          "category": "screw",
+          "protocol": "center224",
+          "switch_load_ms": 313.1305880006039,
+          "bank_vectors": 25088,
+          "vmrss_mib": 802.9453125,
+          "vmhwm_mib": 900.50390625,
+          "ru_maxrss_mib": 900.50390625
+        },
+        {
+          "category": "cable",
+          "protocol": "center224",
+          "switch_load_ms": 245.19026600046345,
+          "bank_vectors": 17561,
+          "vmrss_mib": 744.140625,
+          "vmhwm_mib": 900.50390625,
+          "ru_maxrss_mib": 900.50390625
+        },
+        {
+          "category": "transistor",
+          "protocol": "center224",
+          "switch_load_ms": 237.1499680002671,
+          "bank_vectors": 16699,
+          "vmrss_mib": 737.40625,
+          "vmhwm_mib": 900.50390625,
+          "ru_maxrss_mib": 900.50390625
+        },
+        {
+          "category": "grid",
+          "protocol": "center224",
+          "switch_load_ms": 272.1963229996618,
+          "bank_vectors": 20697,
+          "vmrss_mib": 768.640625,
+          "vmhwm_mib": 900.50390625,
+          "ru_maxrss_mib": 900.50390625
+        },
+        {
+          "category": "metal_nut",
+          "protocol": "four_window_agg2",
+          "switch_load_ms": 241.60983599995234,
+          "bank_vectors": 17248,
+          "vmrss_mib": 741.6953125,
+          "vmhwm_mib": 900.50390625,
+          "ru_maxrss_mib": 900.50390625
+        },
+        {
+          "category": "screw",
+          "protocol": "four_window_agg2",
+          "switch_load_ms": 313.98047899983794,
+          "bank_vectors": 25088,
+          "vmrss_mib": 827.44921875,
+          "vmhwm_mib": 925.0078125,
+          "ru_maxrss_mib": 925.0078125
+        },
+        {
+          "category": "cable",
+          "protocol": "four_window_agg2",
+          "switch_load_ms": 244.40600100024312,
+          "bank_vectors": 17561,
+          "vmrss_mib": 768.65234375,
+          "vmhwm_mib": 925.0078125,
+          "ru_maxrss_mib": 925.0078125
+        },
+        {
+          "category": "transistor",
+          "protocol": "four_window_agg2",
+          "switch_load_ms": 236.4391369992518,
+          "bank_vectors": 16699,
+          "vmrss_mib": 761.91796875,
+          "vmhwm_mib": 925.0078125,
+          "ru_maxrss_mib": 925.0078125
+        },
+        {
+          "category": "grid",
+          "protocol": "four_window_agg2",
+          "switch_load_ms": 272.55621799940855,
+          "bank_vectors": 20697,
+          "vmrss_mib": 793.15234375,
+          "vmhwm_mib": 925.0078125,
+          "ru_maxrss_mib": 925.0078125
+        }
+      ],
+      "mem_final": {
+        "vmrss_mib": 631.44921875,
+        "vmhwm_mib": 925.0078125,
+        "ru_maxrss_mib": 925.0078125
+      },
+      "repeat": 1
+    },
+    {
+      "mem_after_warm_ort": {
+        "vmrss_mib": 607.015625,
+        "vmhwm_mib": 808.77734375,
+        "ru_maxrss_mib": 808.77734375
+      },
+      "records": [
+        {
+          "category": "metal_nut",
+          "protocol": "center224",
+          "switch_load_ms": 242.00859000029595,
+          "bank_vectors": 17248,
+          "vmrss_mib": 741.78515625,
+          "vmhwm_mib": 808.7890625,
+          "ru_maxrss_mib": 808.7890625
+        },
+        {
+          "category": "screw",
+          "protocol": "center224",
+          "switch_load_ms": 312.75078799990297,
+          "bank_vectors": 25088,
+          "vmrss_mib": 803.03515625,
+          "vmhwm_mib": 900.66796875,
+          "ru_maxrss_mib": 900.66796875
+        },
+        {
+          "category": "cable",
+          "protocol": "center224",
+          "switch_load_ms": 243.9638890000424,
+          "bank_vectors": 17561,
+          "vmrss_mib": 744.23046875,
+          "vmhwm_mib": 900.66796875,
+          "ru_maxrss_mib": 900.66796875
+        },
+        {
+          "category": "transistor",
+          "protocol": "center224",
+          "switch_load_ms": 236.36033200000384,
+          "bank_vectors": 16699,
+          "vmrss_mib": 737.49609375,
+          "vmhwm_mib": 900.66796875,
+          "ru_maxrss_mib": 900.66796875
+        },
+        {
+          "category": "grid",
+          "protocol": "center224",
+          "switch_load_ms": 272.6661930000773,
+          "bank_vectors": 20697,
+          "vmrss_mib": 768.73046875,
+          "vmhwm_mib": 900.66796875,
+          "ru_maxrss_mib": 900.66796875
+        },
+        {
+          "category": "metal_nut",
+          "protocol": "four_window_agg2",
+          "switch_load_ms": 241.97749300037685,
+          "bank_vectors": 17248,
+          "vmrss_mib": 741.7890625,
+          "vmhwm_mib": 900.66796875,
+          "ru_maxrss_mib": 900.66796875
+        },
+        {
+          "category": "screw",
+          "protocol": "four_window_agg2",
+          "switch_load_ms": 311.9786759998533,
+          "bank_vectors": 25088,
+          "vmrss_mib": 827.54296875,
+          "vmhwm_mib": 925.17578125,
+          "ru_maxrss_mib": 925.17578125
+        },
+        {
+          "category": "cable",
+          "protocol": "four_window_agg2",
+          "switch_load_ms": 243.7377939995713,
+          "bank_vectors": 17561,
+          "vmrss_mib": 768.7421875,
+          "vmhwm_mib": 925.17578125,
+          "ru_maxrss_mib": 925.17578125
+        },
+        {
+          "category": "transistor",
+          "protocol": "four_window_agg2",
+          "switch_load_ms": 237.34710600001563,
+          "bank_vectors": 16699,
+          "vmrss_mib": 762.0078125,
+          "vmhwm_mib": 925.17578125,
+          "ru_maxrss_mib": 925.17578125
+        },
+        {
+          "category": "grid",
+          "protocol": "four_window_agg2",
+          "switch_load_ms": 272.62583799983986,
+          "bank_vectors": 20697,
+          "vmrss_mib": 793.2421875,
+          "vmhwm_mib": 925.17578125,
+          "ru_maxrss_mib": 925.17578125
+        }
+      ],
+      "mem_final": {
+        "vmrss_mib": 631.5390625,
+        "vmhwm_mib": 925.17578125,
+        "ru_maxrss_mib": 925.17578125
+      },
+      "repeat": 2
+    },
+    {
+      "mem_after_warm_ort": {
+        "vmrss_mib": 606.859375,
+        "vmhwm_mib": 808.62109375,
+        "ru_maxrss_mib": 808.62109375
+      },
+      "records": [
+        {
+          "category": "metal_nut",
+          "protocol": "center224",
+          "switch_load_ms": 241.63660799968056,
+          "bank_vectors": 17248,
+          "vmrss_mib": 741.62890625,
+          "vmhwm_mib": 808.6328125,
+          "ru_maxrss_mib": 808.6328125
+        },
+        {
+          "category": "screw",
+          "protocol": "center224",
+          "switch_load_ms": 310.98160300007294,
+          "bank_vectors": 25088,
+          "vmrss_mib": 802.87890625,
+          "vmhwm_mib": 900.51171875,
+          "ru_maxrss_mib": 900.51171875
+        },
+        {
+          "category": "cable",
+          "protocol": "center224",
+          "switch_load_ms": 244.36200499985716,
+          "bank_vectors": 17561,
+          "vmrss_mib": 744.07421875,
+          "vmhwm_mib": 900.51171875,
+          "ru_maxrss_mib": 900.51171875
+        },
+        {
+          "category": "transistor",
+          "protocol": "center224",
+          "switch_load_ms": 237.32865099918854,
+          "bank_vectors": 16699,
+          "vmrss_mib": 737.33984375,
+          "vmhwm_mib": 900.51171875,
+          "ru_maxrss_mib": 900.51171875
+        },
+        {
+          "category": "grid",
+          "protocol": "center224",
+          "switch_load_ms": 272.9673819994787,
+          "bank_vectors": 20697,
+          "vmrss_mib": 768.57421875,
+          "vmhwm_mib": 900.51171875,
+          "ru_maxrss_mib": 900.51171875
+        },
+        {
+          "category": "metal_nut",
+          "protocol": "four_window_agg2",
+          "switch_load_ms": 242.11659699994925,
+          "bank_vectors": 17248,
+          "vmrss_mib": 741.6328125,
+          "vmhwm_mib": 900.51171875,
+          "ru_maxrss_mib": 900.51171875
+        },
+        {
+          "category": "screw",
+          "protocol": "four_window_agg2",
+          "switch_load_ms": 311.92173399995227,
+          "bank_vectors": 25088,
+          "vmrss_mib": 802.88671875,
+          "vmhwm_mib": 900.51953125,
+          "ru_maxrss_mib": 900.51953125
+        },
+        {
+          "category": "cable",
+          "protocol": "four_window_agg2",
+          "switch_load_ms": 244.53290100063896,
+          "bank_vectors": 17561,
+          "vmrss_mib": 744.0859375,
+          "vmhwm_mib": 900.51953125,
+          "ru_maxrss_mib": 900.51953125
+        },
+        {
+          "category": "transistor",
+          "protocol": "four_window_agg2",
+          "switch_load_ms": 237.85139599931426,
+          "bank_vectors": 16699,
+          "vmrss_mib": 737.3515625,
+          "vmhwm_mib": 900.51953125,
+          "ru_maxrss_mib": 900.51953125
+        },
+        {
+          "category": "grid",
+          "protocol": "four_window_agg2",
+          "switch_load_ms": 272.7921490004519,
+          "bank_vectors": 20697,
+          "vmrss_mib": 768.5859375,
+          "vmhwm_mib": 900.51953125,
+          "ru_maxrss_mib": 900.51953125
+        }
+      ],
+      "mem_final": {
+        "vmrss_mib": 606.8828125,
+        "vmhwm_mib": 900.51953125,
+        "ru_maxrss_mib": 900.51953125
+      },
+      "repeat": 3
+    }
+  ],
+  "all10_runs": [
+    {
+      "mem_idle": {
+        "vmrss_mib": 34.86328125,
+        "vmhwm_mib": 34.86328125,
+        "ru_maxrss_mib": 34.74609375
+      },
+      "total_load_ms": 4412.098814000274,
+      "steps": [
+        {
+          "step": 1,
+          "category": "metal_nut",
+          "protocol": "center224",
+          "bank_vectors": 17248,
+          "bank_mib": 67.375,
+          "load_ms": 2039.4176939998943,
+          "vmrss_mib": 741.4453125,
+          "vmhwm_mib": 808.49609375,
+          "ru_maxrss_mib": 808.49609375
+        },
+        {
+          "step": 2,
+          "category": "screw",
+          "protocol": "center224",
+          "bank_vectors": 25088,
+          "bank_mib": 98.0,
+          "load_ms": 311.57252000048175,
+          "vmrss_mib": 937.48046875,
+          "vmhwm_mib": 1035.0390625,
+          "ru_maxrss_mib": 1035.0390625
+        },
+        {
+          "step": 3,
+          "category": "cable",
+          "protocol": "center224",
+          "bank_vectors": 17561,
+          "bank_mib": 68.598,
+          "load_ms": 244.23112099975697,
+          "vmrss_mib": 1074.6953125,
+          "vmhwm_mib": 1142.890625,
+          "ru_maxrss_mib": 1142.890625
+        },
+        {
+          "step": 4,
+          "category": "transistor",
+          "protocol": "center224",
+          "bank_vectors": 16699,
+          "bank_mib": 65.23,
+          "load_ms": 237.56749499989382,
+          "vmrss_mib": 1205.18359375,
+          "vmhwm_mib": 1269.9921875,
+          "ru_maxrss_mib": 1269.9921875
+        },
+        {
+          "step": 5,
+          "category": "grid",
+          "protocol": "center224",
+          "bank_vectors": 20697,
+          "bank_mib": 80.848,
+          "load_ms": 272.34657799999695,
+          "vmrss_mib": 1366.89453125,
+          "vmhwm_mib": 1447.37890625,
+          "ru_maxrss_mib": 1447.37890625
+        },
+        {
+          "step": 6,
+          "category": "metal_nut",
+          "protocol": "four_window_agg2",
+          "bank_vectors": 17248,
+          "bank_mib": 67.375,
+          "load_ms": 240.6909490000544,
+          "vmrss_mib": 1501.66796875,
+          "vmhwm_mib": 1568.671875,
+          "ru_maxrss_mib": 1568.671875
+        },
+        {
+          "step": 7,
+          "category": "screw",
+          "protocol": "four_window_agg2",
+          "bank_vectors": 25088,
+          "bank_mib": 98.0,
+          "load_ms": 310.571543000151,
+          "vmrss_mib": 1697.69921875,
+          "vmhwm_mib": 1795.26953125,
+          "ru_maxrss_mib": 1795.26953125
+        },
+        {
+          "step": 8,
+          "category": "cable",
+          "protocol": "four_window_agg2",
+          "bank_vectors": 17561,
+          "bank_mib": 68.598,
+          "load_ms": 245.27697000030457,
+          "vmrss_mib": 1834.9140625,
+          "vmhwm_mib": 1903.1171875,
+          "ru_maxrss_mib": 1903.1171875
+        },
+        {
+          "step": 9,
+          "category": "transistor",
+          "protocol": "four_window_agg2",
+          "bank_vectors": 16699,
+          "bank_mib": 65.23,
+          "load_ms": 238.01159300001018,
+          "vmrss_mib": 1965.39453125,
+          "vmhwm_mib": 2030.2109375,
+          "ru_maxrss_mib": 2030.2109375
+        },
+        {
+          "step": 10,
+          "category": "grid",
+          "protocol": "four_window_agg2",
+          "bank_vectors": 20697,
+          "bank_mib": 80.848,
+          "load_ms": 271.0457069997574,
+          "vmrss_mib": 2127.11328125,
+          "vmhwm_mib": 2207.6015625,
+          "ru_maxrss_mib": 2207.6015625
+        }
+      ],
+      "mem_after_all10_load": {
+        "vmrss_mib": 2127.11328125,
+        "vmhwm_mib": 2207.6015625,
+        "ru_maxrss_mib": 2207.6015625
+      },
+      "mem_after_all10_infer": {
+        "vmrss_mib": 2139.95703125,
+        "vmhwm_mib": 2207.6015625,
+        "ru_maxrss_mib": 2207.6015625
+      },
+      "repeat": 1
+    },
+    {
+      "mem_idle": {
+        "vmrss_mib": 34.8671875,
+        "vmhwm_mib": 34.8671875,
+        "ru_maxrss_mib": 34.75
+      },
+      "total_load_ms": 4411.63072100062,
+      "steps": [
+        {
+          "step": 1,
+          "category": "metal_nut",
+          "protocol": "center224",
+          "bank_vectors": 17248,
+          "bank_mib": 67.375,
+          "load_ms": 2044.6213559998796,
+          "vmrss_mib": 741.44140625,
+          "vmhwm_mib": 808.4921875,
+          "ru_maxrss_mib": 808.4921875
+        },
+        {
+          "step": 2,
+          "category": "screw",
+          "protocol": "center224",
+          "bank_vectors": 25088,
+          "bank_mib": 98.0,
+          "load_ms": 311.5636900001846,
+          "vmrss_mib": 937.4765625,
+          "vmhwm_mib": 1035.03515625,
+          "ru_maxrss_mib": 1035.03515625
+        },
+        {
+          "step": 3,
+          "category": "cable",
+          "protocol": "center224",
+          "bank_vectors": 17561,
+          "bank_mib": 68.598,
+          "load_ms": 243.51613300041208,
+          "vmrss_mib": 1074.69140625,
+          "vmhwm_mib": 1142.88671875,
+          "ru_maxrss_mib": 1142.88671875
+        },
+        {
+          "step": 4,
+          "category": "transistor",
+          "protocol": "center224",
+          "bank_vectors": 16699,
+          "bank_mib": 65.23,
+          "load_ms": 236.66525800035743,
+          "vmrss_mib": 1205.1796875,
+          "vmhwm_mib": 1269.98828125,
+          "ru_maxrss_mib": 1269.98828125
+        },
+        {
+          "step": 5,
+          "category": "grid",
+          "protocol": "center224",
+          "bank_vectors": 20697,
+          "bank_mib": 80.848,
+          "load_ms": 271.91823000066506,
+          "vmrss_mib": 1366.890625,
+          "vmhwm_mib": 1447.375,
+          "ru_maxrss_mib": 1447.375
+        },
+        {
+          "step": 6,
+          "category": "metal_nut",
+          "protocol": "four_window_agg2",
+          "bank_vectors": 17248,
+          "bank_mib": 67.375,
+          "load_ms": 240.65010100002837,
+          "vmrss_mib": 1501.6640625,
+          "vmhwm_mib": 1568.66796875,
+          "ru_maxrss_mib": 1568.66796875
+        },
+        {
+          "step": 7,
+          "category": "screw",
+          "protocol": "four_window_agg2",
+          "bank_vectors": 25088,
+          "bank_mib": 98.0,
+          "load_ms": 309.30100200021116,
+          "vmrss_mib": 1697.6953125,
+          "vmhwm_mib": 1795.265625,
+          "ru_maxrss_mib": 1795.265625
+        },
+        {
+          "step": 8,
+          "category": "cable",
+          "protocol": "four_window_agg2",
+          "bank_vectors": 17561,
+          "bank_mib": 68.598,
+          "load_ms": 244.15401900023426,
+          "vmrss_mib": 1834.91015625,
+          "vmhwm_mib": 1903.11328125,
+          "ru_maxrss_mib": 1903.11328125
+        },
+        {
+          "step": 9,
+          "category": "transistor",
+          "protocol": "four_window_agg2",
+          "bank_vectors": 16699,
+          "bank_mib": 65.23,
+          "load_ms": 236.58627399981924,
+          "vmrss_mib": 1965.39453125,
+          "vmhwm_mib": 2030.2109375,
+          "ru_maxrss_mib": 2030.2109375
+        },
+        {
+          "step": 10,
+          "category": "grid",
+          "protocol": "four_window_agg2",
+          "bank_vectors": 20697,
+          "bank_mib": 80.848,
+          "load_ms": 271.32713999981206,
+          "vmrss_mib": 2127.109375,
+          "vmhwm_mib": 2207.59765625,
+          "ru_maxrss_mib": 2207.59765625
+        }
+      ],
+      "mem_after_all10_load": {
+        "vmrss_mib": 2127.109375,
+        "vmhwm_mib": 2207.59765625,
+        "ru_maxrss_mib": 2207.59765625
+      },
+      "mem_after_all10_infer": {
+        "vmrss_mib": 2139.9609375,
+        "vmhwm_mib": 2207.59765625,
+        "ru_maxrss_mib": 2207.59765625
+      },
+      "repeat": 2
+    },
+    {
+      "mem_idle": {
+        "vmrss_mib": 34.9375,
+        "vmhwm_mib": 34.9375,
+        "ru_maxrss_mib": 34.82421875
+      },
+      "total_load_ms": 4410.829505000038,
+      "steps": [
+        {
+          "step": 1,
+          "category": "metal_nut",
+          "protocol": "center224",
+          "bank_vectors": 17248,
+          "bank_mib": 67.375,
+          "load_ms": 2038.8560219998908,
+          "vmrss_mib": 741.703125,
+          "vmhwm_mib": 808.75390625,
+          "ru_maxrss_mib": 808.75390625
+        },
+        {
+          "step": 2,
+          "category": "screw",
+          "protocol": "center224",
+          "bank_vectors": 25088,
+          "bank_mib": 98.0,
+          "load_ms": 313.186057999701,
+          "vmrss_mib": 937.734375,
+          "vmhwm_mib": 1035.29296875,
+          "ru_maxrss_mib": 1035.29296875
+        },
+        {
+          "step": 3,
+          "category": "cable",
+          "protocol": "center224",
+          "bank_vectors": 17561,
+          "bank_mib": 68.598,
+          "load_ms": 244.95301699971606,
+          "vmrss_mib": 1074.953125,
+          "vmhwm_mib": 1143.1484375,
+          "ru_maxrss_mib": 1143.1484375
+        },
+        {
+          "step": 4,
+          "category": "transistor",
+          "protocol": "center224",
+          "bank_vectors": 16699,
+          "bank_mib": 65.23,
+          "load_ms": 236.38367300009122,
+          "vmrss_mib": 1205.44140625,
+          "vmhwm_mib": 1270.25,
+          "ru_maxrss_mib": 1270.25
+        },
+        {
+          "step": 5,
+          "category": "grid",
+          "protocol": "center224",
+          "bank_vectors": 20697,
+          "bank_mib": 80.848,
+          "load_ms": 271.8879530002596,
+          "vmrss_mib": 1367.1484375,
+          "vmhwm_mib": 1447.6328125,
+          "ru_maxrss_mib": 1447.6328125
+        },
+        {
+          "step": 6,
+          "category": "metal_nut",
+          "protocol": "four_window_agg2",
+          "bank_vectors": 17248,
+          "bank_mib": 67.375,
+          "load_ms": 240.97873799928493,
+          "vmrss_mib": 1501.92578125,
+          "vmhwm_mib": 1568.9296875,
+          "ru_maxrss_mib": 1568.9296875
+        },
+        {
+          "step": 7,
+          "category": "screw",
+          "protocol": "four_window_agg2",
+          "bank_vectors": 25088,
+          "bank_mib": 98.0,
+          "load_ms": 311.2959840000258,
+          "vmrss_mib": 1722.453125,
+          "vmhwm_mib": 1820.0234375,
+          "ru_maxrss_mib": 1820.0234375
+        },
+        {
+          "step": 8,
+          "category": "cable",
+          "protocol": "four_window_agg2",
+          "bank_vectors": 17561,
+          "bank_mib": 68.598,
+          "load_ms": 244.3293509995783,
+          "vmrss_mib": 1859.671875,
+          "vmhwm_mib": 1927.875,
+          "ru_maxrss_mib": 1927.875
+        },
+        {
+          "step": 9,
+          "category": "transistor",
+          "protocol": "four_window_agg2",
+          "bank_vectors": 16699,
+          "bank_mib": 65.23,
+          "load_ms": 236.58031900049536,
+          "vmrss_mib": 1990.15234375,
+          "vmhwm_mib": 2054.96875,
+          "ru_maxrss_mib": 2054.96875
+        },
+        {
+          "step": 10,
+          "category": "grid",
+          "protocol": "four_window_agg2",
+          "bank_vectors": 20697,
+          "bank_mib": 80.848,
+          "load_ms": 271.0168920002616,
+          "vmrss_mib": 2151.87109375,
+          "vmhwm_mib": 2232.359375,
+          "ru_maxrss_mib": 2232.359375
+        }
+      ],
+      "mem_after_all10_load": {
+        "vmrss_mib": 2151.87109375,
+        "vmhwm_mib": 2232.359375,
+        "ru_maxrss_mib": 2232.359375
+      },
+      "mem_after_all10_infer": {
+        "vmrss_mib": 2139.73828125,
+        "vmhwm_mib": 2232.359375,
+        "ru_maxrss_mib": 2232.359375
+      },
+      "repeat": 3
+    }
+  ]
+}

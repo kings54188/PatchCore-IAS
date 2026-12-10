@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-12-09T09:51:27+08:00",
+  "split": "holdout_421",
+  "n_images": 421,
+  "ref_csv": "experiments/exp10_m0prime_e1e2/holdout421_per_image_scores.csv",
+  "max_abs_diff_by_col": {
+    "center224_score": 0.0,
+    "fw_agg2_k256_score": 0.0,
+    "fw_agg0_score": 0.0,
+    "fw_agg1_score": 0.0,
+    "fw_agg2_k64_score": 0.0
+  },
+  "overall_max_abs_diff": 0.0,
+  "pass_1e-6": true
+}

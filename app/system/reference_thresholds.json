@@ -1,0 +1,113 @@
+{
+  "schema": "dev182-reference-thresholds-v1",
+  "source": "center224 uses 20% held-out train/good calibration split (seed=42, n=249) with 80%-trained M0' center224 banks; four_window_agg2 uses 20% held-out train/good calibration split (seed=42, n=249) with 80%-trained Bc(4) four-window pooled banks (holdout_421 excluded)",
+  "quantile": 0.95,
+  "agg_rule": "four_window_agg2: 256x256 bilinear + 4x(224x224) tiles + overlap-weighted mean + top-256 pixel mean",
+  "categories": {
+    "metal_nut": {
+      "bank_sha256": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7",
+      "recommended_protocol": "center224",
+      "dev_normal_count": 7,
+      "center224": {
+        "bank_type": "m0prime_center224",
+        "bank_sha256": "bc9834de992484166f79e1ccf3a70ff24f9fb1c8006bed2b8ab93e9d447b30c7",
+        "calibration_source": "train_good_holdout20_seed42",
+        "calibration_normal_count": 44,
+        "t_p95": 2.974275636672974,
+        "t_max": 3.4011898040771484
+      },
+      "four_window_agg2": {
+        "bank_type": "bc4_four_window",
+        "bank_sha256": "ff083dbd229c9b6e503e2f01a84b5ff1e5eb36bb199fdd02be0072253b5947b8",
+        "calibration_source": "train_good_holdout20_seed42",
+        "calibration_normal_count": 44,
+        "t_p95": 2.6891232448630036,
+        "t_max": 3.056654837913811
+      }
+    },
+    "screw": {
+      "bank_sha256": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+      "recommended_protocol": "center224",
+      "dev_normal_count": 12,
+      "center224": {
+        "bank_type": "m0prime_center224",
+        "bank_sha256": "4f17a9d171602e45e9297150e339c64305b099a4656fda5a8cb435f2a3ceb4eb",
+        "calibration_source": "train_good_holdout20_seed42",
+        "calibration_normal_count": 64,
+        "t_p95": 1.671320629119873,
+        "t_max": 1.89288330078125
+      },
+      "four_window_agg2": {
+        "bank_type": "bc4_four_window",
+        "bank_sha256": "47f66851a59b404ad3758cf30b9302552ecb718449a0df5eb7c585e502e41f6c",
+        "calibration_source": "train_good_holdout20_seed42",
+        "calibration_normal_count": 64,
+        "t_p95": 1.439637160208076,
+        "t_max": 2.081349754240364
+      }
+    },
+    "cable": {
+      "bank_sha256": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8",
+      "recommended_protocol": "center224",
+      "dev_normal_count": 17,
+      "center224": {
+        "bank_type": "m0prime_center224",
+        "bank_sha256": "b3886b5af8e5dbbcf380dbd8e21110d9f7e382bccd45fe4956cd3fc97a1865e8",
+        "calibration_source": "train_good_holdout20_seed42",
+        "calibration_normal_count": 45,
+        "t_p95": 4.296206283569335,
+        "t_max": 4.526300430297852
+      },
+      "four_window_agg2": {
+        "bank_type": "bc4_four_window",
+        "bank_sha256": "c77a0d99c43240dd54c45fd379603c509430b5a9dd1e9d37327cf1e53ea49d89",
+        "calibration_source": "train_good_holdout20_seed42",
+        "calibration_normal_count": 45,
+        "t_p95": 3.618092254735529,
+        "t_max": 4.034274316392839
+      }
+    },
+    "transistor": {
+      "bank_sha256": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988",
+      "recommended_protocol": "center224",
+      "dev_normal_count": 18,
+      "center224": {
+        "bank_type": "m0prime_center224",
+        "bank_sha256": "7abcc1f95487b2b271907727dfbe9cc0f8f32be98a3159fb73795bcf496e7988",
+        "calibration_source": "train_good_holdout20_seed42",
+        "calibration_normal_count": 43,
+        "t_p95": 2.9428297996520993,
+        "t_max": 3.0550079345703125
+      },
+      "four_window_agg2": {
+        "bank_type": "bc4_four_window",
+        "bank_sha256": "2650203ffb6541276c7fe795673a192615bb516d6433f8c43cd11ac580eae65e",
+        "calibration_source": "train_good_holdout20_seed42",
+        "calibration_normal_count": 43,
+        "t_p95": 2.4490110498853026,
+        "t_max": 2.8957611927762628
+      }
+    },
+    "grid": {
+      "bank_sha256": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a",
+      "recommended_protocol": "four_window_agg2",
+      "dev_normal_count": 6,
+      "center224": {
+        "bank_type": "m0prime_center224",
+        "bank_sha256": "78cdab590972b0eb0e86846b27a1088db86c07aa2c81c8f8484c036134b1635a",
+        "calibration_source": "train_good_holdout20_seed42",
+        "calibration_normal_count": 53,
+        "t_p95": 1.9681854248046875,
+        "t_max": 2.0810165405273438
+      },
+      "four_window_agg2": {
+        "bank_type": "bc4_four_window",
+        "bank_sha256": "770038582ddf8f7c908dd362b9fed46d248e9dc10538ca0588c4d19763adc376",
+        "calibration_source": "train_good_holdout20_seed42",
+        "calibration_normal_count": 53,
+        "t_p95": 1.4619956459850072,
+        "t_max": 1.56799160502851
+      }
+    }
+  }
+}

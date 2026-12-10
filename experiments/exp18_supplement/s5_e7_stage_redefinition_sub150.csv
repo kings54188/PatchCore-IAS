@@ -1,0 +1,47 @@
+dataset,protocol,hierarchy,stage_id,stage_name,paired_mean_ms,repeat_median_ref_ms,pct_of_fn_e2e,pct_of_http_e2e,exact_identity_formula
+holdout421_paired_sub150,center224,fn_component,S_io,磁盘读图解码 io_decode_ms,19.837486259999523,17.008199813330975,5.262487088312208,,fn_e2e 组成项 (1/4)
+holdout421_paired_sub150,center224,pred_component,S_rsz,缩放裁剪归一化 resize_norm_ms,3.8305598422185643,3.830372873323237,1.0161706703399087,0.5522053183595557,predict_stage 组成项 (1/4)
+holdout421_paired_sub150,center224,pred_sub,S_ort,  └─ ORT 前向 ort_forward_ms,38.90031972444376,39.09928205999222,10.31947433248566,5.607786935207814,backbone 子项 (1/2)
+holdout421_paired_sub150,center224,pred_sub,S_pe,  └─ Patch 对齐与嵌入 patch_embed_ms,47.10363668666863,45.98889833333336,12.495649732394517,6.790359572450865,backbone 子项 (2/2)
+holdout421_paired_sub150,center224,pred_component,S_bb,骨干特征提取 backbone_ms,86.00395641111238,85.1665356800034,22.81512406488017,12.398146507658677,= ort_forward + patch_embed; predict_stage 组成项 (2/4)
+holdout421_paired_sub150,center224,pred_sub,S_faiss,  └─ FAISS 最近邻 faiss_nn_ms,263.3098127866611,264.67297506665693,69.85081032216137,37.958179740338046,scoring 子项 (1/2)
+holdout421_paired_sub150,center224,pred_sub,S_smooth,  └─ 上采样平滑与校验 seg_smooth_ms,1.739686073330328,1.7098669533243083,0.461503810443856,0.25078942544666444,scoring 子项 (2/2)
+holdout421_paired_sub150,center224,pred_component,S_sc,库检索与打分 scoring_ms,265.04949885999144,266.4872857933293,70.31231413260522,38.20896916578471,= faiss_nn + seg_smooth; predict_stage 组成项 (3/4)
+holdout421_paired_sub150,center224,pred_component,S_agg,四窗口聚合 aggregation_ms,0.0,0.0,0.0,0.0,predict_stage 组成项 (4/4; center224 恒为 0)
+holdout421_paired_sub150,center224,subtotal,T_pred,预测段合计 predict_stage_ms,354.8840151133224,355.64606805998517,94.14360886782531,51.15932099180294,= resize_norm + backbone + scoring + aggregation
+holdout421_paired_sub150,center224,fn_component,S_dec,阈值判定与封装 decision_ms,0.003356788883037451,0.003377739991871446,0.0008904887405414122,,fn_e2e 组成项 (3/4)
+holdout421_paired_sub150,center224,subtotal,T_segsum,五段显式求和 segment_sum_ms,374.72485816220495,375.35228497333117,99.40698644487806,,= io_decode + predict_stage + decision = pre + bb + sc + agg + dec
+holdout421_paired_sub150,center224,fn_component,S_res,段间残差 residual_ms（张量释放/调度）,2.2354255800175653,2.301459433345675,0.5930135551219557,,= fn_e2e - segment_sum; fn_e2e 组成项 (4/4)
+holdout421_paired_sub150,center224,total_fn,T_fn_e2e,函数级端到端总耗时 fn_e2e_ms,376.9602837422225,377.3981545400057,100.0,,= io_decode + predict_stage + decision + residual = segment_sum + residual
+holdout421_paired_sub150,center224,http_bridge,H_uplift,HTTP 服务端推理上浮 server_inference_uplift_ms,55.38480577336335,54.9115438934056,,7.984155205534893,= server_inference - predict_stage（热稳态降频 + uvicorn 线程池 + 内部残差）
+holdout421_paired_sub150,center224,subtotal,T_srv_inf,API 服务端预测耗时 server_inference_ms,410.26882088668566,410.55761195339073,,59.143476197337826,= predict_stage + server_inference_uplift（即 API 返回 inference_seconds）
+holdout421_paired_sub150,center224,http_bridge,H_noninf,HTTP 非推理开销 http_minus_server_inf_ms,283.41516129553287,283.3557299732881,,40.85652380266215,= http_e2e - server_inference（含解码+热图+4 PNG/SQLite写盘+HTTP/JSON）
+holdout421_paired_sub150,center224,http_sub_ref,H_mb_dec,  ├─ [微基准参考 n=5] decode_image_ms,17.344,,,,独立微基准参考（非 sub150 逐图加法项）
+holdout421_paired_sub150,center224,http_sub_ref,H_mb_heat,  ├─ [微基准参考 n=5] render_heatmap_ms,0.603,,,,独立微基准参考（非 sub150 逐图加法项）
+holdout421_paired_sub150,center224,http_sub_ref,H_mb_pers,  ├─ [微基准参考 n=5] persist_4png_sqlite_ms,263.096,,,,独立微基准参考（非 sub150 逐图加法项）
+holdout421_paired_sub150,center224,http_sub_ref,H_mb_res,  └─ [推算残差] HTTP/JSON 及抽样差,2.3721612955328624,,,,= http_minus_server_inf - micro_sum
+holdout421_paired_sub150,center224,http_bridge,H_minus_pred,HTTP 相对预测段总差 http_minus_predict_stage_ms,338.7999670688962,,,48.84067900819705,= server_inference_uplift + http_minus_server_inf
+holdout421_paired_sub150,center224,total_http,T_http_e2e,HTTP 端到端总耗时 http_e2e_ms,693.6839821822186,693.4627609933281,,100.0,= predict_stage + server_inference_uplift + http_minus_server_inf = server_inference + http_minus_server_inf
+holdout421_paired_sub150,four_window_agg2,fn_component,S_io,磁盘读图解码 io_decode_ms,16.896400715538928,16.903396073347114,1.1592440669665196,,fn_e2e 组成项 (1/4)
+holdout421_paired_sub150,four_window_agg2,pred_component,S_rsz,缩放裁剪归一化 resize_norm_ms,4.666195279974596,4.665875126585585,0.3201426910195764,0.23731534272509408,predict_stage 组成项 (1/4)
+holdout421_paired_sub150,four_window_agg2,pred_sub,S_ort,  └─ ORT 前向 ort_forward_ms,156.6019142711093,156.96061669334236,10.744290636255345,7.964526713261868,backbone 子项 (1/2)
+holdout421_paired_sub150,four_window_agg2,pred_sub,S_pe,  └─ Patch 对齐与嵌入 patch_embed_ms,188.55835936888877,188.8679910733299,12.936788316952104,9.58978117982943,backbone 子项 (2/2)
+holdout421_paired_sub150,four_window_agg2,pred_component,S_bb,骨干特征提取 backbone_ms,345.16027363999814,343.9979957133134,23.68107895320745,17.5543078930913,= ort_forward + patch_embed; predict_stage 组成项 (2/4)
+holdout421_paired_sub150,four_window_agg2,pred_sub,S_faiss,  └─ FAISS 最近邻 faiss_nn_ms,1073.1073170000107,1073.86973669332,73.62475070247197,54.57654800852016,scoring 子项 (1/2)
+holdout421_paired_sub150,four_window_agg2,pred_sub,S_smooth,  └─ 上采样平滑与校验 seg_smooth_ms,7.177345584425186,7.1733106399642566,0.49243004030209875,0.36502849217094424,scoring 子项 (2/2)
+holdout421_paired_sub150,four_window_agg2,pred_component,S_sc,库检索与打分 scoring_ms,1080.2846625844359,1081.1081126533009,74.11718074277407,54.94157650069111,= faiss_nn + seg_smooth; predict_stage 组成项 (3/4)
+holdout421_paired_sub150,four_window_agg2,pred_component,S_agg,四窗口聚合 aggregation_ms,0.8676187866674607,0.8668322199825221,0.05952640137777793,0.04412572499834163,predict_stage 组成项 (4/4; center224 恒为 0)
+holdout421_paired_sub150,four_window_agg2,subtotal,T_pred,预测段合计 predict_stage_ms,1430.978750291076,1429.9250422600287,98.17792878837888,72.77732546150585,= resize_norm + backbone + scoring + aggregation
+holdout421_paired_sub150,four_window_agg2,fn_component,S_dec,阈值判定与封装 decision_ms,0.002963071101476089,0.0029784666730847675,0.00020329315409921292,,fn_e2e 组成项 (3/4)
+holdout421_paired_sub150,four_window_agg2,subtotal,T_segsum,五段显式求和 segment_sum_ms,1447.8781140777164,1446.7911154266417,99.33737614849949,,= io_decode + predict_stage + decision = pre + bb + sc + agg + dec
+holdout421_paired_sub150,four_window_agg2,fn_component,S_res,段间残差 residual_ms（张量释放/调度）,9.657981815618465,9.981328400050794,0.662623851500502,,= fn_e2e - segment_sum; fn_e2e 组成项 (4/4)
+holdout421_paired_sub150,four_window_agg2,total_fn,T_fn_e2e,函数级端到端总耗时 fn_e2e_ms,1457.536095893335,1456.853721673321,100.0,,= io_decode + predict_stage + decision + residual = segment_sum + residual
+holdout421_paired_sub150,four_window_agg2,http_bridge,H_uplift,HTTP 服务端推理上浮 server_inference_uplift_ms,242.01679369116542,240.99159159999243,,12.308592952920735,= server_inference - predict_stage（热稳态降频 + uvicorn 线程池 + 内部残差）
+holdout421_paired_sub150,four_window_agg2,subtotal,T_srv_inf,API 服务端预测耗时 server_inference_ms,1672.995543982241,1672.0827014800063,,85.08591841442656,= predict_stage + server_inference_uplift（即 API 返回 inference_seconds）
+holdout421_paired_sub150,four_window_agg2,http_bridge,H_noninf,HTTP 非推理开销 http_minus_server_inf_ms,293.2470201910797,293.2532239599338,,14.914081585573406,= http_e2e - server_inference（含解码+热图+4 PNG/SQLite写盘+HTTP/JSON）
+holdout421_paired_sub150,four_window_agg2,http_sub_ref,H_mb_dec,  ├─ [微基准参考 n=5] decode_image_ms,16.62,,,,独立微基准参考（非 sub150 逐图加法项）
+holdout421_paired_sub150,four_window_agg2,http_sub_ref,H_mb_heat,  ├─ [微基准参考 n=5] render_heatmap_ms,0.784,,,,独立微基准参考（非 sub150 逐图加法项）
+holdout421_paired_sub150,four_window_agg2,http_sub_ref,H_mb_pers,  ├─ [微基准参考 n=5] persist_4png_sqlite_ms,273.038,,,,独立微基准参考（非 sub150 逐图加法项）
+holdout421_paired_sub150,four_window_agg2,http_sub_ref,H_mb_res,  └─ [推算残差] HTTP/JSON 及抽样差,2.8050201910796773,,,,= http_minus_server_inf - micro_sum
+holdout421_paired_sub150,four_window_agg2,http_bridge,H_minus_pred,HTTP 相对预测段总差 http_minus_predict_stage_ms,535.2638138822451,,,27.222674538494143,= server_inference_uplift + http_minus_server_inf
+holdout421_paired_sub150,four_window_agg2,total_http,T_http_e2e,HTTP 端到端总耗时 http_e2e_ms,1966.2425641733214,1965.2660401933701,,100.0,= predict_stage + server_inference_uplift + http_minus_server_inf = server_inference + http_minus_server_inf
