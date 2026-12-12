@@ -15,7 +15,7 @@ from docxapi import (NSW, NSM, W, M, XML_SPACE, el, w, make_para, make_heading,
                      make_equation, make_run, BODY_RUN_RPR, SMALL_RUN_RPR,
                      CAPTION_PPR, FIGNOTE_PPR, BODY_PPR, NOPRINT_IND_PPR)
 
-ROOT = Path('/home/k/projects/exeriment')
+ROOT = Path('workspace')
 DOCX = ROOT / '论文正式版初稿/polish/PatchCore_V2_polished.docx'
 BASELINE = ROOT / '论文正式版初稿/baseline/PatchCore_V2_clean.pristine.docx'
 

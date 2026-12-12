@@ -16,7 +16,7 @@ import omml
 from docxapi import (NSW, NSM, W, M, XML_SPACE, el, w, make_para, make_heading,
                      make_equation, make_run, BODY_RUN_RPR, SMALL_RUN_RPR)
 
-ROOT = Path('/home/k/projects/exeriment')
+ROOT = Path('workspace')
 SRC = ROOT / 'v2clean/baseline/PatchCore_V2_clean.pristine.docx'
 DST = ROOT / 'PatchCore_V2_clean.docx'
 ASSETS_V2 = ROOT / 'v2clean/assets/v2'

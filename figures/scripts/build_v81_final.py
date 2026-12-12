@@ -9,7 +9,7 @@ from pathlib import Path
 from lxml import etree
 from PIL import Image
 
-ROOT = Path("/home/k/projects/exeriment")
+ROOT = Path("workspace")
 THESIS_DIR = ROOT / "论文正式版初稿"
 V8_DOCX = THESIS_DIR / "PatchCore_V8_final.docx"
 V81_DOCX = THESIS_DIR / "PatchCore_V8.1_final.docx"

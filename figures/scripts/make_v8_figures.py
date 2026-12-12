@@ -19,13 +19,13 @@ import matplotlib.pyplot as plt
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-OUT_DIR = Path("/home/k/projects/exeriment/论文正式版初稿/build/assets/v8")
+OUT_DIR = Path("workspace/论文正式版初稿/build/assets/v8")
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
-DATA_1204 = Path("/home/k/projects/exeriment/论文补强实验_20261204/data")
-SHOTS_1204 = Path("/home/k/projects/exeriment/论文补强实验_20261204/screenshots")
-EXP3_CORESET_JSON = Path("/home/k/projects/exeriment/论文补强实验_20261201/data/gpu_3090/exp3_coreset_seeds/exp3_report.json")
-FEWSHOT_CSV = Path("/home/k/projects/exeriment/exeriment2/author-review-support-20261126/data/formal/fewshot-comparison.csv")
+DATA_1204 = Path("workspace/论文补强实验_20261204/data")
+SHOTS_1204 = Path("workspace/论文补强实验_20261204/screenshots")
+EXP3_CORESET_JSON = Path("workspace/论文补强实验_20261201/data/gpu_3090/exp3_coreset_seeds/exp3_report.json")
+FEWSHOT_CSV = Path("workspace/exeriment2/author-review-support-20261126/data/formal/fewshot-comparison.csv")
 
 C_BLUE = "#4C72B0"
 C_BLUE_EDGE = "#2F4878"

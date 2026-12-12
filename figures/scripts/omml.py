@@ -17,10 +17,10 @@ from pathlib import Path
 
 from lxml import etree
 
-PANDOC = '/home/k/projects/exeriment/论文正式版初稿/build/pandoc'
+PANDOC = 'workspace/论文正式版初稿/build/pandoc'
 M = '{http://schemas.openxmlformats.org/officeDocument/2006/math}'
 NS = 'http://schemas.openxmlformats.org/officeDocument/2006/math'
-CACHE_PATH = Path('/home/k/projects/exeriment/论文正式版初稿/build/omml_cache.json')
+CACHE_PATH = Path('workspace/论文正式版初稿/build/omml_cache.json')
 
 
 def _normalise_latex(latex: str) -> str:

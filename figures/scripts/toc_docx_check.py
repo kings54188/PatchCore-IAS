@@ -55,7 +55,7 @@ def main(docx_path, truth_rows):
 
 
 if __name__ == '__main__':
-    sys.path.insert(0, '/home/k/projects/exeriment/论文正式版初稿/work')
+    sys.path.insert(0, 'workspace/论文正式版初稿/work')
     from toc_truth import main as truth_main
     rows, _ = truth_main(sys.argv[2])
     n, bad = main(sys.argv[1], rows)

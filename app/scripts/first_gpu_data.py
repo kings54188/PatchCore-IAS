@@ -7,7 +7,7 @@ import json
 from pathlib import Path, PurePosixPath
 
 ROOT = Path(__file__).resolve().parents[1]
-MANIFEST = Path('/home/k/projects/exeriment/exeriment0/rtx4090_migration/payload/runtime/train_val_only_manifest.csv')
+MANIFEST = Path('workspace/exeriment0/rtx4090_migration/payload/runtime/train_val_only_manifest.csv')
 MANIFEST_SHA256 = '9872f05c1080da92fa8247bbe42de4ccb7fc701d510a42fecce49d6f8bd2f954'
 
 

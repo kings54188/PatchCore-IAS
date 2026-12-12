@@ -14,15 +14,15 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
-OUT_DIR = Path("/home/k/projects/exeriment/论文正式版初稿/build/assets/v82")
+OUT_DIR = Path("workspace/论文正式版初稿/build/assets/v82")
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
-DATA_1204 = Path("/home/k/projects/exeriment/论文补强实验_20261204/data")
-EXP1_CONC_JSON = Path("/home/k/projects/exeriment/论文补强实验_20261201/data/exp1_concurrency/exp1_report.json")
-EXP3_CORESET_JSON = Path("/home/k/projects/exeriment/论文补强实验_20261201/data/gpu_3090/exp3_coreset_seeds/exp3_report.json")
-FEWSHOT_CSV = Path("/home/k/projects/exeriment/exeriment2/author-review-support-20261126/data/formal/fewshot-comparison.csv")
-FOV_SUMMARY = Path("/home/k/projects/exeriment/exeriment2/experiments-v1/E1_0_fov_analysis/summary.json")
-EXP4_AGG_JSON = Path("/home/k/projects/exeriment/exeriment2/v2-3090-suite-20261128/results_v2_bundle/cloud_final/exp4_armc_agg_ablation.json")
+DATA_1204 = Path("workspace/论文补强实验_20261204/data")
+EXP1_CONC_JSON = Path("workspace/论文补强实验_20261201/data/exp1_concurrency/exp1_report.json")
+EXP3_CORESET_JSON = Path("workspace/论文补强实验_20261201/data/gpu_3090/exp3_coreset_seeds/exp3_report.json")
+FEWSHOT_CSV = Path("workspace/exeriment2/author-review-support-20261126/data/formal/fewshot-comparison.csv")
+FOV_SUMMARY = Path("workspace/exeriment2/experiments-v1/E1_0_fov_analysis/summary.json")
+EXP4_AGG_JSON = Path("workspace/exeriment2/v2-3090-suite-20261128/results_v2_bundle/cloud_final/exp4_armc_agg_ablation.json")
 
 # Classic low-saturation scientific palette (B&W print friendly with hatching)
 C_NAVY = "#2C4D75"

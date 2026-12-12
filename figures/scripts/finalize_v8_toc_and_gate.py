@@ -13,7 +13,7 @@ from pathlib import Path
 import fitz  # PyMuPDF
 from lxml import etree
 
-THESIS_DIR = Path("/home/k/projects/exeriment/论文正式版初稿")
+THESIS_DIR = Path("workspace/论文正式版初稿")
 V8_DOCX = THESIS_DIR / "PatchCore_V8_final.docx"
 V8_PDF = THESIS_DIR / "PatchCore_V8_final.pdf"
 W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"

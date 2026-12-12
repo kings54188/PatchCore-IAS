@@ -3,7 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 PY=.venv-build/bin/python
-RENDER=/home/k/.codex/plugins/cache/openai-primary-runtime/documents/26.1123.11515/skills/documents/render_docx.py
+RENDER="${RENDER_DOCX:-render_docx.py}"
 
 echo "=== 1/6 build docx ==="
 $PY scripts/build_docx.py

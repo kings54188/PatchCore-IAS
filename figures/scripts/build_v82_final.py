@@ -11,7 +11,7 @@ from pathlib import Path
 from lxml import etree
 from PIL import Image
 
-THESIS_DIR = Path("/home/k/projects/exeriment/论文正式版初稿")
+THESIS_DIR = Path("workspace/论文正式版初稿")
 V81_DOCX = THESIS_DIR / "PatchCore_V8.1_final.docx"
 V82_DOCX = THESIS_DIR / "PatchCore_V8.2_final.docx"
 V82_ASSETS = THESIS_DIR / "build/assets/v82"

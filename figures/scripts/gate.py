@@ -6,7 +6,7 @@ from pathlib import Path
 from lxml import etree
 from pypdf import PdfReader
 
-ROOT = Path('/home/k/projects/exeriment')
+ROOT = Path('workspace')
 DOCX = ROOT / 'PatchCore_V2_clean.docx'
 PDF = ROOT / 'PatchCore_V2_clean.pdf'
 W = '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'

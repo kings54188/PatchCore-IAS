@@ -11,7 +11,7 @@ from lxml import etree
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import finalize_v81_toc_and_gate as v81
 
-THESIS_DIR = Path("/home/k/projects/exeriment/论文正式版初稿")
+THESIS_DIR = Path("workspace/论文正式版初稿")
 V81_DOCX = THESIS_DIR / "PatchCore_V8.1_final.docx"
 DOCX = THESIS_DIR / "PatchCore_V8.2_final.docx"
 PDF = THESIS_DIR / "PatchCore_V8.2_final.pdf"

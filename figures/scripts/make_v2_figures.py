@@ -36,13 +36,13 @@ from PIL import Image
 # --------------------------------------------------------------------------- #
 # Paths (all read-only except V2 output dirs)
 # --------------------------------------------------------------------------- #
-ROOT = Path("/home/k/projects/exeriment/exeriment2")
+ROOT = Path("workspace/exeriment2")
 V2 = ROOT / "thesis-v2-3090-20261129"
 OUT = V2 / "assets/v2"
 EVID = V2 / "evidence"
 SCRIPT = Path(__file__).resolve()
 
-REPRO_ROOT = Path("/home/k/projects/exeriment/exeriment1/repro")
+REPRO_ROOT = Path("workspace/exeriment1/repro")
 DATA_ROOT = REPRO_ROOT / "data/m0_frozen_train_val"
 MANIFEST_CSV = REPRO_ROOT / "artifacts/stage-c-migration/train_val_only_manifest.csv"
 

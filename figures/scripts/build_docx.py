@@ -22,7 +22,7 @@ from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
 
-EXP2 = Path("/home/k/projects/exeriment/exeriment2")
+EXP2 = Path("workspace/exeriment2")
 OUT = EXP2 / "thesis-v2-3090-20261129"
 V52_DIR = EXP2 / "thesis-v5.2-author-review"
 BASE_DOCX = EXP2 / "thesis-v5.2-targeted-polish-20261126/01_毕业论文V5.2_定向精修审阅候选.docx"

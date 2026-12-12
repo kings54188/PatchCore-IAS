@@ -13,7 +13,7 @@ from first_gpu_data import MANIFEST_SHA256 as FROZEN_MANIFEST_SHA256, digest
 MANIFEST = Path(__file__).resolve().parents[1] / 'configs/stage_a_manifest.csv'
 MANIFEST_SHA256 = 'b76874909d85d4197ef2935e584fb1967438bfadc19ceefe1f125d4b40615ea2'
 
-ARCHIVE = Path('/home/k/下载/metal_nut.tar.xz')
+ARCHIVE = Path('metal_nut.tar.xz')
 ARCHIVE_SHA256 = '86e3c8e163ceb19146ad3ddc408e85cc34ae02e0da430e07a73bac6bbb48532a'
 
 

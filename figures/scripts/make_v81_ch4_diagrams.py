@@ -7,7 +7,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch, Circle
 
-OUT_DIR = Path("/home/k/projects/exeriment/论文正式版初稿/build/assets/v8")
+OUT_DIR = Path("workspace/论文正式版初稿/build/assets/v8")
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 # Unified restrained industrial academic palette

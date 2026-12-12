@@ -42,7 +42,7 @@ from docxapi import (
 )
 from tablebuild import TEXT_WIDTH_DXA, build_table
 
-ROOT = Path("/home/k/projects/exeriment")
+ROOT = Path("workspace")
 THESIS_DIR = ROOT / "论文正式版初稿"
 V7_DOCX = THESIS_DIR / "PatchCore_V7_revised.docx"
 V8_DOCX = THESIS_DIR / "PatchCore_V8_final.docx"

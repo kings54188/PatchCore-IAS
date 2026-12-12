@@ -19,7 +19,7 @@ from docxapi import (BODY_PPR, BODY_RUN_RPR, NOPRINT_IND_PPR, W, XML_SPACE,
                      el, make_run, w)
 from patch_lib import Doc
 
-ROOT = Path('/home/k/projects/exeriment/论文正式版初稿')
+ROOT = Path('workspace/论文正式版初稿')
 DOCX = ROOT / 'work/polished.docx'
 
 # ---------------------------------------------------------------- replacements

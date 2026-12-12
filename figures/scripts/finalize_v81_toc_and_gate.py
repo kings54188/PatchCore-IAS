@@ -8,7 +8,7 @@ from pathlib import Path
 import fitz
 from lxml import etree
 
-THESIS_DIR = Path("/home/k/projects/exeriment/论文正式版初稿")
+THESIS_DIR = Path("workspace/论文正式版初稿")
 DOCX = THESIS_DIR / "PatchCore_V8.1_final.docx"
 PDF = THESIS_DIR / "PatchCore_V8.1_final.pdf"
 GATE_OUT = THESIS_DIR / "gate_v8.1.json"

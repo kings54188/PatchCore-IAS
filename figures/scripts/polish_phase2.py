@@ -21,7 +21,7 @@ from lxml import etree
 from docxapi import W, XML_SPACE, el, w
 from patch_lib import Doc
 
-ROOT = Path('/home/k/projects/exeriment/论文正式版初稿')
+ROOT = Path('workspace/论文正式版初稿')
 DOCX = ROOT / 'work/polished.docx'
 TEXT_WIDTH = 9072          # 版心宽（twips）
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-LOCAL_CPU="/home/k/projects/exeriment/exeriment0/takeover_20261107_2230/cpu_env/bin/python"
+LOCAL_CPU="${PATCHCORE_CPU_PYTHON:-$HOME/cpu_env/bin/python}"
 [[ -x "$LOCAL_CPU" ]] || LOCAL_CPU=python3
 PYTHON="${PATCHCORE_PYTHON:-$LOCAL_CPU}"
 FAISS_SITE="${PATCHCORE_FAISS_SITE-$ROOT/artifacts/autonomous-phase2/cpu-env/lib/python3.12/site-packages}"

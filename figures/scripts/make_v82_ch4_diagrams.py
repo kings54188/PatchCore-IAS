@@ -11,7 +11,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle, FancyArrowPatch, Circle
 
-OUT_DIR = Path("/home/k/projects/exeriment/论文正式版初稿/build/assets/v82")
+OUT_DIR = Path("workspace/论文正式版初稿/build/assets/v82")
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 # Strict Ch 3 monochrome academic palette
