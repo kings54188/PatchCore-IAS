@@ -28,7 +28,7 @@ report-only and was never used for selection.
 | Normal samples per class first sufficient (n\*) | ~100 (interval 85–128; 64/class not yet sufficient) |
 | Delivered system, normal samples per class | 170–256 (plateau) |
 | Prediction-segment latency, PatchCore PyTorch vs AnomalyDINO (same CPU, 3-round median) | 347.64 ms vs 470.40 ms (PatchCore ~26% faster) |
-| AnomalyDINO with full reference bank vs PatchCore (2 classes measured) | 28.6–42.7× slower, 4.5–6.3× memory |
+| AnomalyDINO with full reference bank vs PatchCore (2 classes measured) | 29.1–32.1× slower (same-category), 4.5–6.1× memory |
 | Field recalibration simulation, external drift classes (post-hoc, exploratory) | k=10 recalibration: FPR 45.46%/51.82% → 11.74%/11.36% |
 
 ## Repository structure
