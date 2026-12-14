@@ -120,15 +120,20 @@ system is included under `app/system/models/`.
 
 ## Reproduction status
 
-The repository includes `scripts/reproduce_all.sh` and the frozen configs, but
-the script currently calls three Python entry points that are absent from the
-full Git tree: `scripts/repro_eval_configured.py`,
-`scripts/log_holdout_access.py`, and `scripts/export_thesis_tables.py`.
-Therefore the end-to-end table regeneration command is not runnable from this
-release as cloned. The recorded CSV/JSON results and delivered service assets
-remain available for inspection. The holdout split is report-only and must
-never be used for selection. Do not treat `scripts/reproduce_all.sh` as a
-working reproduction command until those entry points are released.
+The three entry points used by `scripts/reproduce_all.sh` are now included.
+The public release does not include the original MVTec AD images, so the
+released frozen per-image score payloads cannot be independently re-inferred
+from this repository alone. `repro_eval_configured.py` verifies the published
+asset hashes and checks each score row against the public split manifest; it
+labels this as payload validation, not fresh inference.
+`export_thesis_tables.py` restores the 12 committed CSV snapshots only when
+their hashes match `repro_run_summary.json`, and reports that metrics were not
+recomputed. Thus the checked-in table package can be verified and re-exported;
+a fresh image-to-score rerun still requires the separately obtained MVTec AD
+dataset and any model assets not present in the clone. The one-command script
+retains its five-step audit order, including logging holdout access before its
+report-only payload is read. Never use `holdout_421` for model, bank, or
+threshold selection.
 
 ## Appendix E file index
 

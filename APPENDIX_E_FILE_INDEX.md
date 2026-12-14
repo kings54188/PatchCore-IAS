@@ -485,7 +485,10 @@ E0 阶段：bank 阈值评估及固定数据划分清单。
 
 | 文件 | 用途/状态 |
 |---|---|
-| [`scripts/reproduce_all.sh`](<scripts/reproduce_all.sh>) | 一键评测与论文表格生成入口；当前引用的三个 Python 辅助入口未包含在此 Git tree，故端到端命令暂不可运行。 |
+| [`scripts/reproduce_all.sh`](<scripts/reproduce_all.sh>) | 五步端到端入口：冻结资产核验、已发布评分载荷与 split 对拍、先登记 holdout 访问、核验 holdout 评分载荷、按 SHA-256 恢复已发布 CSV。无原始 MVTec AD 图像时不执行新推理。 |
+| [`scripts/repro_eval_configured.py`](<scripts/repro_eval_configured.py>) | 核验配置资产及已发布的逐图评分载荷与公开 split ID/标签；不伪称重新推理。 |
+| [`scripts/log_holdout_access.py`](<scripts/log_holdout_access.py>) | 读取 holdout 评分载荷前，向 JSONL 追加 report-only 访问记录。 |
+| [`scripts/export_thesis_tables.py`](<scripts/export_thesis_tables.py>) | 校验运行摘要列出的 CSV SHA-256 并恢复 12 张已发布表格；不会重算指标。 |
 
 ## Splits
 
