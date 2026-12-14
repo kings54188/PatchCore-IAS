@@ -3,10 +3,9 @@
 基于PatchCore的工业产品表面异常检测系统设计与实现
 
 This repository is the project companion to my bachelor's thesis. It contains the
-complete, reproducible system behind the thesis: the delivered PatchCore
-anomaly-detection system, the data splits, the frozen experiment registry, and
-the delivered feature banks — everything needed to rerun the system and
-reproduce the numbers reported in the thesis.
+delivered PatchCore anomaly-detection system, frozen experiment records, data
+splits, and delivered feature banks. See [Appendix E file index](APPENDIX_E_FILE_INDEX.md)
+for a file-level map of the released experiment, result, script, and split files.
 
 **Author:** kings54188 · **School:** Henan Institute of Technology （河南工学院） ·
 **Academic year:** 2026–2027
@@ -53,7 +52,7 @@ experiments/          # cited experiment code and summaries (E1–E13, E25, S1�
   exp21_e13_cpu_compare/  # same-CPU latency/memory comparison
   exp24_e13_fullbank/ # full-bank AnomalyDINO supplement
   exp25_field_recalib_sim/  # field recalibration simulation (method frozen first)
-  ...               # see Appendix E, Table E1 of the thesis for the full map
+  ...               # see [Appendix E file index](APPENDIX_E_FILE_INDEX.md)
 figures/              # thesis figures
 scripts/              # reproduce_all.sh — full reproduction entry point
 requirements-cpu.txt  # CPU environment
@@ -61,14 +60,49 @@ requirements-cpu.txt  # CPU environment
 
 ## Quick start
 
+Use Python 3.12 and create the CPU environment first. From the repository root:
+
 ```bash
-pip install -r requirements-cpu.txt
+python3.12 -m venv .venv-cpu
+. .venv-cpu/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -r requirements-cpu.txt --extra-index-url https://download.pytorch.org/whl/cpu
+```
+
+The full clone includes the ten delivered `bank.npy` feature banks and the
+threshold file; these assets are ready to use and do not need to be rebuilt for
+serving. Verify the ten active banks and threshold file against the committed checksums:
+
+```bash
+.venv-cpu/bin/python - <<'PYCODE'
+import hashlib, json
+from pathlib import Path
+cfg = json.loads(Path("results/final/banks_config.json").read_text())
+checks = [(Path(cfg[mode]["categories"][category]["group_dir"]) / "bank/bank.npy",
+           cfg[mode]["categories"][category]["bank_npy_sha256"])
+          for mode in ("center", "four_window")
+          for category in cfg[mode]["categories"]]
+checks.append((Path(cfg["thresholds"]["path"]), cfg["thresholds"]["sha256"]))
+for path, expected in checks:
+    actual = hashlib.sha256(path.read_bytes()).hexdigest()
+    if actual != expected:
+        raise SystemExit(f"SHA-256 mismatch: {path}")
+    print(f"OK {path}")
+PYCODE
+```
+
+Then start the service:
+
+```bash
 PATCHCORE_PORT=8000 PATCHCORE_DATA_DIR=./runtime bash app/scripts/start_system.sh
 ```
 
-The service runs at `http://127.0.0.1:8000`. The delivered banks in
-`app/artifacts/` are loaded by default; thresholds come from
-`app/system/reference_thresholds.json`.
+The service runs at `http://127.0.0.1:8000`. The `runtime/` directory is the
+service's writable runtime data location. To rebuild the banks or rerun the
+experiments, obtain MVTec AD from the official source below and configure the
+experiment scripts to use its extracted root. The WideResNet50-2 weights are
+downloaded by torchvision when needed; the ONNX backbone used by the delivered
+system is included under `app/system/models/`.
 
 ## Data setup
 
@@ -84,15 +118,21 @@ The service runs at `http://127.0.0.1:8000`. The delivered banks in
   delivered feature banks, recorded in `results/final/banks_config.json` with
   SHA-256 checksums. They let you run the system without rebuilding anything.
 
-## Reproduction
+## Reproduction status
 
-```bash
-bash scripts/reproduce_all.sh
-```
+The repository includes `scripts/reproduce_all.sh` and the frozen configs, but
+the script currently calls three Python entry points that are absent from the
+full Git tree: `scripts/repro_eval_configured.py`,
+`scripts/log_holdout_access.py`, and `scripts/export_thesis_tables.py`.
+Therefore the end-to-end table regeneration command is not runnable from this
+release as cloned. The recorded CSV/JSON results and delivered service assets
+remain available for inspection. The holdout split is report-only and must
+never be used for selection. Do not treat `scripts/reproduce_all.sh` as a
+working reproduction command until those entry points are released.
 
-The script reruns the registered experiments and checks the outputs against
-`results/final/manifest.json`. Every number in the thesis traces to a record in
-that manifest; the holdout set is report-only and is never used for selection.
+## Appendix E file index
+
+See [APPENDIX_E_FILE_INDEX.md](APPENDIX_E_FILE_INDEX.md) for a file-level inventory of `experiments/`, `results/`, `scripts/`, and `splits/`, including each experiment directory's purpose and the role of each file.
 
 ## Citation
 
